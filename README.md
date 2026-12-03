@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DEV-STEPH
 
-## Getting Started
+Prototype du studio de Stéphane Soilihi, sur la stack existante Next.js 15 / React 19 / TypeScript / Tailwind 4. Refonte locale du 3 décembre 2026 à partir de `PACK_CODEX_STUDIO_DS` ; aucun déploiement effectué.
 
-First, run the development server:
+## Lancer le projet
 
-```bash
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+La page est disponible sur `http://localhost:3000`. Validation de production :
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+npm run lint
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Le build utilise `next/font` pour télécharger Lato si elle n’est pas encore en cache. Un accès à Google Fonts est alors nécessaire ; la police est ensuite servie localement par Next.js. Les anciens chargements redondants de fontes ont été supprimés.
 
-## Learn More
+## Contenu et contact
 
-To learn more about Next.js, take a look at the following resources:
+- `app/config/studio-content.json` : textes exacts du pack, nom provisoire et slogan de travail.
+- `app/config/studio.ts` : configuration utilisée par la page, logo et portfolio vérifié.
+- `app/config/site.ts` : adresse e-mail préexistante `contact@devsteph.fr` ; téléphone et réseaux de l’ancien site ne sont pas publiés dans cette version.
+- `app/studio.css` : styles de la refonte ; fond d’origine `#fafaf9` vers `#f5f5f4`.
+- `public/studio/` : illustrations optimisées, icônes, capture réelle du portfolio, posters et vidéos dérivées. Les originaux restent dans `public/video/`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Le formulaire prépare un lien `mailto:` dans la messagerie du visiteur. Il valide nom, e-mail et message, et ne prétend jamais envoyer un message lui-même. Aucun serveur d’envoi, clé SMTP ou API de messagerie n’est configuré dans le dépôt. La réception dans la boîte du studio reste à vérifier avec son propriétaire.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+La page `/mentions-legales` contient les informations connues et indique les informations professionnelles encore manquantes avant publication. Ne pas considérer cette page de prototype comme des mentions définitives.
 
-## Deploy on Vercel
+## Recette locale
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Après `npm run build` puis `npm start`, lancer dans un autre terminal :
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```sh
+node scripts/studio-qa.mjs
+```
+
+Ouvrir `http://localhost:4100/__qa` et choisir « Vérifier toutes les largeurs ». Le banc local contrôle le rendu réel dans des iframes de 320, 390, 768, 1280 et 1440 pixels et écrit `docs/refonte/browser-results.json`. Il vérifie aussi les médias, les ancres, le préremplissage, la validation du contact, la pause/reprise et le repli sans JavaScript. Il n’envoie aucun e-mail. Ce serveur ne fait pas partie du site publié.
+
+Voir `docs/refonte/COMPTE_RENDU.md` pour les contrôles manuels, les captures et les limites.

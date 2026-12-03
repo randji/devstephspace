@@ -1,0 +1,135 @@
+{
+  "version": "2026-12-03",
+  "brand": {
+    "name": "DEV-STEPH",
+    "nameStatus": "Provisoire : conserver le nom actuel jusqu'au choix du nouveau nom DS.",
+    "logo": "REUTILISER_LE_LOGO_EXISTANT_DU_DEPOT",
+    "heroTagline": "Vos idées prennent forme.",
+    "heroTaglineStatus": "Proposition de travail pour le prototype, paramétrable, validation éditoriale finale à confirmer."
+  },
+  "audiences": [
+    {
+      "id": "artiste",
+      "title": "Artiste",
+      "description": "Danseur, peintre, musicien… Présentez votre univers, partagez vos créations et facilitez les contacts pour vos prochains projets.",
+      "image": "/studio/images/public-artiste.webp",
+      "imagePosition": "50% 35%",
+      "interactive": false
+    },
+    {
+      "id": "association",
+      "title": "Association",
+      "description": "Faites connaître vos actions, rassemblez vos adhérents et simplifiez les inscriptions pour consacrer plus de temps à votre mission.",
+      "image": "/studio/images/public-association.webp",
+      "imagePosition": "50% 30%",
+      "interactive": false
+    },
+    {
+      "id": "independant",
+      "title": "Indépendant",
+      "description": "Mettez en valeur votre savoir-faire, recevez des demandes de clients et simplifiez votre quotidien avec des outils adaptés à votre activité.",
+      "image": "/studio/images/public-independant.webp",
+      "imagePosition": "50% 35%",
+      "interactive": false
+    }
+  ],
+  "services": {
+    "eyebrow": "LE STUDIO",
+    "title": "Des outils qui vous font avancer.",
+    "description": "Un site pour être visible. Une application pour vous simplifier la vie.",
+    "items": [
+      {
+        "id": "site",
+        "title": "Votre site internet",
+        "description": "Présentez votre activité et donnez envie de vous contacter.",
+        "icon": "/studio/icons/site-internet.svg",
+        "href": "#contact-form",
+        "contactNeed": "Site internet"
+      },
+      {
+        "id": "application",
+        "title": "Votre application",
+        "description": "Un outil sur mesure pour vos clients et votre quotidien.",
+        "icon": "/studio/icons/application.svg",
+        "href": "#contact-form",
+        "contactNeed": "Application sur mesure"
+      },
+      {
+        "id": "solutions",
+        "title": "Les solutions du studio",
+        "description": "Des outils déjà conçus, à adapter à vos besoins.",
+        "icon": "/studio/icons/solutions.svg",
+        "href": "#contact-form",
+        "contactNeed": "Solution du studio"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Du concret, à découvrir.",
+    "showAllLink": false,
+    "items": [
+      {
+        "id": "portfolio-artiste",
+        "title": "Portfolio artiste",
+        "description": "Un univers à partager.",
+        "status": "Prototype",
+        "candidateDemoUrl": "https://portfolioartist-eosin.vercel.app/",
+        "urlMustBeVerified": true,
+        "fallbackImage": "/studio/images/public-artiste.webp",
+        "fallbackImageType": "Illustration générée, à remplacer par une vraie capture si disponible.",
+        "fallbackCaption": "Prototype — visuel illustratif",
+        "ctaLabelIfVerified": "Voir le prototype",
+        "fallbackHref": "#contact-form"
+      },
+      {
+        "id": "taxi-entre-nous",
+        "title": "Taxi entre nous",
+        "description": "Simplifier la mise en relation.",
+        "status": "Prototype",
+        "demoUrl": null,
+        "fallbackImage": "/studio/images/projet-taxi-concept.webp",
+        "fallbackImageType": "Concept illustratif généré, pas une capture de l'application.",
+        "fallbackCaption": "Prototype — visuel illustratif",
+        "ctaLabel": "Échanger sur ce projet",
+        "href": "#contact-form",
+        "contactSubject": "Projet Taxi entre nous"
+      }
+    ]
+  },
+  "method": {
+    "title": "Un projet, un interlocuteur.",
+    "description": "Du terrain au numérique, je conçois des outils utiles, avec vous.",
+    "image": "/studio/images/methode-atelier.webp",
+    "steps": [
+      { "number": "01", "title": "On échange", "description": "Vos besoins, vos priorités." },
+      { "number": "02", "title": "Je conçois", "description": "Une solution claire et adaptée." },
+      { "number": "03", "title": "On lance", "description": "Votre projet prend vie." }
+    ]
+  },
+  "contact": {
+    "title": "Et si on parlait de votre projet ?",
+    "description": "Une idée, un besoin, une question : commençons simplement.",
+    "ctaLabel": "Parlons de votre projet",
+    "ctaHref": "#contact-form",
+    "formId": "contact-form",
+    "formLabels": {
+      "name": "Votre nom",
+      "email": "Votre e-mail",
+      "need": "Votre besoin (facultatif)",
+      "message": "Votre message",
+      "submit": "Envoyer le message",
+      "submitting": "Envoi en cours…",
+      "success": "Votre message a bien été envoyé.",
+      "error": "Le message n’a pas pu être envoyé. Vous pouvez réessayer ou me contacter par e-mail."
+    },
+    "email": null,
+    "phone": null,
+    "configurationNote": "Réutiliser uniquement les coordonnées et le transport d'envoi vérifiés dans le dépôt. Ne pas simuler un envoi."
+  },
+  "footer": {
+    "description": "Sites web · Applications · Solutions sur mesure",
+    "contactLabel": "Contact",
+    "legalLabel": "Mentions légales",
+    "year": "ANNEE_COURANTE"
+  }
+}

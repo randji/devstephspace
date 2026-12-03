@@ -6,7 +6,7 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint . --ignore-pattern .next --ignore-pattern .tools --ignore-pattern PACK_CODEX_STUDIO_DS_2026-12-03"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

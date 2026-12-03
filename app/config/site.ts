@@ -1,10 +1,11 @@
 import { Code } from 'lucide-react'
 import type { SiteConfig, Service, Project } from "@/app/types";
+import content from "./studio-content.json";
 
 export const siteConfig: SiteConfig = {
-  name: "DEV-STEPH",
+  name: content.brand.name,
   title: "Développeur Full-Stack",
-  subtitle: "Votre vision devient réalité numérique",
+  subtitle: content.brand.heroTagline,
   description: "Spécialisé dans la création d'applications web et mobiles modernes, je transforme vos idées en solutions digitales performantes et esthétiques.",
   email: "contact@devsteph.fr",
   phone: "+33 7 50 89 35 47",
@@ -33,6 +34,6 @@ export const projects: Project[] = [
     image: "/placeholder.svg?height=300&width=400",
     tech: ["Next.js", "Stripe", "Tailwind"],
   },
-  
+
   // ... autres projets
 ]

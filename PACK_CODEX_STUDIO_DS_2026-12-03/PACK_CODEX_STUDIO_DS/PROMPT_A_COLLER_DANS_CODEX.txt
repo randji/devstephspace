@@ -1,0 +1,11 @@
+Reprends mon site existant https://devstephspace.vercel.app/ dans le dépôt actuellement ouvert. Le pack PACK_CODEX_STUDIO_DS a été décompressé dans le projet ; retrouve-le et lis 00_LIRE_EN_PREMIER.md, puis 01_BRIEF_CODEX_STUDIO_DS.md et les fichiers associés. Ouvre aussi maquettes/maquette-reference-desktop.png.
+
+Applique le correctif complet et réalise la refonte décrite. Conserve impérativement mon logo DS et la composition actuelle de mon hero à trois panneaux vidéo. Tu peux réutiliser les vidéos déjà fournies pour le prototype : commence par inventorier les médias disponibles et leurs chemins ; aucune nouvelle vidéo n'est nécessaire pour avancer.
+
+Garde seulement trois cartes de publics : Artiste, Association et Indépendant, avec les textes personnalisés du JSON et sans bouton En savoir plus ni panneaux sociaux. Ces trois cartes sont distinctes des trois cartes de services Votre site internet, Votre application et Les solutions du studio.
+
+Pour la suite de page, suis la dernière maquette jointe : fond blanc cassé identique au site original, dégradés gris très léger vers blanc, aucune surface verte ni halo abricot. Des espaces généreux, du texte foncé lisible, des images de projets et des icônes sobres. Les fichiers de ce pack fournissent les textes, cinq images optimisées, leurs variantes, onze icônes SVG et des valeurs CSS.
+
+Le nouveau nom du studio n'est pas choisi : conserve DEV-STEPH provisoirement. Le slogan Vos idées prennent forme. est une valeur de travail paramétrable. Ne bloque pas la réalisation sur ces choix éditoriaux. Ne présente pas les images générées comme de vraies captures ou références clients. Préfère une capture réelle du portfolio si disponible et garde les statuts de prototype honnêtes.
+
+Inspecte et respecte la stack et les conventions existantes, puis implémente la page. Ne te limite pas à une proposition ou à un plan. Vérifie le responsive aux largeurs de 04_RECETTE.md, les médias, les interactions, le contact, l'accessibilité et le build de production. Corrige les défauts constatés. Livre un récapitulatif clair et les limites précises restantes. Ne déploie pas en production dans cette tâche.

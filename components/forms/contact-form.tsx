@@ -1,60 +1,43 @@
-"use client"
+"use client";
 
-import type React from "react"
-
-import { Button } from "@/components/ui/Button"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Card, CardContent } from "@/components/ui/card"
+import { useEffect, useState, type FormEvent } from "react";
+import { studio } from "@/app/config/studio";
 
 export function ContactForm() {
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    // Logique d'envoi du formulaire
-    console.log("Formulaire envoyé")
+  const [need, setNeed] = useState("");
+  const [status, setStatus] = useState("");
+  const labels = studio.contact.formLabels;
+  useEffect(() => {
+    const onNeed = (event: Event) => { setNeed((event as CustomEvent<string>).detail); setStatus(""); };
+    window.addEventListener("studio-contact-need", onNeed);
+    return () => window.removeEventListener("studio-contact-need", onNeed);
+  }, []);
+
+  function prepareEmail(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const subject = need ? `Votre projet — ${need}` : `Projet avec ${studio.brand.name}`;
+    const body = `Nom : ${data.get("name")}\nE-mail : ${data.get("email")}\nBesoin : ${need || "À préciser"}\n\n${data.get("body")}`;
+    window.location.href = `mailto:${studio.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setStatus("Votre messagerie a été sollicitée. Vérifiez le brouillon puis envoyez-le depuis celle-ci. Aucun message n’a été envoyé par ce site.");
   }
-
-  return (
-    <Card className="bg-white/10 backdrop-blur-sm border-white/20 rounded-3xl">
-      <CardContent className="p-8">
-        <h3 className="text-2xl font-bold text-white mb-6">Envoyez-moi un message</h3>
-
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <Input
-              placeholder="Votre nom"
-              className="bg-white/10 border-white/20 text-white placeholder:text-stone-300 rounded-2xl"
-              required
-            />
-            <Input
-              placeholder="Votre email"
-              type="email"
-              className="bg-white/10 border-white/20 text-white placeholder:text-stone-300 rounded-2xl"
-              required
-            />
-          </div>
-
-          <Input
-            placeholder="Sujet"
-            className="bg-white/10 border-white/20 text-white placeholder:text-stone-300 rounded-2xl"
-            required
-          />
-
-          <Textarea
-            placeholder="Votre message"
-            rows={5}
-            className="bg-white/10 border-white/20 text-white placeholder:text-stone-300 rounded-2xl resize-none"
-            required
-          />
-
-          <Button
-            type="submit"
-            className="w-full bg-white text-stone-800 hover:bg-stone-100 rounded-2xl py-3 font-semibold transition-all duration-300 hover:scale-105"
-          >
-            Envoyer le message
-          </Button>
-        </form>
-      </CardContent>
-    </Card>
-  )
+  return <div className="contact-form-wrap" id="contact-form" tabIndex={-1}>
+    <h3>Racontez-moi votre projet.</h3>
+    <p id="contact-help">Ce formulaire prépare un e-mail dans votre messagerie. Vous pouvez aussi écrire directement à <a href={`mailto:${studio.contact.email}`}>{studio.contact.email}</a>.</p>
+    <form onSubmit={prepareEmail} action={`mailto:${studio.contact.email}`} method="get" aria-describedby="contact-help">
+      <div className="form-grid">
+        <label htmlFor="contact-name">{labels.name}<input id="contact-name" name="name" autoComplete="name" required maxLength={120} /></label>
+        <label htmlFor="contact-email">{labels.email}<input id="contact-email" name="email" type="email" autoComplete="email" required maxLength={254} /></label>
+      </div>
+      <label htmlFor="contact-need">{labels.need}<select id="contact-need" name="need" value={need} onChange={(event) => setNeed(event.target.value)}>
+        <option value="">À préciser ensemble</option>
+        {studio.services.items.map((service) => <option key={service.id}>{service.contactNeed}</option>)}
+        <option>Projet Taxi entre nous</option>
+      </select></label>
+      <label htmlFor="contact-message">{labels.message}<textarea id="contact-message" name="body" required rows={5} maxLength={3000} /></label>
+      <p className="form-note">Nom, e-mail et message sont requis. Aucun envoi automatique ni stockage sur ce site.</p>
+      <button className="ds-button" type="submit">Préparer mon e-mail</button>
+      <p className="form-status" role="status">{status}</p>
+    </form>
+  </div>;
 }

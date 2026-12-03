@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/video/artisan.mp4",
+    "bytes": 6718969,
+    "duration": "00:00:09.77",
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1920x1080, 5248 kb/s, 25 fps, 25 tbr, 25 tbn, 50 tbc (default)"
+  },
+  {
+    "path": "/video/association.mp4",
+    "bytes": 9088323,
+    "duration": "00:00:12.65",
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1920x1080, 5745 kb/s, 29.97 fps, 29.97 tbr, 30k tbn, 60k tbc (default)"
+  },
+  {
+    "path": "/video/danseur.mp4",
+    "bytes": 9217824,
+    "duration": "00:00:12.05",
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1920x1080, 5949 kb/s, 24 fps, 24 tbr, 24 tbn, 48 tbc (default)"
+  },
+  {
+    "path": "/video/peintre.mp4",
+    "bytes": 40425229,
+    "duration": "00:00:21.12",
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 4096x2160, 15309 kb/s, 25 fps, 25 tbr, 25 tbn, 50 tbc (default)"
+  },
+  {
+    "path": "/video/serviceDanse.mp4",
+    "bytes": 7869259,
+    "duration": "00:00:11.92",
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1080x1920, 5278 kb/s, 25 fps, 25 tbr, 25 tbn, 50 tbc (default)"
+  }
+]

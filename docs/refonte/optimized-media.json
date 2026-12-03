@@ -1,0 +1,23 @@
+[
+  {
+    "source": "/video/danseur.mp4",
+    "output": "/studio/video/danseur.mp4",
+    "bytes": 1265511,
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720, 840 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+    "audio": false
+  },
+  {
+    "source": "/video/peintre.mp4",
+    "output": "/studio/video/peintre.mp4",
+    "bytes": 1773711,
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p, 1280x676, 669 kb/s, 25 fps, 25 tbr, 12800 tbn, 50 tbc (default)",
+    "audio": false
+  },
+  {
+    "source": "/video/artisan.mp4",
+    "output": "/studio/video/artisan.mp4",
+    "bytes": 256488,
+    "video": "h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720, 207 kb/s, 25 fps, 25 tbr, 12800 tbn, 50 tbc (default)",
+    "audio": false
+  }
+]

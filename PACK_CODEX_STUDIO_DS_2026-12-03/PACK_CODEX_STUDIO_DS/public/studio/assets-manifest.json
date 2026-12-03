@@ -1,0 +1,218 @@
+{
+  "version": "2026-12-03",
+  "images": [
+    {
+      "id": "public-artiste",
+      "usage": "Carte Artiste ; repli du projet Portfolio artiste",
+      "generated": true,
+      "isRealClientOrScreenshot": false,
+      "suggestedAlt": "Illustration d’une danseuse dans un atelier lumineux.",
+      "suggestedObjectPosition": "50% 35%",
+      "original": "sources/images/public-artiste.png",
+      "variants": [
+        {
+          "file": "/studio/images/public-artiste.webp",
+          "width": 1122,
+          "height": 1402,
+          "bytes": 75798
+        },
+        {
+          "file": "/studio/images/public-artiste-640.webp",
+          "width": 640,
+          "height": 800,
+          "bytes": 34320
+        },
+        {
+          "file": "/studio/images/public-artiste-960.webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 61836
+        }
+      ]
+    },
+    {
+      "id": "public-association",
+      "usage": "Carte Association",
+      "generated": true,
+      "isRealClientOrScreenshot": false,
+      "suggestedAlt": "Illustration de bénévoles préparant un projet ensemble.",
+      "suggestedObjectPosition": "50% 30%",
+      "original": "sources/images/public-association.png",
+      "variants": [
+        {
+          "file": "/studio/images/public-association.webp",
+          "width": 1122,
+          "height": 1402,
+          "bytes": 130308
+        },
+        {
+          "file": "/studio/images/public-association-640.webp",
+          "width": 640,
+          "height": 800,
+          "bytes": 56698
+        },
+        {
+          "file": "/studio/images/public-association-960.webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 102786
+        }
+      ]
+    },
+    {
+      "id": "public-independant",
+      "usage": "Carte Indépendant",
+      "generated": true,
+      "isRealClientOrScreenshot": false,
+      "suggestedAlt": "Illustration d’un artisan organisant son travail.",
+      "suggestedObjectPosition": "50% 35%",
+      "original": "sources/images/public-independant.png",
+      "variants": [
+        {
+          "file": "/studio/images/public-independant.webp",
+          "width": 1122,
+          "height": 1402,
+          "bytes": 130684
+        },
+        {
+          "file": "/studio/images/public-independant-640.webp",
+          "width": 640,
+          "height": 800,
+          "bytes": 55780
+        },
+        {
+          "file": "/studio/images/public-independant-960.webp",
+          "width": 960,
+          "height": 1200,
+          "bytes": 103818
+        }
+      ]
+    },
+    {
+      "id": "methode-atelier",
+      "usage": "Bloc méthode",
+      "generated": true,
+      "isRealClientOrScreenshot": false,
+      "suggestedAlt": "Illustration de mains dessinant la structure d’un site dans un carnet.",
+      "suggestedObjectPosition": "50% 50%",
+      "original": "sources/images/methode-atelier.png",
+      "variants": [
+        {
+          "file": "/studio/images/methode-atelier.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 163358
+        },
+        {
+          "file": "/studio/images/methode-atelier-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 44276
+        },
+        {
+          "file": "/studio/images/methode-atelier-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 84880
+        }
+      ]
+    },
+    {
+      "id": "projet-taxi-concept",
+      "usage": "Aperçu illustratif du projet Taxi entre nous",
+      "generated": true,
+      "isRealClientOrScreenshot": false,
+      "suggestedAlt": "Concept illustratif d’une application de demande de trajet, pas une capture réelle.",
+      "suggestedObjectPosition": "50% 50%",
+      "original": "sources/images/projet-taxi-concept.png",
+      "variants": [
+        {
+          "file": "/studio/images/projet-taxi-concept.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 50434
+        },
+        {
+          "file": "/studio/images/projet-taxi-concept-640.webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 17350
+        },
+        {
+          "file": "/studio/images/projet-taxi-concept-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 29704
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "file": "/studio/icons/site-internet.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/application.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/solutions.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/arrow-right.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/arrow-up-right.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/mail.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/menu.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/close.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/play.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/pause.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    },
+    {
+      "file": "/studio/icons/check.svg",
+      "viewBox": "0 0 24 24",
+      "strokeWidth": 1.7,
+      "origin": "Géométrie vectorielle créée pour ce pack, sans bibliothèque externe."
+    }
+  ]
+}

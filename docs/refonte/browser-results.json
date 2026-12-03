@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-03T12:35:42.984Z",
+  "widths": [
+    {
+      "width": 320,
+      "viewport": 320,
+      "scrollWidth": 305,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3574.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 7149,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 375,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3487.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 6975,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 753,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3026.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 6053,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 2516.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 5033,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 2596.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 5193,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "H1 unique et français",
+      "pass": true
+    },
+    {
+      "name": "Trois publics statiques",
+      "pass": true
+    },
+    {
+      "name": "Textes exacts des publics",
+      "pass": true
+    },
+    {
+      "name": "Trois services distincts",
+      "pass": true
+    },
+    {
+      "name": "Deux projets",
+      "pass": true
+    },
+    {
+      "name": "Ancres valides",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Site internet",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Application sur mesure",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Solution du studio",
+      "pass": true
+    },
+    {
+      "name": "Sujet Taxi prérempli",
+      "pass": true
+    },
+    {
+      "name": "Formulaire vide refusé",
+      "pass": true
+    },
+    {
+      "name": "E-mail invalide refusé",
+      "pass": true
+    },
+    {
+      "name": "Formulaire valide accepté",
+      "pass": true
+    },
+    {
+      "name": "Repli e-mail réel configuré",
+      "pass": true
+    },
+    {
+      "name": "Aucun faux succès",
+      "pass": true
+    },
+    {
+      "name": "Toutes les images décodées",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Trois vidéos silencieuses et posters",
+      "pass": true
+    },
+    {
+      "name": "Pause de toutes les vidéos",
+      "pass": true
+    },
+    {
+      "name": "Reprise des trois vidéos",
+      "pass": true
+    },
+    {
+      "name": "Pause hors écran",
+      "pass": true
+    },
+    {
+      "name": "Cibles de 44 pixels",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Texte à 200% à 320 pixels sans débordement",
+      "pass": true
+    },
+    {
+      "name": "Sans JS : textes et ancres de services",
+      "pass": true
+    },
+    {
+      "name": "Sans JS : vidéos statiques",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

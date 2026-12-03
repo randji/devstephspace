@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "path": "/mentions-legales",
+    "status": 200,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "path": "/logoDSteph.png",
+    "status": 200,
+    "type": "image/png"
+  },
+  {
+    "path": "/studio/images/public-artiste.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/images/public-association.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/images/public-independant.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/images/portfolio-prototype.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/images/projet-taxi-concept.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/images/methode-atelier.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/video/danseur.mp4",
+    "status": 200,
+    "type": "video/mp4"
+  },
+  {
+    "path": "/studio/posters/danseur.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/video/peintre.mp4",
+    "status": 200,
+    "type": "video/mp4"
+  },
+  {
+    "path": "/studio/posters/peintre.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/video/artisan.mp4",
+    "status": 200,
+    "type": "video/mp4"
+  },
+  {
+    "path": "/studio/posters/artisan.webp",
+    "status": 200,
+    "type": "image/webp"
+  },
+  {
+    "path": "/studio/icons/site-internet.svg",
+    "status": 200,
+    "type": "image/svg+xml"
+  },
+  {
+    "path": "/studio/icons/application.svg",
+    "status": 200,
+    "type": "image/svg+xml"
+  },
+  {
+    "path": "/studio/icons/solutions.svg",
+    "status": 200,
+    "type": "image/svg+xml"
+  },
+  {
+    "path": "/studio/icons/play.svg",
+    "status": 200,
+    "type": "image/svg+xml"
+  },
+  {
+    "path": "/studio/icons/pause.svg",
+    "status": 200,
+    "type": "image/svg+xml"
+  }
+]
