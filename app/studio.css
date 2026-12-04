@@ -45,12 +45,26 @@ button { cursor: pointer; }
 .services-title { max-width: 850px; font-size: clamp(2.4rem, 4.7vw, 4.5rem) !important; }
 .section-intro { color: var(--ds-muted); font-size: clamp(1.1rem, 1.9vw, 1.5rem); line-height: 1.45; margin-top: 22px !important; }
 .ds-service-grid { margin-top: 48px; }
-.ds-service-card, .ds-contact-panel { background: linear-gradient(135deg, #f1f2f3 0%, #fbfbfb 44%, #fff 100%); border: 1px solid #e1e1e3; border-radius: 24px; box-shadow: 0 8px 24px #0000000d, 0 1px 3px #00000008; }
-.ds-service-card { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: 32px; text-decoration: none; min-width: 0; transition: transform 220ms ease, box-shadow 220ms ease; }
-.ds-service-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px #00000012; }
-.ds-icon-tile { width: 64px; height: 64px; background: linear-gradient(145deg, #f1f1f2, #fff); border: 1px solid white; border-radius: 18px; display: grid; place-items: center; margin-bottom: 10px; }
-.ds-service-card p { color: var(--ds-muted); font-size: 1.125rem; }
-.service-action { margin-top: auto; padding-top: 12px; font-weight: 700; color: var(--ds-accent); }
+.ds-contact-panel { background: linear-gradient(135deg, #f1f2f3 0%, #fbfbfb 44%, #fff 100%); border: 1px solid #e1e1e3; border-radius: 24px; box-shadow: 0 8px 24px #0000000d, 0 1px 3px #00000008; }
+/* Correctif local des trois services : ressources pastel validées du 04/12/2026. */
+.ds-service-card { --service-accent: #94776e; --icon-scale: 1; display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: #fff; border: 1px solid #dedee3; border-radius: 28px; box-shadow: 0 14px 28px #1616200f, 0 2px 6px #16162008; }
+.ds-service-card--site { --service-accent: #ad7852; --icon-scale: 1.05; }
+.ds-service-card--application { --service-accent: #b85d61; }
+.ds-service-card--solutions { --service-accent: #94776e; --icon-scale: .91; }
+.ds-service-visual { position: relative; display: grid; place-items: center; height: clamp(220px, 20vw, 275px); isolation: isolate; }
+.ds-service-waves { position: absolute; z-index: -1; inset: 0; display: block; width: 100%; height: 100%; object-fit: fill; }
+.ds-service-card--application .ds-service-waves { transform: scaleX(-1); }
+.ds-service-icon { display: block; width: min(86%, 275px); transform: scale(var(--icon-scale)); }
+.ds-service-icon img { display: block; width: 100%; height: auto; }
+.ds-service-body { display: flex; flex: 1; flex-direction: column; align-items: center; gap: 18px; padding: 18px clamp(20px, 2vw, 30px) 32px; text-align: center; }
+[data-studio] .ds-service-body h3 { width: 100%; min-height: 2.36em; font-size: clamp(1.35rem, 1.8vw, 1.6rem); line-height: 1.18; text-wrap: balance; }
+.ds-service-body p { width: 100%; color: var(--ds-muted); font-size: 1.125rem; line-height: 1.55; margin-bottom: 12px; }
+.ds-service-cta { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) 28%; align-items: center; width: min(100%, 270px); min-height: 54px; margin-top: auto; overflow: hidden; border: 2px solid var(--service-accent); border-radius: 999px; background: #fff; box-shadow: 0 5px 12px #1616200d; color: var(--ds-text); text-decoration: none; transition: box-shadow 180ms ease, transform 180ms ease; }
+.ds-service-cta::before { content: ""; position: absolute; z-index: -1; inset-block: 0; inset-inline-end: 0; width: 32%; background: var(--service-accent); clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%); }
+.ds-service-cta-label { position: relative; min-width: 0; padding: 12px 8px 12px 16px; font-size: 1rem; line-height: 1.35; font-weight: 900; text-align: center; }
+.ds-service-cta-arrow { display: grid; place-items: center; padding-left: 6px; }
+.ds-service-cta-arrow img { display: block; width: 13px; height: 16px; }
+.ds-service-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 16px #16162014; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 40px; }
 .project-card { min-width: 0; }
 .project-visual { position: relative; margin: 0 0 20px; aspect-ratio: 1.15; border-radius: 26px; overflow: clip; background: #e8e8e8; }
@@ -98,7 +112,6 @@ button { cursor: pointer; }
 .legal-page p { margin-block: 12px; }
 @media (max-width: 1050px) {
   .audience-copy { padding: 24px; }
-  .ds-service-card { padding: 26px; }
   .method-grid { gap: 36px; }
   .ds-contact-panel { padding: 32px; gap: 24px; }
 }
@@ -107,8 +120,10 @@ button { cursor: pointer; }
   .audience-card { min-height: 520px; }
   .audience-copy { max-width: 540px; padding: 32px; }
   .audience-card img { object-position: 50% 30% !important; }
-  .ds-service-card { gap: 16px; }
-  .ds-icon-tile { margin-bottom: 4px; }
+  .ds-service-grid { max-width: 460px; margin-inline: auto; gap: 28px; }
+  .ds-service-visual { height: 245px; }
+  [data-studio] .ds-service-body h3 { min-height: 0; font-size: 1.6rem; }
+  .ds-service-body { padding-top: 20px; }
 }
 @media (max-width: 767px) {
   .ds-container { width: calc(100% - 32px); }
@@ -126,7 +141,6 @@ button { cursor: pointer; }
   .audience-card { min-height: 540px; }
   .audience-copy { padding: 26px; }
   .ds-service-grid { margin-top: 28px; gap: 20px; }
-  .ds-service-card { padding: 28px; }
   .project-grid { grid-template-columns: 1fr; margin-top: 28px; gap: 36px; }
   .project-visual { aspect-ratio: 1.1; }
   .method-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -142,5 +156,9 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .ds-service-card:hover { transform: none; }
+  .ds-service-cta:hover { transform: none; }
+}
+@media (max-width: 374px) {
+  .ds-service-visual { height: 220px; }
+  [data-studio] .ds-service-body h3 { font-size: 1.4rem; }
 }

@@ -42,7 +42,9 @@
         "id": "site",
         "title": "Votre site internet",
         "description": "Présentez votre activité et donnez envie de vous contacter.",
-        "icon": "/studio/icons/site-internet.svg",
+        "icon": "/studio/services-pastel/icon-site.webp",
+        "iconVariant320": "/studio/services-pastel/icon-site-320.webp",
+        "iconVariant640": "/studio/services-pastel/icon-site-640.webp",
         "href": "#contact-form",
         "contactNeed": "Site internet"
       },
@@ -50,7 +52,9 @@
         "id": "application",
         "title": "Votre application",
         "description": "Un outil sur mesure pour vos clients et votre quotidien.",
-        "icon": "/studio/icons/application.svg",
+        "icon": "/studio/services-pastel/icon-application.webp",
+        "iconVariant320": "/studio/services-pastel/icon-application-320.webp",
+        "iconVariant640": "/studio/services-pastel/icon-application-640.webp",
         "href": "#contact-form",
         "contactNeed": "Application sur mesure"
       },
@@ -58,7 +62,9 @@
         "id": "solutions",
         "title": "Les solutions du studio",
         "description": "Des outils déjà conçus, à adapter à vos besoins.",
-        "icon": "/studio/icons/solutions.svg",
+        "icon": "/studio/services-pastel/icon-solutions.webp",
+        "iconVariant320": "/studio/services-pastel/icon-solutions-320.webp",
+        "iconVariant640": "/studio/services-pastel/icon-solutions-640.webp",
         "href": "#contact-form",
         "contactNeed": "Solution du studio"
       }

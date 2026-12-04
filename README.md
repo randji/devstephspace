@@ -39,6 +39,8 @@ Après `npm run build` puis `npm start`, lancer dans un autre terminal :
 node scripts/studio-qa.mjs
 ```
 
-Ouvrir `http://localhost:4100/__qa` et choisir « Vérifier toutes les largeurs ». Le banc local contrôle le rendu réel dans des iframes de 320, 390, 768, 1280 et 1440 pixels et écrit `docs/refonte/browser-results.json`. Il vérifie aussi les médias, les ancres, le préremplissage, la validation du contact, la pause/reprise et le repli sans JavaScript. Il n’envoie aucun e-mail. Ce serveur ne fait pas partie du site publié.
+Ouvrir `http://localhost:4100/__qa` et choisir « Vérifier toutes les largeurs ». Le banc local contrôle le rendu réel dans des iframes de 320, 390, 768, 1280 et 1440 pixels et écrit `docs/cartes-services-pastel/browser-results.json`. Il vérifie aussi les médias, les ancres, le préremplissage, la validation du contact, la pause/reprise et le repli sans JavaScript. Chaque passage recharge la page pour repartir d'un état neuf. Il n’envoie aucun e-mail. Ce serveur ne fait pas partie du site publié.
+
+Le correctif du 4 décembre 2026 concerne uniquement les trois cartes de services : assets WebP/SVG locaux dans `public/studio/services-pastel/`, cartes `<article>` et capsules « Parlons-en » vers le formulaire existant. Le banc contrôle leurs textes, leurs teintes, la forme des capsules, les alignements, le zoom texte à 200 % et les chemins des ressources. Les observations visuelles et clavier complémentaires sont consignées dans `docs/cartes-services-pastel/verification.json`. Aucun déploiement n'a été effectué pour ce correctif.
 
 Voir `docs/refonte/COMPTE_RENDU.md` pour les contrôles manuels, les captures et les limites.

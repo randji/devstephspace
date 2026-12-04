@@ -1,0 +1,11 @@
+Applique le correctif des trois cartes de services à mon site DEV-STEPH dans le dépôt existant ouvert. Le nouveau pack PACK_CODEX_CARTES_SERVICES_PASTEL contient le brief, la dernière maquette validée, les trois icônes sur fond transparent, les ondes SVG et un exemple HTML/CSS.
+
+Lis d'abord 00_LIRE_EN_PREMIER.md et 01_BRIEF_CORRECTIF_CARTES_SERVICES.md, puis ouvre maquette/REFERENCE_VALIDEE.png. Cette maquette remplace les anciens choix uniquement pour les trois cartes Votre site internet, Votre application et Les solutions du studio.
+
+Je valide : des ondulations gris perle, des icônes en verre fumé translucide teintées de caramel doux, rouge poudré et taupe rosé, avec les boutons assortis. Les boutons doivent reproduire la forme exacte : capsule continue, partie gauche blanche avec Parlons-en, partie droite colorée, séparation oblique et petit triangle blanc. Pas de cercle séparé, pas de simple lien texte, pas de bouton plein.
+
+Inspecte et modifie les composants actuels, réutilise la logique de contact et la stack existantes. Intègre les assets locaux fournis. Le bouton de chaque service doit aller à #contact-form et présélectionner le besoin correspondant. Attention : les cartes ne doivent pas rester des liens englobants si tu ajoutes un lien-bouton à l'intérieur.
+
+Conserve le hero, le logo DS, les vidéos, les trois cartes de publics Artiste/Association/Indépendant et les autres sections. Les vidéos déjà fournies restent utilisables pour le prototype ; aucune nouvelle vidéo n'est requise ici. Ne remplace pas le site par l'exemple autonome et ne déploie pas en production.
+
+Réalise l'intégration, puis vérifie la fidélité visuelle, le responsive, le clavier, les chemins d'images, le préremplissage et le build de production. Termine par un résumé des modifications, des contrôles faits et des éventuelles limites restantes.

@@ -1,0 +1,221 @@
+/* Exemple autonome à adapter aux conventions du dépôt. Styles locaux à la section. */
+.ds-services-v2 {
+  --ds-ink: #202020;
+  --ds-muted: #4a4a4a;
+  --ds-border: #dedee3;
+  width: min(1200px, calc(100% - 40px));
+  margin-inline: auto;
+  padding-block: clamp(40px, 6vw, 80px);
+  color: var(--ds-ink);
+}
+
+.ds-services-v2 *,
+.ds-services-v2 *::before,
+.ds-services-v2 *::after {
+  box-sizing: border-box;
+}
+
+.ds-services-v2__heading {
+  max-width: 22ch;
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 3.8vw, 3.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  font-weight: 780;
+  text-wrap: balance;
+}
+
+.ds-services-v2__intro {
+  margin: 0 0 clamp(32px, 4vw, 52px);
+  font-size: clamp(1rem, 1.45vw, 1.3rem);
+  line-height: 1.5;
+  color: var(--ds-muted);
+}
+
+.ds-services-v2__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.ds-services-v2__card {
+  --service-accent: #94776e;
+  --icon-scale: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--ds-border);
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 14px 28px rgb(22 22 32 / 6%), 0 2px 6px rgb(22 22 32 / 3%);
+}
+
+.ds-services-v2__card--site {
+  --service-accent: #ad7852;
+  --icon-scale: 1.05;
+}
+
+.ds-services-v2__card--application {
+  --service-accent: #b85d61;
+  --icon-scale: 1;
+}
+
+.ds-services-v2__card--solutions {
+  --service-accent: #94776e;
+  --icon-scale: 0.91;
+}
+
+.ds-services-v2__visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(220px, 20vw, 275px);
+  isolation: isolate;
+}
+
+.ds-services-v2__waves {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.ds-services-v2__card--application .ds-services-v2__waves {
+  transform: scaleX(-1);
+}
+
+.ds-services-v2__icon {
+  display: block;
+  width: min(86%, 275px);
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  transform: scale(var(--icon-scale));
+  /* L'alpha des assets et le rendu du matériau donnent la transparence.
+     Ne pas appliquer l'opacité aux titres ou à toute la carte. */
+}
+
+.ds-services-v2__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 18px clamp(20px, 2vw, 30px) 32px;
+  text-align: center;
+}
+
+.ds-services-v2__title {
+  display: grid;
+  align-items: start;
+  width: 100%;
+  min-height: 2.45em;
+  margin: 0;
+  font-size: clamp(1.35rem, 1.8vw, 1.8rem);
+  font-weight: 750;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.ds-services-v2__description {
+  width: 100%;
+  margin: 0 0 12px;
+  color: var(--ds-muted);
+  font-size: clamp(1rem, 1.16vw, 1.125rem);
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+
+/* Capsule continue : texte blanc de fond + extrémité colorée à coupe oblique. */
+.ds-services-v2__cta {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28%;
+  align-items: center;
+  width: min(100%, 270px);
+  min-height: 54px;
+  margin-top: auto;
+  overflow: hidden;
+  border: 2px solid var(--service-accent);
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 5px 12px rgb(22 22 32 / 5%);
+  color: var(--ds-ink);
+  text-decoration: none;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.ds-services-v2__cta::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 32%;
+  background: var(--service-accent);
+  clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.ds-services-v2__cta-label {
+  position: relative;
+  padding: 12px 8px 12px 16px;
+  font-size: 1rem;
+  line-height: 1.35;
+  font-weight: 750;
+  text-align: center;
+}
+
+.ds-services-v2__cta-arrow {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding-left: 6px;
+}
+
+.ds-services-v2__cta-arrow img {
+  display: block;
+  width: 13px;
+  height: 16px;
+}
+
+.ds-services-v2__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgb(22 22 32 / 8%);
+}
+
+.ds-services-v2__cta:focus-visible {
+  outline: 3px solid #252525;
+  outline-offset: 5px;
+}
+
+@media (max-width: 899px) {
+  .ds-services-v2__grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 460px;
+    margin-inline: auto;
+    gap: 28px;
+  }
+  .ds-services-v2__visual { height: 245px; }
+  .ds-services-v2__title { min-height: 0; font-size: 1.6rem; }
+  .ds-services-v2__body { padding-top: 20px; }
+  .ds-services-v2__description { margin-bottom: 16px; }
+}
+
+@media (max-width: 374px) {
+  .ds-services-v2 { width: calc(100% - 32px); }
+  .ds-services-v2__visual { height: 220px; }
+  .ds-services-v2__body { padding-inline: 20px; }
+  .ds-services-v2__title { font-size: 1.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-services-v2__cta { transition: none; }
+  .ds-services-v2__cta:hover { transform: none; }
+}

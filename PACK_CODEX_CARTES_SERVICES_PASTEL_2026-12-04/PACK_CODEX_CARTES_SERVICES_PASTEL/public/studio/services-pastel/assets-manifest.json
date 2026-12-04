@@ -1,0 +1,105 @@
+{
+  "version": "2026-12-04-pastel-translucide",
+  "type": "Correctif de ressources et exemple ; pas le dépôt du site.",
+  "icons": [
+    {
+      "id": "icon-site",
+      "generated": true,
+      "source": "sources/icon-site.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.6416,
+      "variants": [
+        {
+          "file": "/studio/services-pastel/icon-site.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 33606
+        },
+        {
+          "file": "/studio/services-pastel/icon-site-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 33606
+        },
+        {
+          "file": "/studio/services-pastel/icon-site-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 12614
+        }
+      ]
+    },
+    {
+      "id": "icon-application",
+      "generated": true,
+      "source": "sources/icon-application.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.6454,
+      "variants": [
+        {
+          "file": "/studio/services-pastel/icon-application.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 39340
+        },
+        {
+          "file": "/studio/services-pastel/icon-application-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 39340
+        },
+        {
+          "file": "/studio/services-pastel/icon-application-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 15164
+        }
+      ]
+    },
+    {
+      "id": "icon-solutions",
+      "generated": true,
+      "source": "sources/icon-solutions.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.2921,
+      "variants": [
+        {
+          "file": "/studio/services-pastel/icon-solutions.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 58052
+        },
+        {
+          "file": "/studio/services-pastel/icon-solutions-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 58052
+        },
+        {
+          "file": "/studio/services-pastel/icon-solutions-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 19724
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "file": "/studio/services-pastel/waves.svg",
+      "format": "SVG",
+      "origin": "Géométrie vectorielle créée pour ce correctif."
+    },
+    {
+      "file": "/studio/services-pastel/button-triangle.svg",
+      "format": "SVG",
+      "origin": "Géométrie vectorielle créée pour ce correctif."
+    }
+  ]
+}

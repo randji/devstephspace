@@ -1,0 +1,56 @@
+{
+  "version": "2026-12-04-pastel-translucide",
+  "section": {
+    "title": "Des outils qui vous font avancer.",
+    "description": "Un site pour être visible. Une application pour vous simplifier la vie."
+  },
+  "defaults": {
+    "contactHref": "#contact-form",
+    "buttonLabel": "Parlons-en",
+    "waves": "/studio/services-pastel/waves.svg",
+    "text": "#202020",
+    "mutedText": "#4A4A4A",
+    "backgroundInstruction": "Conserver le blanc cassé réel du site existant."
+  },
+  "services": [
+    {
+      "id": "site",
+      "title": "Votre site internet",
+      "description": "Présentez votre activité et donnez envie de vous contacter.",
+      "icon": "/studio/services-pastel/icon-site.webp",
+      "iconVariant320": "/studio/services-pastel/icon-site-320.webp",
+      "iconVariant640": "/studio/services-pastel/icon-site-640.webp",
+      "tint": "Caramel doux / marron glacé clair",
+      "buttonAccent": "#AD7852",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons de votre site internet",
+      "contactNeed": "Site internet"
+    },
+    {
+      "id": "application",
+      "title": "Votre application",
+      "description": "Un outil sur mesure pour vos clients et votre quotidien.",
+      "icon": "/studio/services-pastel/icon-application.webp",
+      "iconVariant320": "/studio/services-pastel/icon-application-320.webp",
+      "iconVariant640": "/studio/services-pastel/icon-application-640.webp",
+      "tint": "Rouge poudré",
+      "buttonAccent": "#B85D61",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons de votre application",
+      "contactNeed": "Application sur mesure"
+    },
+    {
+      "id": "solutions",
+      "title": "Les solutions du studio",
+      "description": "Des outils déjà conçus, à adapter à vos besoins.",
+      "icon": "/studio/services-pastel/icon-solutions.webp",
+      "iconVariant320": "/studio/services-pastel/icon-solutions-320.webp",
+      "iconVariant640": "/studio/services-pastel/icon-solutions-640.webp",
+      "tint": "Taupe rosé / bois de rose",
+      "buttonAccent": "#94776E",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons des solutions du studio",
+      "contactNeed": "Solution du studio"
+    }
+  ]
+}

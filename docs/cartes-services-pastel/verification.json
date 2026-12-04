@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "scope": "Correctif des trois cartes de services de DEV-STEPH, vérifié localement, sans déploiement en production.",
+  "reference": "PACK_CODEX_CARTES_SERVICES_PASTEL_2026-12-04/PACK_CODEX_CARTES_SERVICES_PASTEL/maquette/REFERENCE_VALIDEE.png",
+  "productionBuild": "npm run build : réussi avec Next.js 15.5.29, vérification TypeScript et génération des pages incluses",
+  "lint": "npm run lint : réussi",
+  "browser": "Microsoft Edge sur Windows, build de production local",
+  "automatedReport": "browser-results.json : 44 contrôles réussis, cinq largeurs 320/390/768/1280/1440 px",
+  "visualChecks": [
+    "Comparaison visuelle desktop à 1440 px et sur la page réelle : trois cartes blanches, ondes gris perle, icônes caramel/rouge poudré/taupe rosé, sans rectangle de fond.",
+    "Inspection mobile à 390 px : une colonne, carte et capsule intégralement visibles.",
+    "Capsules continues avec texte sur blanc, extrémité colorée, coupe oblique et triangle blanc ; aucune interaction sur l'article.",
+    "Captures desktop, mobile et focus observées dans la session de contrôle ; pas de fichier image de capture enregistré."
+  ],
+  "keyboardChecks": [
+    "Tab depuis le titre de la première carte : focus visible sur le lien Parlons-en.",
+    "Deux Tab successifs parcourent les services Site internet, Application puis Solutions, avec un seul arrêt par carte.",
+    "Entrée sur Site internet en vue mobile et sur Solutions en vue desktop : navigation vers #contact-form et besoin correctement sélectionné.",
+    "Les trois valeurs de besoin ont également été vérifiées par le banc de recette."
+  ],
+  "assets": "12 fichiers publics identiques aux originaux du pack par SHA-256 ; les 11 chemins WebP/SVG vérifiés répondent HTTP 200 ; aucun PNG source copié dans public.",
+  "contrastOnWhite": { "text": 16.29, "description": 8.86, "caramelBorderAndTriangle": 3.76, "redBorderAndTriangle": 4.4, "taupeBorderAndTriangle": 4.1 },
+  "reducedMotion": "Règles CSS vérifiées : transitions supprimées et aucun déplacement du bouton au survol en prefers-reduced-motion. Émulation navigateur non exécutée.",
+  "preserved": "Hero, logo DS, vidéos, textes et cartes des publics, projets, méthode, contact et footer conservés. Les gestionnaires React de contact et le transport mailto sont inchangés.",
+  "limitations": [
+    "Les icônes fournies sont des recréations de celles de la référence, comme indiqué dans le pack ; ce ne sont pas des découpes de la maquette.",
+    "Largeur du conteneur, police et titre de section du site conservés : proportions et retours de ligne adaptés à cette mise en page.",
+    "Recette navigateur limitée à Edge, avec des largeurs d'iframe ; pas de test sur téléphone physique ni dans Safari/Firefox.",
+    "Aucun e-mail envoyé ; le formulaire prépare toujours un brouillon dans la messagerie."
+  ]
+}

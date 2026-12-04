@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemple — cartes de services pastel du studio</title>
+  <link rel="stylesheet" href="services.css">
+  <style>
+    /* Fond de démonstration ; dans le site, conserver la valeur existante. */
+    body { margin: 0; background: #fafafa; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .demo-contact { width: min(680px, calc(100% - 40px)); box-sizing: border-box; margin: 20px auto 80px; padding: 28px; border: 1px dashed #bbb; border-radius: 20px; color: #333; background: white; scroll-margin-top: 24px; }
+    .demo-contact h2 { margin: 0 0 12px; font-size: 1.25rem; }
+    .demo-contact p { line-height: 1.5; }
+    .demo-contact select { display: block; width: 100%; min-height: 48px; margin-top: 8px; padding: 10px; border: 1px solid #888; border-radius: 10px; font: inherit; background: white; color: #222; }
+    .demo-contact:focus { outline: 3px solid #333; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <section class="ds-services-v2" aria-labelledby="services-title">
+    <h2 class="ds-services-v2__heading" id="services-title">Des outils qui vous font avancer.</h2>
+    <p class="ds-services-v2__intro">Un site pour être visible. Une application pour vous simplifier la vie.</p>
+    <div class="ds-services-v2__grid">
+      <article class="ds-services-v2__card ds-services-v2__card--site" aria-labelledby="service-site-title">
+        <div class="ds-services-v2__visual" aria-hidden="true">
+          <img class="ds-services-v2__waves" src="../public/studio/services-pastel/waves.svg" width="440" height="280" alt="">
+          <img class="ds-services-v2__icon" src="../public/studio/services-pastel/icon-site.webp" srcset="../public/studio/services-pastel/icon-site-320.webp 320w, ../public/studio/services-pastel/icon-site-640.webp 640w" sizes="275px" width="640" height="640" alt="" decoding="async">
+        </div>
+        <div class="ds-services-v2__body">
+          <h3 class="ds-services-v2__title" id="service-site-title">Votre site internet</h3>
+          <p class="ds-services-v2__description">Présentez votre activité et donnez envie de vous contacter.</p>
+          <a class="ds-services-v2__cta" href="#contact-form" data-service-need="Site internet" aria-label="Parlons de votre site internet">
+            <span class="ds-services-v2__cta-label">Parlons-en</span>
+            <span class="ds-services-v2__cta-arrow" aria-hidden="true"><img src="../public/studio/services-pastel/button-triangle.svg" width="13" height="16" alt=""></span>
+          </a>
+        </div>
+      </article>
+      <article class="ds-services-v2__card ds-services-v2__card--application" aria-labelledby="service-app-title">
+        <div class="ds-services-v2__visual" aria-hidden="true">
+          <img class="ds-services-v2__waves" src="../public/studio/services-pastel/waves.svg" width="440" height="280" alt="">
+          <img class="ds-services-v2__icon" src="../public/studio/services-pastel/icon-application.webp" srcset="../public/studio/services-pastel/icon-application-320.webp 320w, ../public/studio/services-pastel/icon-application-640.webp 640w" sizes="275px" width="640" height="640" alt="" decoding="async">
+        </div>
+        <div class="ds-services-v2__body">
+          <h3 class="ds-services-v2__title" id="service-app-title">Votre application</h3>
+          <p class="ds-services-v2__description">Un outil sur mesure pour vos clients et votre quotidien.</p>
+          <a class="ds-services-v2__cta" href="#contact-form" data-service-need="Application sur mesure" aria-label="Parlons de votre application">
+            <span class="ds-services-v2__cta-label">Parlons-en</span>
+            <span class="ds-services-v2__cta-arrow" aria-hidden="true"><img src="../public/studio/services-pastel/button-triangle.svg" width="13" height="16" alt=""></span>
+          </a>
+        </div>
+      </article>
+      <article class="ds-services-v2__card ds-services-v2__card--solutions" aria-labelledby="service-solutions-title">
+        <div class="ds-services-v2__visual" aria-hidden="true">
+          <img class="ds-services-v2__waves" src="../public/studio/services-pastel/waves.svg" width="440" height="280" alt="">
+          <img class="ds-services-v2__icon" src="../public/studio/services-pastel/icon-solutions.webp" srcset="../public/studio/services-pastel/icon-solutions-320.webp 320w, ../public/studio/services-pastel/icon-solutions-640.webp 640w" sizes="275px" width="640" height="640" alt="" decoding="async">
+        </div>
+        <div class="ds-services-v2__body">
+          <h3 class="ds-services-v2__title" id="service-solutions-title">Les solutions du studio</h3>
+          <p class="ds-services-v2__description">Des outils déjà conçus, à adapter à vos besoins.</p>
+          <a class="ds-services-v2__cta" href="#contact-form" data-service-need="Solution du studio" aria-label="Parlons des solutions du studio">
+            <span class="ds-services-v2__cta-label">Parlons-en</span>
+            <span class="ds-services-v2__cta-arrow" aria-hidden="true"><img src="../public/studio/services-pastel/button-triangle.svg" width="13" height="16" alt=""></span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- Zone de vérification uniquement. Ne pas remplacer le contact réel par ce bloc. -->
+  <section class="demo-contact" id="contact-form" tabindex="-1" aria-labelledby="demo-title">
+    <h2 id="demo-title">Zone de démonstration du préremplissage</h2>
+    <p>Dans le site réel, les boutons mènent au formulaire existant. Cette zone permet simplement de vérifier le choix du service ; elle n'envoie aucun message.</p>
+    <label for="contact-need">Votre besoin</label>
+    <select id="contact-need" name="need">
+      <option value="">À préciser ensemble</option>
+      <option value="site">Site internet</option>
+      <option value="application">Application sur mesure</option>
+      <option value="solutions">Solution du studio</option>
+    </select>
+  </section>
+  <script src="services-demo.js"></script>
+</body>
+</html>
