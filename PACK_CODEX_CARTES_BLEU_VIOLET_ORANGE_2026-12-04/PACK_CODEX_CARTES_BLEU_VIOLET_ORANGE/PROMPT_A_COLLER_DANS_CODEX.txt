@@ -1,0 +1,11 @@
+Applique le nouveau correctif bleu / violet / orange aux trois cartes de services de mon site dans le dépôt actuellement ouvert. Les cartes avec ondes et boutons sont déjà intégrées : il s'agit d'une modification ciblée, pas d'une reconstruction.
+
+Lis 00_LIRE_EN_PREMIER.md puis 01_BRIEF_RETOUR_BLEU_VIOLET_ORANGE.md et ouvre maquette/REFERENCE_BLEU_VIOLET_ORANGE.png. Cette image fournie est la référence la plus récente. Elle remplace la palette pastel caramel / rouge poudré / taupe et la version monochrome pour ces trois cartes.
+
+Résultat attendu : navigateur bleu/cyan pour Votre site internet, smartphone violet/lavande pour Votre application et modules orange/corail/ambre pour Les solutions du studio. Les boutons doivent être assortis : contour bleu, violet ou orange, partie gauche blanche avec Parlons-en, partie droite colorée à séparation oblique et triangle blanc. Garde les fonds blancs et les ondulations grises comme sur l'image : ne remplis pas les cartes d'aplats colorés.
+
+Utilise les NOUVELLES icônes transparentes livrées dans public/studio/services-bvo-v3/. Mets à jour src, srcset, imports et contenu pour ne plus utiliser les anciennes images pastel. Ne recolore pas les anciens pictogrammes avec un filtre CSS et n'applique pas de désaturation aux nouveaux fichiers. Les couleurs et dégradés des boutons sont centralisés dans 02_CONTENUS.json et integration/palette-bvo.css. Le pack contient aussi un exemple autonome et les SVG des ondes et du triangle.
+
+Inspecte et modifie le code existant selon ses conventions. Préserve la forme des cartes et boutons déjà conformes, leurs textes, le contact #contact-form et la présélection du besoin. Conserve entièrement le hero, le logo DS, les vidéos, les cartes de publics et les autres sections. Les vidéos déjà fournies restent autorisées pour le prototype ; aucune nouvelle vidéo n'est requise pour ce changement.
+
+Effectue l'intégration, vérifie les trois cartes sur mobile et ordinateur, les ressources, le clavier, le contact et le build de production. Termine par les modifications et vérifications réellement effectuées. Ne remplace pas le site par l'exemple du pack et ne déploie pas en production dans cette tâche.

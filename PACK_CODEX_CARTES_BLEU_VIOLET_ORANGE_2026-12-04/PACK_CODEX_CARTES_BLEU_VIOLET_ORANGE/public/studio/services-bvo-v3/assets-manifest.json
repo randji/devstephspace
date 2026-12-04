@@ -1,0 +1,109 @@
+{
+  "version": "2026-12-04-bvo-v3",
+  "reference": "maquette/REFERENCE_BLEU_VIOLET_ORANGE.png",
+  "icons": [
+    {
+      "id": "site",
+      "fileBase": "icon-site-bleu",
+      "source": "sources/icon-site-bleu.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.6168,
+      "generated": true,
+      "palette": "Bleu lumineux / cyan",
+      "variants": [
+        {
+          "file": "/studio/services-bvo-v3/icon-site-bleu.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 39930
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 14956
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-site-bleu-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 39930
+        }
+      ]
+    },
+    {
+      "id": "application",
+      "fileBase": "icon-application-violet",
+      "source": "sources/icon-application-violet.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.6643,
+      "generated": true,
+      "palette": "Violet / lavande",
+      "variants": [
+        {
+          "file": "/studio/services-bvo-v3/icon-application-violet.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 36012
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 15218
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-application-violet-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 36012
+        }
+      ]
+    },
+    {
+      "id": "solutions",
+      "fileBase": "icon-solutions-orange",
+      "source": "sources/icon-solutions-orange.png",
+      "sourceWidth": 1254,
+      "sourceHeight": 1254,
+      "alpha": true,
+      "transparentPixelFraction": 0.5379,
+      "generated": true,
+      "palette": "Orange / corail / ambre",
+      "variants": [
+        {
+          "file": "/studio/services-bvo-v3/icon-solutions-orange.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 35352
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 13778
+        },
+        {
+          "file": "/studio/services-bvo-v3/icon-solutions-orange-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 35352
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "file": "/studio/services-bvo-v3/waves.svg",
+      "format": "SVG"
+    },
+    {
+      "file": "/studio/services-bvo-v3/button-triangle.svg",
+      "format": "SVG"
+    }
+  ]
+}

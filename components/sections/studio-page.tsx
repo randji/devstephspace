@@ -26,7 +26,7 @@ export function StudioPage() {
           {studio.services.items.map((service) => (
             <article key={service.id} className={`ds-service-card ds-service-card--${service.id}`}>
               <div className="ds-service-visual" aria-hidden="true">
-                <Image className="ds-service-waves" src="/studio/services-pastel/waves.svg" width={440} height={280} alt="" unoptimized />
+                <Image className="ds-service-waves" src="/studio/services-bvo-v3/waves.svg" width={440} height={280} alt="" unoptimized />
                 <picture className="ds-service-icon">
                   <source srcSet={`${service.iconVariant320} 320w, ${service.iconVariant640} 640w`} sizes="(max-width: 374px) 230px, 275px" type="image/webp" />
                   <Image src={service.icon} width={640} height={640} alt="" unoptimized />
@@ -38,7 +38,7 @@ export function StudioPage() {
                 <ContactLink need={service.contactNeed} className="ds-service-cta">
                   <span className="ds-service-cta-label">Parlons-en<span className="sr-only"> : {service.contactNeed}</span></span>
                   <span className="ds-service-cta-arrow" aria-hidden="true">
-                    <Image src="/studio/services-pastel/button-triangle.svg" width={13} height={16} alt="" unoptimized />
+                    <Image src="/studio/services-bvo-v3/button-triangle.svg" width={13} height={16} alt="" unoptimized />
                   </span>
                 </ContactLink>
               </div>

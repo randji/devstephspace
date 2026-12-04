@@ -1,0 +1,72 @@
+{
+  "version": "2026-12-04-bvo-v3",
+  "section": {
+    "title": "Des outils qui vous font avancer.",
+    "description": "Un site pour être visible. Une application pour vous simplifier la vie."
+  },
+  "defaults": {
+    "contactHref": "#contact-form",
+    "buttonLabel": "Parlons-en",
+    "waves": "/studio/services-bvo-v3/waves.svg",
+    "text": "#202020",
+    "mutedText": "#4A4A4A",
+    "backgroundInstruction": "Conserver le blanc cassé réel du site existant."
+  },
+  "services": [
+    {
+      "id": "site",
+      "title": "Votre site internet",
+      "description": "Présentez votre activité et donnez envie de vous contacter.",
+      "icon": "/studio/services-bvo-v3/icon-site-bleu.webp",
+      "iconVariant320": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+      "iconVariant640": "/studio/services-bvo-v3/icon-site-bleu-640.webp",
+      "tint": "Bleu lumineux / cyan",
+      "buttonAccent": "#356FE4",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons de votre site internet",
+      "contactNeed": "Site internet",
+      "buttonCapGradient": {
+        "angle": "145deg",
+        "start": "#568CF4",
+        "end": "#2D62D8"
+      }
+    },
+    {
+      "id": "application",
+      "title": "Votre application",
+      "description": "Un outil sur mesure pour vos clients et votre quotidien.",
+      "icon": "/studio/services-bvo-v3/icon-application-violet.webp",
+      "iconVariant320": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+      "iconVariant640": "/studio/services-bvo-v3/icon-application-violet-640.webp",
+      "tint": "Violet / lavande",
+      "buttonAccent": "#8844C9",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons de votre application",
+      "contactNeed": "Application sur mesure",
+      "buttonCapGradient": {
+        "angle": "145deg",
+        "start": "#AF6DDD",
+        "end": "#7D2BC1"
+      }
+    },
+    {
+      "id": "solutions",
+      "title": "Les solutions du studio",
+      "description": "Des outils déjà conçus, à adapter à vos besoins.",
+      "icon": "/studio/services-bvo-v3/icon-solutions-orange.webp",
+      "iconVariant320": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+      "iconVariant640": "/studio/services-bvo-v3/icon-solutions-orange-640.webp",
+      "tint": "Orange / corail / ambre",
+      "buttonAccent": "#C45D35",
+      "buttonLabel": "Parlons-en",
+      "buttonAccessibleLabel": "Parlons des solutions du studio",
+      "contactNeed": "Solution du studio",
+      "buttonCapGradient": {
+        "angle": "145deg",
+        "start": "#DF8767",
+        "end": "#C65529"
+      }
+    }
+  ],
+  "priority": "Remplace la palette pastel pour les trois cartes de services uniquement."
+}

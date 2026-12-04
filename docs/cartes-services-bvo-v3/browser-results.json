@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-04T16:36:44.599Z",
+  "widths": [
+    {
+      "width": 320,
+      "viewport": 320,
+      "scrollWidth": 305,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3799,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 7598,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scrollWidth": 375,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3781.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 7563,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scrollWidth": 753,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 3357.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 6715,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "viewport": 1280,
+      "scrollWidth": 1265,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 2615.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 5231,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "pass": true,
+      "points": [
+        {
+          "y": 0,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 900,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 2707.5,
+          "overflow": false,
+          "items": []
+        },
+        {
+          "y": 5415,
+          "overflow": false,
+          "items": []
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Grille de services à 320 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons visibles à 320 px",
+      "pass": true
+    },
+    {
+      "name": "Grille de services à 390 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons visibles à 390 px",
+      "pass": true
+    },
+    {
+      "name": "Grille de services à 768 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons visibles à 768 px",
+      "pass": true
+    },
+    {
+      "name": "Grille de services à 1280 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons visibles à 1280 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons alignés à 1280 px",
+      "pass": true
+    },
+    {
+      "name": "Grille de services à 1440 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons visibles à 1440 px",
+      "pass": true
+    },
+    {
+      "name": "Boutons alignés à 1440 px",
+      "pass": true
+    },
+    {
+      "name": "H1 unique et français",
+      "pass": true
+    },
+    {
+      "name": "Trois publics statiques",
+      "pass": true
+    },
+    {
+      "name": "Textes exacts des publics",
+      "pass": true
+    },
+    {
+      "name": "Trois services distincts",
+      "pass": true
+    },
+    {
+      "name": "Articles et un seul lien par service",
+      "pass": true
+    },
+    {
+      "name": "Textes exacts des services",
+      "pass": true
+    },
+    {
+      "name": "Capsules blanches avec séparation oblique",
+      "pass": true
+    },
+    {
+      "name": "Trois teintes BVO validées",
+      "pass": true
+    },
+    {
+      "name": "Dégradés BVO des extrémités",
+      "pass": true,
+      "details": [
+        "linear-gradient(145deg, rgb(86, 140, 244), rgb(45, 98, 216))",
+        "linear-gradient(145deg, rgb(175, 109, 221), rgb(125, 43, 193))",
+        "linear-gradient(145deg, rgb(223, 135, 103), rgb(198, 85, 41))"
+      ]
+    },
+    {
+      "name": "Nouvelles icônes BVO dans src et srcset",
+      "pass": true
+    },
+    {
+      "name": "Aucun filtre ni opacité sur les cartes et icônes",
+      "pass": true
+    },
+    {
+      "name": "Icônes décoratives et adaptatives",
+      "pass": true
+    },
+    {
+      "name": "Deux projets",
+      "pass": true
+    },
+    {
+      "name": "Ancres valides",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Site internet",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Application sur mesure",
+      "pass": true
+    },
+    {
+      "name": "Besoin prérempli : Solution du studio",
+      "pass": true
+    },
+    {
+      "name": "Sujet Taxi prérempli",
+      "pass": true
+    },
+    {
+      "name": "Formulaire vide refusé",
+      "pass": true
+    },
+    {
+      "name": "E-mail invalide refusé",
+      "pass": true
+    },
+    {
+      "name": "Formulaire valide accepté",
+      "pass": true
+    },
+    {
+      "name": "Repli e-mail réel configuré",
+      "pass": true
+    },
+    {
+      "name": "Aucun faux succès",
+      "pass": true
+    },
+    {
+      "name": "Toutes les images décodées",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Tous les chemins du pack servis en HTTP 200",
+      "pass": true,
+      "details": [
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu-640.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet-640.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange-640.webp",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/waves.svg",
+          "status": 200
+        },
+        {
+          "path": "/studio/services-bvo-v3/button-triangle.svg",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "name": "Trois vidéos silencieuses et posters",
+      "pass": true
+    },
+    {
+      "name": "Pause de toutes les vidéos",
+      "pass": true
+    },
+    {
+      "name": "Reprise des trois vidéos",
+      "pass": true
+    },
+    {
+      "name": "Pause hors écran",
+      "pass": true
+    },
+    {
+      "name": "Cibles de 44 pixels",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Texte à 200% à 320 pixels sans débordement",
+      "pass": true
+    },
+    {
+      "name": "Cartes à 200% sans texte coupé",
+      "pass": true
+    },
+    {
+      "name": "Sans JS : textes et ancres de services",
+      "pass": true
+    },
+    {
+      "name": "Sans JS : navigation réelle au formulaire",
+      "pass": true
+    },
+    {
+      "name": "Sans JS : vidéos statiques",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

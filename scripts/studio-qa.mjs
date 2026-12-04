@@ -44,8 +44,14 @@ check('Textes exacts des publics',content.audiences.every(a=>Array.from(doc.quer
 check('Trois services distincts',doc.querySelectorAll('.ds-service-card').length===3);
 check('Articles et un seul lien par service',Array.from(doc.querySelectorAll('.ds-service-card')).every(card=>card.tagName==='ARTICLE'&&card.querySelectorAll('a,button,[tabindex]').length===1)&&!doc.querySelector('a a'));
 check('Textes exacts des services',content.services.items.every((service,index)=>{const card=doc.querySelectorAll('.ds-service-card')[index];return card.querySelector('h3').textContent===service.title&&card.querySelector('p').textContent===service.description;}));
-check('Capsules blanches avec séparation oblique',Array.from(doc.querySelectorAll('.ds-service-cta')).every(button=>{const css=win.getComputedStyle(button),part=win.getComputedStyle(button,'::before');return css.backgroundColor==='rgb(255, 255, 255)'&&css.borderTopLeftRadius==='999px'&&part.clipPath==='polygon(28% 0px, 100% 0px, 100% 100%, 0px 100%)'&&button.querySelector('.ds-service-cta-arrow img').getAttribute('src')==='/studio/services-pastel/button-triangle.svg';}));
-check('Trois teintes validées',Array.from(doc.querySelectorAll('.ds-service-card')).every((card,index)=>win.getComputedStyle(card).getPropertyValue('--service-accent').trim()===['#ad7852','#b85d61','#94776e'][index]));
+check('Capsules blanches avec séparation oblique',Array.from(doc.querySelectorAll('.ds-service-cta')).every(button=>{const css=win.getComputedStyle(button),part=win.getComputedStyle(button,'::before');return css.backgroundColor==='rgb(255, 255, 255)'&&css.borderTopLeftRadius==='999px'&&part.clipPath==='polygon(28% 0px, 100% 0px, 100% 100%, 0px 100%)'&&button.querySelector('.ds-service-cta-arrow img').getAttribute('src')==='/studio/services-bvo-v3/button-triangle.svg';}));
+check('Trois teintes BVO validées',Array.from(doc.querySelectorAll('.ds-service-card')).every((card,index)=>win.getComputedStyle(card).getPropertyValue('--service-accent').trim()===['#356fe4','#8844c9','#c45d35'][index]));
+const gradients=[['rgb(86, 140, 244)','rgb(45, 98, 216)'],['rgb(175, 109, 221)','rgb(125, 43, 193)'],['rgb(223, 135, 103)','rgb(198, 85, 41)']];
+const actualGradients=Array.from(doc.querySelectorAll('.ds-service-cta')).map(button=>win.getComputedStyle(button,'::before').backgroundImage);
+// Le minificateur peut supprimer les positions 0%/100% implicites.
+check('Dégradés BVO des extrémités',actualGradients.every((background,index)=>background.startsWith('linear-gradient(145deg,')&&gradients[index].every(color=>background.includes(color))),actualGradients);
+check('Nouvelles icônes BVO dans src et srcset',Array.from(doc.querySelectorAll('.ds-service-icon')).every(picture=>{const img=picture.querySelector('img');return img.getAttribute('src').startsWith('/studio/services-bvo-v3/')&&picture.querySelector('source').srcset.split(',').every(candidate=>candidate.trim().startsWith('/studio/services-bvo-v3/'))&&img.currentSrc.includes('/studio/services-bvo-v3/');}));
+check('Aucun filtre ni opacité sur les cartes et icônes',Array.from(doc.querySelectorAll('.ds-service-card,.ds-service-visual,.ds-service-icon,.ds-service-icon img')).every(el=>{const css=win.getComputedStyle(el);return css.filter==='none'&&css.opacity==='1';}));
 check('Icônes décoratives et adaptatives',Array.from(doc.querySelectorAll('.ds-service-icon')).every(picture=>picture.querySelector('source').srcset.includes('320w')&&picture.querySelector('source').srcset.includes('640w')&&picture.querySelector('img').alt===''&&picture.querySelector('img').loading==='lazy'&&win.getComputedStyle(picture.querySelector('img')).opacity==='1'));
 check('Deux projets',doc.querySelectorAll('.project-card').length===2);
 check('Ancres valides',Array.from(doc.querySelectorAll('a[href^="#"]')).every(a=>a.hash.length>1&&doc.getElementById(decodeURIComponent(a.hash.slice(1)))));
@@ -62,7 +68,7 @@ check('Repli e-mail réel configuré',form.getAttribute('action')==='mailto:cont
 check('Aucun faux succès',!doc.querySelector('[role="status"]').textContent.includes('envoyé.'));
 const images=Array.from(doc.images);images.forEach(img=>img.loading='eager');await Promise.all(images.map(img=>img.decode().catch(()=>{})));
 check('Toutes les images décodées',images.every(img=>img.naturalWidth>0),images.filter(img=>!img.naturalWidth).map(img=>img.src));
-const assetPaths=[...content.services.items.flatMap(service=>[service.icon,service.iconVariant320,service.iconVariant640]),'/studio/services-pastel/waves.svg','/studio/services-pastel/button-triangle.svg'];
+const assetPaths=[...content.services.items.flatMap(service=>[service.icon,service.iconVariant320,service.iconVariant640]),'/studio/services-bvo-v3/waves.svg','/studio/services-bvo-v3/button-triangle.svg'];
 const assetResponses=await Promise.all(assetPaths.map(async path=>{const response=await win.fetch(path);return {path,status:response.status};}));
 check('Tous les chemins du pack servis en HTTP 200',assetResponses.every(response=>response.status===200),assetResponses);
 const videos=Array.from(doc.querySelectorAll('video'));videos.forEach(v=>v.load());await delay(800);
@@ -94,7 +100,7 @@ window.scrollTo(0,0);document.getElementById('run').disabled=false;
 http.createServer((req,res)=>{
   if(req.url==='/__qa'){res.setHeader('content-type','text/html; charset=utf-8');res.end(harness);return;}
   if(req.url==='/__qa-report'&&req.method==='POST'){
-    let data='';req.on('data',chunk=>data+=chunk);req.on('end',()=>{fs.mkdirSync('docs/cartes-services-pastel',{recursive:true});fs.writeFileSync('docs/cartes-services-pastel/browser-results.json',data);res.end('ok');});return;
+    let data='';req.on('data',chunk=>data+=chunk);req.on('end',()=>{fs.mkdirSync('docs/cartes-services-bvo-v3',{recursive:true});fs.writeFileSync('docs/cartes-services-bvo-v3/browser-results.json',data);res.end('ok');});return;
   }
   const upstream=http.request({hostname:'127.0.0.1',port:target,path:req.url,method:req.method,headers:{...req.headers,host:'localhost:'+target}},response=>{res.writeHead(response.statusCode,response.headers);response.pipe(res);});
   upstream.on('error',error=>{res.writeHead(502);res.end(error.message);});req.pipe(upstream);

@@ -1,0 +1,25 @@
+/* Variables à raccorder au composant existant.
+   Les sélecteurs ci-dessous correspondent à l'exemple du pack, pas nécessairement
+   aux classes du dépôt. Remplacer aussi les fichiers des icônes. */
+.ds-services-bvo__card--site {
+  --service-accent: #356fe4;
+  --service-cap-bg: linear-gradient(145deg, #568cf4 0%, #2d62d8 100%);
+}
+
+.ds-services-bvo__card--application {
+  --service-accent: #8844c9;
+  --service-cap-bg: linear-gradient(145deg, #af6ddd 0%, #7d2bc1 100%);
+}
+
+.ds-services-bvo__card--solutions {
+  --service-accent: #c45d35;
+  --service-cap-bg: linear-gradient(145deg, #df8767 0%, #c65529 100%);
+}
+
+.ds-services-bvo__cta {
+  border-color: var(--service-accent);
+}
+
+.ds-services-bvo__cta::before {
+  background: var(--service-cap-bg, var(--service-accent));
+}

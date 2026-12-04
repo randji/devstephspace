@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "scope": "Remplacement ciblé de la palette et des icônes des trois services, vérifié localement. Le déploiement en production n'est pas couvert par cette recette.",
+  "reference": "PACK_CODEX_CARTES_BLEU_VIOLET_ORANGE_2026-12-04/PACK_CODEX_CARTES_BLEU_VIOLET_ORANGE/maquette/REFERENCE_BLEU_VIOLET_ORANGE.png",
+  "modifiedApplicationFiles": ["app/config/studio-content.json", "app/studio.css", "components/sections/studio-page.tsx"],
+  "assets": {
+    "directory": "public/studio/services-bvo-v3/",
+    "icons": ["icon-site-bleu.webp", "icon-application-violet.webp", "icon-solutions-orange.webp"],
+    "responsiveVariants": "Toutes les variantes 320 et 640 px pointent vers les nouveaux noms BVO.",
+    "integrity": "12 fichiers identiques au pack par SHA-256 ; les 11 chemins WebP/SVG vérifiés répondent HTTP 200.",
+    "decorations": "Les nouveaux chemins waves.svg et button-triangle.svg servent des fichiers identiques aux décorations précédentes.",
+    "pastel": "Aucun chemin pastel dans le composant ou le contenu actif des services. Anciens fichiers publics conservés, mais inutilisés par les cartes.",
+    "filters": "Aucun filtre de recoloration/désaturation ni opacité appliquée aux cartes et icônes : vérifié dans les styles calculés."
+  },
+  "palette": [
+    { "service": "site", "border": "#356FE4", "capGradient": "145deg, #568CF4 vers #2D62D8" },
+    { "service": "application", "border": "#8844C9", "capGradient": "145deg, #AF6DDD vers #7D2BC1" },
+    { "service": "solutions", "border": "#C45D35", "capGradient": "145deg, #DF8767 vers #C65529" }
+  ],
+  "build": "npm run build : réussi avec Next.js 15.5.29, contrôle TypeScript et génération des pages inclus. Aucune dépendance modifiée.",
+  "lint": "npm run lint : réussi",
+  "browser": "Microsoft Edge sur Windows, build de production local",
+  "automatedReport": "browser-results.json : 47 contrôles réussis, avec 320/390/768/1280/1440 px, zoom texte 200 %, ressources, dégradés, contact et repli sans JavaScript.",
+  "visualChecks": [
+    "Vue desktop 1440 px : trois nouvelles icônes colorées, fond blanc, ondes grises, capsules bicolores à séparation oblique et triangle blanc, boutons alignés.",
+    "Vue mobile 390 px : inspection successive des trois cartes et de leurs boutons, en une colonne, sans découpe ni débordement horizontal.",
+    "Les captures ont été observées dans la session de contrôle ; pas de fichier image de capture enregistré."
+  ],
+  "keyboardAndContact": [
+    "Tab depuis la première carte : un seul arrêt par service, passage au deuxième puis au troisième bouton, avec contour de focus visible.",
+    "Maj+Tab puis Entrée sur Application : navigation vers #contact-form et besoin Application sur mesure sélectionné, vérifiés dans le navigateur.",
+    "Les trois valeurs de besoin et la navigation sans JavaScript ont également été vérifiées par le banc de recette. Aucun e-mail envoyé."
+  ],
+  "preserved": "Structure, tailles et espacements des cartes et capsules, textes, besoins, fond global, ondes, hero, logo DS, vidéos, publics, projets, méthode, formulaire et footer. Logique React du contact et transport mailto inchangés.",
+  "reducedMotion": "Règles CSS existantes conservées sans modification. Émulation navigateur du mouvement réduit non exécutée.",
+  "limitations": [
+    "Les icônes livrées sont des recréations de la référence, comme précisé par le pack. Elles ne sont pas des découpes de la maquette.",
+    "La typographie, les dimensions et les retours de ligne existants sont conservés conformément au périmètre ciblé.",
+    "Tests navigateur limités à Edge avec largeurs d'iframe ; pas de téléphone physique ni de recette Safari/Firefox."
+  ]
+}
