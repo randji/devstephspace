@@ -75,13 +75,11 @@ export default function HeroBanner() {
 
   return <>
     <section ref={hero} className="ds-hero" aria-labelledby="ds-hero-title">
-      <div className="ds-hero__media" aria-hidden="true">
-        {scenes.map((scene) => <div className={`ds-hero__scene ds-hero__scene--${scene}`} key={scene}>
+        {scenes.map((scene) => <div className={`ds-hero__scene ds-hero__scene--${scene}`} key={scene} aria-hidden="true">
           <video muted loop playsInline preload="none" poster={`/studio/posters/${scene}.webp`} tabIndex={-1}>
             <source data-src={`/studio/video/${scene}.mp4`} type="video/mp4" />
           </video>
         </div>)}
-      </div>
       <div className="ds-hero__shade" aria-hidden="true" />
       <header className="ds-hero__header">
         <a className="ds-hero__brand" href="#ds-hero-title" aria-label={`${studio.brand.name}, accueil du studio`}>

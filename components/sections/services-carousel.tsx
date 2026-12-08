@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import Image from "next/image";
 import { studio } from "@/app/config/studio";
 import { ContactLink } from "@/components/contact/contact-link";
@@ -8,6 +8,12 @@ import { ContactLink } from "@/components/contact/contact-link";
 const services = studio.services.items;
 const labels = ["Site internet", "Application", "Solutions"];
 const cycle = (index: number) => (index + services.length) % services.length;
+type Direction = 1 | -1;
+const position = (index: number, active: number) => index === active ? 0 : cycle(index - active) === 1 ? 1 : -1;
+const frame = (x: number, z: number, angle: number, scale: number, opacity = 1): Keyframe => ({
+  transform: `translate(-50%,-50%) translate3d(calc(var(--service-card-width) * ${x}),0,${z}px) rotateY(${angle}deg) scale(${scale})`, opacity,
+});
+const restingFrame = (side: number) => frame(side * .86, side ? -40 : 0, side * -14, side ? .8 : 1);
 
 export function ServicesCarousel() {
   const root = useRef<HTMLDivElement>(null);
@@ -15,7 +21,14 @@ export function ServicesCarousel() {
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const pointer = useRef<{ id: number; x: number; y: number; horizontal: boolean } | null>(null);
   const suppressClickUntil = useRef(0);
+  // Les commandes visent la dernière destination demandée, même pendant une animation.
+  const destination = useRef(0);
+  const queue = useRef<Direction[]>([]);
+  const running = useRef(false);
+  const animations = useRef<Animation[]>([]);
+  const completed = useRef(false);
   const [active, setActive] = useState(0);
+  const [moving, setMoving] = useState<Direction | 0>(0);
   const [enhanced, setEnhanced] = useState(false);
   const [height, setHeight] = useState(460);
   const [reduced, setReduced] = useState(true);
@@ -26,6 +39,20 @@ export function ServicesCarousel() {
   const [manipulating, setManipulating] = useState(false);
   const [paused, setPaused] = useState(false);
   const [interaction, setInteraction] = useState(0);
+
+  const step = useCallback((direction: Direction) => {
+    queue.current.push(direction);
+    destination.current = cycle(destination.current + direction);
+    setInteraction((value) => value + 1);
+  }, []);
+
+  const select = useCallback((index: number, focus = false) => {
+    const next = cycle(index);
+    const distance = cycle(next - destination.current);
+    if (distance) step(distance === 1 ? 1 : -1);
+    else setInteraction((value) => value + 1);
+    if (focus) tabs.current[next]?.focus({ preventScroll: true });
+  }, [step]);
 
   useEffect(() => {
     const element = root.current!;
@@ -49,19 +76,54 @@ export function ServicesCarousel() {
     return () => observer.disconnect();
   }, [enhanced]);
 
-  useEffect(() => {
-    if (!enhanced || reduced || !visible || hidden || hovered || focused || manipulating || paused) return;
-    // Un seul délai, nettoyé à chaque pause, interaction ou changement de carte.
-    const timer = window.setTimeout(() => setActive((index) => cycle(index + 1)), 6000);
-    return () => window.clearTimeout(timer);
-  }, [active, enhanced, reduced, visible, hidden, hovered, focused, manipulating, paused, interaction]);
+  useLayoutEffect(() => {
+    // Le style de repos est déjà appliqué par React avant de retirer le remplissage WAAPI.
+    if (completed.current) {
+      animations.current.forEach((animation) => animation.cancel());
+      animations.current = [];
+      completed.current = false;
+    }
+    if (!enhanced || running.current || !queue.current.length) return;
+    const direction = queue.current.shift()!;
+    const next = cycle(active + direction);
+    if (reduced) { setActive(next); return; }
+    running.current = true;
+    setMoving(direction);
+    animations.current = cards.current.map((card, index) => {
+      const from = position(index, active), to = position(index, next);
+      const recycling = from === -direction && to === direction;
+      // Le recyclage sort légèrement sur le côté, passe à -460px derrière la scène,
+      // puis revient du côté opposé. Même courbe, inversée, pour toutes les cartes.
+      const frames = recycling ? [
+        { ...restingFrame(from), offset: 0 },
+        { ...frame(-direction * 1.02, -180, direction * 10, .74, .94), offset: .22 },
+        { ...frame(0, -460, 0, .66, .86), offset: .5 },
+        { ...frame(direction * 1.02, -180, -direction * 10, .74, .94), offset: .78 },
+        { ...restingFrame(to), offset: 1 },
+      ] : [restingFrame(from), restingFrame(to)];
+      card!.dataset.recycling = String(recycling);
+      return card!.animate(frames, { duration: 900, easing: "ease-in-out", fill: "forwards" });
+    });
+    void Promise.all(animations.current.map((animation) => animation.finished)).then(() => {
+      completed.current = true;
+      running.current = false;
+      setActive(next);
+      setMoving(0);
+    }).catch(() => { /* Annulation uniquement au démontage. */ });
+  }, [active, enhanced, interaction, reduced]);
 
-  function select(index: number, focus = false) {
-    const next = cycle(index);
-    setActive(next);
-    setInteraction((value) => value + 1);
-    if (focus) tabs.current[next]?.focus({ preventScroll: true });
-  }
+  useEffect(() => {
+    if (reduced) animations.current.forEach((animation) => { if (animation.playState !== "finished") animation.finish(); });
+  }, [reduced]);
+
+  useEffect(() => () => { animations.current.forEach((animation) => animation.cancel()); }, []);
+
+  useEffect(() => {
+    if (!enhanced || reduced || moving || !visible || hidden || hovered || focused || manipulating || paused) return;
+    // Un seul délai, nettoyé à chaque pause, interaction ou changement de carte.
+    const timer = window.setTimeout(() => step(1), 6000);
+    return () => window.clearTimeout(timer);
+  }, [active, enhanced, reduced, moving, visible, hidden, hovered, focused, manipulating, paused, interaction, step]);
 
   function keyboard(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     const next = event.key === "ArrowRight" ? index + 1 : event.key === "ArrowLeft" ? index - 1 : event.key === "Home" ? 0 : event.key === "End" ? services.length - 1 : null;
@@ -74,7 +136,7 @@ export function ServicesCarousel() {
     const dx = event.clientX - start.x, dy = event.clientY - start.y;
     if (!cancelled && start.horizontal && Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
       suppressClickUntil.current = performance.now() + 450;
-      select(active + (dx < 0 ? 1 : -1));
+      step(dx < 0 ? 1 : -1);
     }
     pointer.current = null;
     setManipulating(false);
@@ -82,13 +144,14 @@ export function ServicesCarousel() {
   }
 
   return <div ref={root} className="service-carousel" data-enhanced={enhanced || undefined} data-active={services[active].id}
+    data-moving={moving || undefined}
     data-rotating={enhanced && !reduced && visible && !hidden && !hovered && !focused && !manipulating && !paused}
     role="region" aria-roledescription="carrousel" aria-label="Les services du studio"
     onPointerEnter={(event) => { if (event.pointerType === "mouse") setHovered(true); }}
     onPointerLeave={(event) => { if (event.pointerType === "mouse") setHovered(false); }}
     onFocusCapture={() => setFocused(true)}
     onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocused(false); setInteraction((value) => value + 1); } }}>
-    <div className="service-scene" style={{ height: enhanced ? height : undefined }}
+    <div className="service-viewport" onDragStart={(event) => event.preventDefault()}
       onPointerDown={(event) => { if (event.button !== 0) return; pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY, horizontal: false }; setManipulating(true); }}
       onPointerMove={(event) => { const start = pointer.current; if (!start || start.id !== event.pointerId) return;
         if (Math.abs(event.clientX - start.x) > 14 && Math.abs(event.clientX - start.x) > Math.abs(event.clientY - start.y) * 1.2) {
@@ -97,6 +160,7 @@ export function ServicesCarousel() {
       }}
       onPointerUp={(event) => endPointer(event)} onPointerCancel={(event) => endPointer(event, true)}
       onClickCapture={(event) => { if (performance.now() < suppressClickUntil.current) { event.preventDefault(); event.stopPropagation(); } }}>
+      <div className="service-scene" style={{ height: enhanced ? height : undefined }}>
       {services.map((service, index) => {
         const isActive = index === active;
         const position = isActive ? "center" : cycle(index - active) === 1 ? "right" : "left";
@@ -104,7 +168,7 @@ export function ServicesCarousel() {
           id={`service-panel-${service.id}`} className={`ds-service-card ds-service-card--${service.id}`}
           data-position={position} role={enhanced ? "tabpanel" : undefined} aria-labelledby={enhanced ? `service-tab-${service.id}` : `service-title-${service.id}`}
           aria-hidden={enhanced && !isActive ? true : undefined}>
-          <div className="ds-service-content" inert={enhanced && !isActive}>
+          <div className="ds-service-content" inert={enhanced && (!isActive || Boolean(moving))}>
             <div className="ds-service-visual" aria-hidden="true">
               <Image className="ds-service-waves" src="/studio/services-bvo-v3/waves.svg" width={440} height={280} alt="" unoptimized />
               <picture className="ds-service-icon"><source srcSet={`${service.iconVariant320} 320w, ${service.iconVariant640} 640w`} sizes="(max-width: 767px) 185px, 220px" type="image/webp" />
@@ -120,7 +184,7 @@ export function ServicesCarousel() {
           {enhanced && !isActive && <button className="service-select" type="button" tabIndex={-1} onClick={() => select(index)} aria-label={`Afficher ${service.title}`} />}
         </article>;
       })}
-    </div>
+    </div></div>
     {enhanced && <div className="service-controls">
       <div className="service-tabs" role="tablist" aria-label="Choisir un service">
         {services.map((service, index) => <button key={service.id} ref={(element) => { tabs.current[index] = element; }}

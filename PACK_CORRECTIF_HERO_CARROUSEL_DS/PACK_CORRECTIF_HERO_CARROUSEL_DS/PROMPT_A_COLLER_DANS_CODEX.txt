@@ -1,0 +1,9 @@
+Corrige uniquement les trois défauts décrits dans CORRECTIF_CODEX_HERO_CARROUSEL_DS.md. Ouvre les deux références du hero et la vidéo du carrousel incluses.
+
+1. Le texte du hero remonte sur la première vidéo aux petites hauteurs : la règle top:33% est incompatible avec une première bande de 35,2%. Revois le layout pour lier le bloc texte à la rangée peintre et tenir compte de sa vraie hauteur. Vérifie tous les formats demandés, les deux côtés du breakpoint 700 px et le paysage. Ne masque pas le débordement en coupant le texte.
+
+2. Décale réellement la vidéo peintre vers la droite pour dégager son visage et son haut du corps. Ajuste largeur, recadrage et zone de texte comme dans la référence, sans étirement, miroir ou vide visible. Vérifie plusieurs instants de la vidéo et pas seulement le poster. Garde les vidéos d'origine.
+
+3. Le carrousel interpole directement left vers right : la carte de retour traverse le centre. Ajoute un trajet de recyclage par l'arrière ou une phase 3D continue, cohérente dans les deux sens et pour les trois cartes. Vérifie aussi le raccord Solutions → Site et les commandes rapides. Contrôle le milieu des transitions, pas seulement leur état final.
+
+Lis le diagnostic complet, adapte la correction aux sources du dépôt, termine le travail et les vérifications sans me solliciter pour chaque réglage courant. Préserve le reste de la refonte. Ne déploie pas sans instruction explicite. À la fin, montre le hero corrigé et le mouvement réel du carrousel, puis les contrôles effectivement exécutés.
