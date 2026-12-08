@@ -1,0 +1,152 @@
+[
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\brand\\logo-ds-original.png",
+    "bytes": 78411,
+    "reuse": "public\\logoDSteph.png"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\fonts\\lato-bold-latin.woff2",
+    "bytes": 14168,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\fonts\\lato-regular-latin.woff2",
+    "bytes": 13980,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\icons\\arrow-up-right.svg",
+    "bytes": 217,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\icons\\chevron-down.svg",
+    "bytes": 209,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\icons\\close.svg",
+    "bytes": 217,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\icons\\menu.svg",
+    "bytes": 220,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\posters\\artisan.webp",
+    "bytes": 29060,
+    "reuse": "public\\studio\\posters\\artisan.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\posters\\danseur.webp",
+    "bytes": 41782,
+    "reuse": "public\\studio\\posters\\danseur.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\posters\\peintre.webp",
+    "bytes": 30226,
+    "reuse": "public\\studio\\posters\\peintre.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\videos\\artisan.mp4",
+    "bytes": 256488,
+    "reuse": "public\\studio\\video\\artisan.mp4"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\videos\\danseur.mp4",
+    "bytes": 1265511,
+    "reuse": "public\\studio\\video\\danseur.mp4"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\hero-ds\\videos\\peintre.mp4",
+    "bytes": 1773711,
+    "reuse": "public\\studio\\video\\peintre.mp4"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\backgrounds\\ds-relief-desktop.png",
+    "bytes": 943647,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\backgrounds\\ds-relief-desktop.webp",
+    "bytes": 6904,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\backgrounds\\ds-relief-mobile.png",
+    "bytes": 1452154,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\backgrounds\\ds-relief-mobile.webp",
+    "bytes": 5614,
+    "reuse": null
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\images\\portfolio-prototype.webp",
+    "bytes": 91048,
+    "reuse": "public\\studio\\images\\portfolio-prototype.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\images\\projet-taxi-concept.webp",
+    "bytes": 50434,
+    "reuse": "public\\studio\\images\\projet-taxi-concept.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\button-triangle.svg",
+    "bytes": 212,
+    "reuse": "public\\studio\\services-pastel\\button-triangle.svg"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-application-violet-320.webp",
+    "bytes": 15218,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-application-violet-320.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-application-violet-640.webp",
+    "bytes": 36012,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-application-violet.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-application-violet.webp",
+    "bytes": 36012,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-application-violet.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-site-bleu-320.webp",
+    "bytes": 14956,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-site-bleu-320.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-site-bleu-640.webp",
+    "bytes": 39930,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-site-bleu.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-site-bleu.webp",
+    "bytes": 39930,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-site-bleu.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-solutions-orange-320.webp",
+    "bytes": 13778,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-solutions-orange-320.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-solutions-orange-640.webp",
+    "bytes": 35352,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-solutions-orange.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\icon-solutions-orange.webp",
+    "bytes": 35352,
+    "reuse": "public\\studio\\services-bvo-v3\\icon-solutions-orange.webp"
+  },
+  {
+    "pack": "PACK_CODEX_REFONTE_DS\\PACK_CODEX_REFONTE_DS\\public\\studio\\services-bvo-v3\\waves.svg",
+    "bytes": 448,
+    "reuse": "public\\studio\\services-pastel\\waves.svg"
+  }
+]

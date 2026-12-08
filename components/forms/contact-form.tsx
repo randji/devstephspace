@@ -33,6 +33,7 @@ export function ContactForm() {
         <option value="">À préciser ensemble</option>
         {studio.services.items.map((service) => <option key={service.id}>{service.contactNeed}</option>)}
         <option>Projet Taxi entre nous</option>
+        <option>Illustration / conception</option>
       </select></label>
       <label htmlFor="contact-message">{labels.message}<textarea id="contact-message" name="body" required rows={5} maxLength={3000} /></label>
       <p className="form-note">Nom, e-mail et message sont requis. Aucun envoi automatique ni stockage sur ce site.</p>

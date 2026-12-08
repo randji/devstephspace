@@ -4,8 +4,11 @@ import { Footer } from "@/components/layout/footer";
 
 export default function Home() {
   return <>
-    <a className="skip-link" href="#studio">Aller au contenu</a>
-    <main><HeroBanner /><StudioPage /></main>
-    <Footer />
+    <a className="skip-link" href="#publics">Aller au contenu</a>
+    <HeroBanner />
+    <div className="ds-relief-background">
+      <main><StudioPage /></main>
+      <Footer />
+    </div>
   </>;
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "source": "https://devstephspace.vercel.app/logoDSteph.png",
+    "file": "public/hero-ds/brand/logo-ds-original.png",
+    "bytes": 78411
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/posters/danseur.webp",
+    "file": "public/hero-ds/posters/danseur.webp",
+    "bytes": 41782
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/video/danseur.mp4",
+    "file": "public/hero-ds/videos/danseur.mp4",
+    "bytes": 1265511
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/posters/peintre.webp",
+    "file": "public/hero-ds/posters/peintre.webp",
+    "bytes": 30226
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/video/peintre.mp4",
+    "file": "public/hero-ds/videos/peintre.mp4",
+    "bytes": 1773711
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/posters/artisan.webp",
+    "file": "public/hero-ds/posters/artisan.webp",
+    "bytes": 29060
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/video/artisan.mp4",
+    "file": "public/hero-ds/videos/artisan.mp4",
+    "bytes": 256488
+  },
+  {
+    "source": "https://devstephspace.vercel.app/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+    "file": "public/hero-ds/fonts/lato-regular-latin.woff2",
+    "role": "Police Lato actuellement utilisée par le site"
+  },
+  {
+    "source": "https://devstephspace.vercel.app/_next/static/media/6d664cce900333ee-s.p.woff2",
+    "file": "public/hero-ds/fonts/lato-bold-latin.woff2",
+    "role": "Police Lato actuellement utilisée par le site"
+  }
+]

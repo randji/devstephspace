@@ -11,7 +11,7 @@ const compat = new FlatCompat({
 
 const eslintConfig = [
   // Fichier généré et réécrit par Next.js, hors des sources à contrôler.
-  { ignores: ["next-env.d.ts"] },
+  { ignores: ["next-env.d.ts", "PACK_CODEX_*/**", ".tools/**", ".next/**"] },
   ...compat.extends("next/core-web-vitals", "next/typescript"),
   { files: ["tailwind.config.js"], rules: { "@typescript-eslint/no-require-imports": "off" } },
 ];

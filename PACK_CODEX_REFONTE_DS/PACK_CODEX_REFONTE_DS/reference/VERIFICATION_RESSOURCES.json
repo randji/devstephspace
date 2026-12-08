@@ -1,0 +1,8 @@
+{
+  "images": 22,
+  "svg": 6,
+  "videos": 3,
+  "sourceAssets": 22,
+  "requiredSections": "present",
+  "browserRender": "not run: brief and assets only"
+}

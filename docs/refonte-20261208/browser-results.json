@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-08T13:26:26.314Z",
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "heroHeight": 568,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 305,
+          "viewport": 320,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 305,
+          "viewport": 320,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 305,
+          "viewport": 320,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 305,
+          "viewport": 320,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 305,
+          "viewport": 320,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 224,
+      "pass": true
+    },
+    {
+      "width": 360,
+      "height": 700,
+      "heroHeight": 700,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 345,
+          "viewport": 360,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 345,
+          "viewport": 360,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 345,
+          "viewport": 360,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 345,
+          "viewport": 360,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 345,
+          "viewport": 360,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 241.1979217529297,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 740,
+      "heroHeight": 740,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 261.29168701171875,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "heroHeight": 844,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 375,
+          "viewport": 390,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 261.29168701171875,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "heroHeight": 1024,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 753,
+          "viewport": 768,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 753,
+          "viewport": 768,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 753,
+          "viewport": 768,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 753,
+          "viewport": 768,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 753,
+          "viewport": 768,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 320,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "heroHeight": 800,
+      "ctasVisible": true,
+      "points": [
+        {
+          "id": "hero",
+          "scrollWidth": 1265,
+          "viewport": 1280,
+          "overflow": false
+        },
+        {
+          "id": "publics",
+          "scrollWidth": 1265,
+          "viewport": 1280,
+          "overflow": false
+        },
+        {
+          "id": "studio",
+          "scrollWidth": 1265,
+          "viewport": 1280,
+          "overflow": false
+        },
+        {
+          "id": "projets",
+          "scrollWidth": 1265,
+          "viewport": 1280,
+          "overflow": false
+        },
+        {
+          "id": "contact",
+          "scrollWidth": 1265,
+          "viewport": 1280,
+          "overflow": false
+        }
+      ],
+      "triangle": true,
+      "projectColumn": true,
+      "centralCardWidth": 320,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "H1 unique et français",
+      "pass": true
+    },
+    {
+      "name": "Trois publics dans le bon ordre",
+      "pass": true
+    },
+    {
+      "name": "Trois services, trois projets et suite complète",
+      "pass": true
+    },
+    {
+      "name": "Ancres locales valides",
+      "pass": true
+    },
+    {
+      "name": "Flèche du hero vers les publics",
+      "pass": true
+    },
+    {
+      "name": "Première carte Site internet",
+      "pass": true
+    },
+    {
+      "name": "Rotation automatique Site vers Application",
+      "pass": true,
+      "details": "application"
+    },
+    {
+      "name": "Rotation automatique Application vers Solutions",
+      "pass": true,
+      "details": "solutions"
+    },
+    {
+      "name": "Rotation automatique cyclique vers Site",
+      "pass": true,
+      "details": "site"
+    },
+    {
+      "name": "Un seul CTA accessible au centre",
+      "pass": true
+    },
+    {
+      "name": "Balayage synthétique sélectionne Application",
+      "pass": true
+    },
+    {
+      "name": "CTA actif préremplit Application",
+      "pass": true
+    },
+    {
+      "name": "Sélection latérale sans navigation",
+      "pass": true
+    },
+    {
+      "name": "Sélection clavier et focus conservé",
+      "pass": true
+    },
+    {
+      "name": "Pause pendant le focus",
+      "pass": true
+    },
+    {
+      "name": "Pause au survol",
+      "pass": true
+    },
+    {
+      "name": "Pause du carrousel hors écran",
+      "pass": true
+    },
+    {
+      "name": "Pause en arrière-plan",
+      "pass": true
+    },
+    {
+      "name": "Commande de suspension",
+      "pass": true
+    },
+    {
+      "name": "Menu modal ouvert",
+      "pass": true
+    },
+    {
+      "name": "Menu fermé et bonne destination studio",
+      "pass": true,
+      "details": 52.3125
+    },
+    {
+      "name": "Trois vidéos réellement en lecture",
+      "pass": true,
+      "details": [
+        {
+          "paused": false,
+          "time": 0.4694,
+          "ready": 4
+        },
+        {
+          "paused": false,
+          "time": 12.3558,
+          "ready": 4
+        },
+        {
+          "paused": false,
+          "time": 2.5842,
+          "ready": 4
+        }
+      ]
+    },
+    {
+      "name": "Pause des vidéos hors écran",
+      "pass": true
+    },
+    {
+      "name": "Formulaire vide refusé",
+      "pass": true
+    },
+    {
+      "name": "E-mail invalide refusé",
+      "pass": true
+    },
+    {
+      "name": "Formulaire valide accepté",
+      "pass": true
+    },
+    {
+      "name": "Repli e-mail existant et aucun faux succès",
+      "pass": true
+    },
+    {
+      "name": "Images décodées et dimensionnées",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Texte à 200% sans débordement horizontal",
+      "pass": true,
+      "details": 305
+    },
+    {
+      "name": "Mouvement réduit : trois posters sans autoplay",
+      "pass": true
+    },
+    {
+      "name": "Mouvement réduit : pas de rotation",
+      "pass": true
+    },
+    {
+      "name": "Mouvement réduit : trois services sélectionnables",
+      "pass": true
+    },
+    {
+      "name": "Refus autoplay : posters et CTA conservés",
+      "pass": true
+    },
+    {
+      "name": "Pas d’erreur JavaScript observée",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

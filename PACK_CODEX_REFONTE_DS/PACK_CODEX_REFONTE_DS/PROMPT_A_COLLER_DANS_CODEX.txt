@@ -1,0 +1,13 @@
+Je veux intégrer dans mon site DS existant toute la refonte décrite dans ce pack.
+
+Commence par lire BRIEF_CODEX_REFONTE_DS.md, puis ouvre reference/HERO_DS_REFERENCE_VALIDEE.png et les deux croquis dans reference/croquis/. Ce brief consolidé remplace les anciennes consignes de mise en page pour ce travail.
+
+Voici l'ordre final : nouveau hero vidéo validé ; publics en triangle (Artiste à gauche, Indépendant à droite, Association centrée dessous) ; textes du studio puis services dans un carrousel 3D automatique sans flèches ; projets empilés et centrés ; suite actuelle avec méthode, contact et formulaire conservés mais moins larges. Garde le fond blanc cassé à reliefs doux et les icônes de services bleu, violet et orange avec leurs boutons assortis.
+
+Le site doit respirer : cartes plus petites, marges visibles, espaces équilibrés, textes lisibles. Garde les projets en une seule colonne sur ordinateur aussi. Ne réintroduis ni le grand mot DEV-STEPH ni le bouton de pause du hero.
+
+Les médias, fonds, icônes et bases d'intégration utiles sont fournis. Vérifie les fichiers déjà présents dans le dépôt et réutilise-les sans doublons. Adapte les bases au projet, ne crée pas une deuxième page d'accueil et ne remplace pas mes vidéos par une image statique.
+
+Réalise toutes les sections et termine les ajustements jusqu'au bout. Préserve mon travail existant. Ne me sollicite pas pour chaque choix technique courant ou correction CSS. Vérifie le carrousel, le menu, les liens, le formulaire, le mouvement réduit, les formats mobile/tablette/ordinateur et les contrôles du dépôt. Ne déploie pas sans instruction explicite.
+
+À la fin, montre des captures du rendu réel et résume les modifications, les vérifications réellement exécutées et les éventuelles limites restantes. Ne déclare pas terminé si seules certaines sections ont été modifiées.

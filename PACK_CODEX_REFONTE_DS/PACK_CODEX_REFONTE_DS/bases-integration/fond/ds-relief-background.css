@@ -1,0 +1,46 @@
+/* Décor de fond uniquement : à importer dans le CSS global du site. */
+.ds-relief-background {
+  --ds-relief-base: #faf8f6;
+  --ds-relief-texture: url('/studio/backgrounds/ds-relief-desktop.webp');
+  position: relative;
+  isolation: isolate;
+  background-color: var(--ds-relief-base);
+}
+
+.ds-relief-background::before,
+.ds-relief-background::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: -1;
+  pointer-events: none;
+  aspect-ratio: 3 / 2;
+  background: var(--ds-relief-texture) center / 100% 100% no-repeat;
+  opacity: .94;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 80%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 80%, transparent);
+}
+
+.ds-relief-background::before { top: 0; }
+.ds-relief-background::after { bottom: 0; transform: rotate(180deg); }
+
+/* Sur une page courte, un seul décor évite d'accumuler les reliefs. */
+.ds-relief-background--simple::after { display: none; }
+
+@media (max-width: 767px) {
+  .ds-relief-background {
+    --ds-relief-texture: url('/studio/backgrounds/ds-relief-mobile.webp');
+  }
+  .ds-relief-background::before,
+  .ds-relief-background::after {
+    aspect-ratio: 941 / 1672;
+    opacity: .90;
+  }
+}
+
+/* Sans prise en charge des masques, la couleur unie évite un bord de raster visible. */
+@supports not ((mask-image: linear-gradient(#000, transparent)) or (-webkit-mask-image: linear-gradient(#000, transparent))) {
+  .ds-relief-background::before,
+  .ds-relief-background::after { display: none; }
+}

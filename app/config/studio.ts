@@ -8,7 +8,7 @@ export const studio = {
   contact: { ...content.contact, email: siteConfig.email },
   portfolio: {
     url: content.projects.items[0].candidateDemoUrl!,
-    verifiedOn: "2026-12-03", // Réponse HTTP 200 vérifiée.
+    verifiedOn: "2026-12-08",
     image: "/studio/images/portfolio-prototype.webp",
   },
 };

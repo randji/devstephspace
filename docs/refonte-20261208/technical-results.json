@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08T13:33:53.969Z",
+  "resources": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/mentions-legales",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/logoDSteph.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "path": "/studio/video/danseur.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "path": "/studio/posters/danseur.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/video/peintre.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "path": "/studio/posters/peintre.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/video/artisan.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "path": "/studio/posters/artisan.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/public-artiste.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/public-association.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/public-independant.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/portfolio-prototype.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/projet-taxi-concept.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/images/methode-atelier.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/backgrounds/ds-relief-desktop.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/backgrounds/ds-relief-mobile.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "path": "/studio/services-bvo-v3/waves.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "path": "/studio/services-bvo-v3/button-triangle.svg",
+      "status": 200,
+      "type": "image/svg+xml"
+    }
+  ],
+  "originals": [
+    {
+      "path": "public/logoDSteph.png",
+      "unchanged": true,
+      "sha256": "40ef624a67202385682a4fb271adceb8fdfafe2d31ba11fab1b60056e66670b5"
+    },
+    {
+      "path": "public/studio/video/danseur.mp4",
+      "unchanged": true,
+      "sha256": "a8674f5f777e1421d1c0becad9c28c86dca0bbb75ab7331d1319ced46d6ab4b6"
+    },
+    {
+      "path": "public/studio/posters/danseur.webp",
+      "unchanged": true,
+      "sha256": "a7da4f71a7d4bd648e89f81d3ca85e9e1d77dcd5e1fa7756edcfb40e3a99d27a"
+    },
+    {
+      "path": "public/studio/video/peintre.mp4",
+      "unchanged": true,
+      "sha256": "1c038e31a705f07167ae244d7989db726629bb7ae9bfabfa4faddf242408e24a"
+    },
+    {
+      "path": "public/studio/posters/peintre.webp",
+      "unchanged": true,
+      "sha256": "4304a80cff05befa4dc5e96e3759e090a21560e64b54a9f6f200bbcc1f83725e"
+    },
+    {
+      "path": "public/studio/video/artisan.mp4",
+      "unchanged": true,
+      "sha256": "9d66e447937138c49fc586a3a241ae59f785dc2333eced3b1b841475b6267026"
+    },
+    {
+      "path": "public/studio/posters/artisan.webp",
+      "unchanged": true,
+      "sha256": "eb3f82fef6cea0c2275349b3db6c95edcd0906cdf0da013f56a1831b13d37cdf"
+    }
+  ],
+  "duplicateIds": [],
+  "allImagesDimensioned": true,
+  "french": true,
+  "singleH1": true,
+  "renderedServicesWithoutJS": true,
+  "renderedProjects": true,
+  "pass": true
+}

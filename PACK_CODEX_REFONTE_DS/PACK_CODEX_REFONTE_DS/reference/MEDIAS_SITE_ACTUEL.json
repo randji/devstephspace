@@ -1,0 +1,67 @@
+[
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-site-bleu.webp",
+    "file": "public/studio/services-bvo-v3/icon-site-bleu.webp",
+    "bytes": 39930
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-site-bleu-320.webp",
+    "file": "public/studio/services-bvo-v3/icon-site-bleu-320.webp",
+    "bytes": 14956
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-site-bleu-640.webp",
+    "file": "public/studio/services-bvo-v3/icon-site-bleu-640.webp",
+    "bytes": 39930
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-application-violet.webp",
+    "file": "public/studio/services-bvo-v3/icon-application-violet.webp",
+    "bytes": 36012
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-application-violet-320.webp",
+    "file": "public/studio/services-bvo-v3/icon-application-violet-320.webp",
+    "bytes": 15218
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-application-violet-640.webp",
+    "file": "public/studio/services-bvo-v3/icon-application-violet-640.webp",
+    "bytes": 36012
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-solutions-orange.webp",
+    "file": "public/studio/services-bvo-v3/icon-solutions-orange.webp",
+    "bytes": 35352
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+    "file": "public/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+    "bytes": 13778
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/icon-solutions-orange-640.webp",
+    "file": "public/studio/services-bvo-v3/icon-solutions-orange-640.webp",
+    "bytes": 35352
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/waves.svg",
+    "file": "public/studio/services-bvo-v3/waves.svg",
+    "bytes": 448
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/services-bvo-v3/button-triangle.svg",
+    "file": "public/studio/services-bvo-v3/button-triangle.svg",
+    "bytes": 212
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/images/portfolio-prototype.webp",
+    "file": "public/studio/images/portfolio-prototype.webp",
+    "bytes": 91048
+  },
+  {
+    "source": "https://devstephspace.vercel.app/studio/images/projet-taxi-concept.webp",
+    "file": "public/studio/images/projet-taxi-concept.webp",
+    "bytes": 50434
+  }
+]
