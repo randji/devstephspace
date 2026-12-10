@@ -1,0 +1,215 @@
+[
+  {
+    "id": "hero-devices",
+    "role": "Hero — ordinateur et téléphone",
+    "alt": "Aperçu illustratif d’un portfolio de danse sur ordinateur et téléphone.",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/hero-devices.png",
+    "sourceDimensions": [
+      1536,
+      1024
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      254
+    ],
+    "variants": [
+      {
+        "path": "assets/hero-devices.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 113098
+      },
+      {
+        "path": "assets/hero-devices-768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 56302
+      }
+    ]
+  },
+  {
+    "id": "demo-danse",
+    "role": "Démonstration — image fixe",
+    "alt": "Danseur contemporain sur une scène sombre.",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/demo-danse.png",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "alpha": false,
+    "alphaExtrema": null,
+    "variants": [
+      {
+        "path": "assets/demo-danse.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 60868
+      },
+      {
+        "path": "assets/demo-danse-768.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 29662
+      },
+      {
+        "path": "assets/demo-danse-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 14792
+      }
+    ]
+  },
+  {
+    "id": "pricing-presentation",
+    "role": "Offre Présentation",
+    "alt": "",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/pricing-presentation.png",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "variants": [
+      {
+        "path": "assets/pricing-presentation.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 57414
+      },
+      {
+        "path": "assets/pricing-presentation-384.webp",
+        "width": 384,
+        "height": 288,
+        "bytes": 20744
+      }
+    ]
+  },
+  {
+    "id": "pricing-portfolio",
+    "role": "Offre Portfolio",
+    "alt": "",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/pricing-portfolio.png",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "variants": [
+      {
+        "path": "assets/pricing-portfolio.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 52640
+      },
+      {
+        "path": "assets/pricing-portfolio-384.webp",
+        "width": 384,
+        "height": 288,
+        "bytes": 20700
+      }
+    ]
+  },
+  {
+    "id": "icon-video",
+    "role": "Bénéfice — vidéos",
+    "alt": "",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/icon-video.png",
+    "sourceDimensions": [
+      1254,
+      1254
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "variants": [
+      {
+        "path": "assets/icon-video.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 19452
+      },
+      {
+        "path": "assets/icon-video-192.webp",
+        "width": 192,
+        "height": 192,
+        "bytes": 7768
+      }
+    ]
+  },
+  {
+    "id": "icon-projets",
+    "role": "Bénéfice — projets",
+    "alt": "",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/icon-projets.png",
+    "sourceDimensions": [
+      1254,
+      1254
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "variants": [
+      {
+        "path": "assets/icon-projets.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 21552
+      },
+      {
+        "path": "assets/icon-projets-192.webp",
+        "width": 192,
+        "height": 192,
+        "bytes": 8092
+      }
+    ]
+  },
+  {
+    "id": "icon-contact",
+    "role": "Bénéfice — contact",
+    "alt": "",
+    "origin": "Illustration générée par IA, non capture documentaire",
+    "source": "assets/sources/icon-contact.png",
+    "sourceDimensions": [
+      1254,
+      1254
+    ],
+    "alpha": true,
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "variants": [
+      {
+        "path": "assets/icon-contact.webp",
+        "width": 384,
+        "height": 384,
+        "bytes": 13818
+      },
+      {
+        "path": "assets/icon-contact-192.webp",
+        "width": 192,
+        "height": 192,
+        "bytes": 5738
+      }
+    ]
+  }
+]

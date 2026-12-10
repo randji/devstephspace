@@ -17,6 +17,16 @@ npm run build
 npm start
 ```
 
+## Portfolio artiste
+
+La page de vente est disponible sur `/portfolio-artiste`, avec un lien depuis le projet Portfolio de l’accueil. Les textes et les deux offres viennent de `app/config/portfolio-content.json`. Les sept WebP séparés du pack sont dans `public/studio/portfolio-artiste/` ; la maquette n’est pas utilisée comme image de page.
+
+Les variables `--pf-btn-*` au début de `app/portfolio-artiste/portfolio.css` centralisent la teinte, les opacités, l’angle, le texte et les contours des boutons. Le dégradé finit à alpha zéro, y compris au survol. La finition reste facilement ajustable.
+
+Le contact réutilise le formulaire existant et son adresse configurée. `?offre=presentation` et `?offre=portfolio` conservent la formule au rechargement, au retour navigateur et dans l’e-mail préparé. Aucun serveur d’envoi ni stockage de coordonnées n’a été ajouté. La canonical et l’image sociale absolue sont activées uniquement si `NEXT_PUBLIC_SITE_URL` contient le domaine réel confirmé, sous forme d’URL absolue ; aucun domaine de production n’est présumé.
+
+Après build et démarrage local, `node scripts/portfolio-artiste-qa.mjs` utilise Chrome et l’installation de `playwright-core` déjà présente dans `.tools/browser-qa/`. La comparaison des originaux utilise le pack fourni conservé à la racine. Résultats, captures et limites : [compte rendu Portfolio artiste](docs/portfolio-artiste/COMPTE_RENDU.md). Publication uniquement par le circuit GitHub → Vercel du projet, après autorisation du propriétaire.
+
 Lato est chargée par `next/font/local` depuis les deux fichiers de `app/fonts/`. Aucun téléchargement Google Fonts n'est nécessaire au build.
 
 ## Contenu et contact

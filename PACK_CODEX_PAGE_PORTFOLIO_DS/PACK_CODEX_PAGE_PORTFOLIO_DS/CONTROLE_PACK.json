@@ -1,0 +1,19 @@
+{
+  "asset_count": 7,
+  "optimized_webp_bytes": 502640,
+  "transparent_assets": 6,
+  "checks": [
+    "Images lisibles par Pillow",
+    "Dimensions et tailles enregistrées",
+    "Canal alpha présent pour les six visuels isolés",
+    "JSON valides",
+    "SVG bien formés",
+    "Prix et listes vérifiés",
+    "Aucun fichier vidéo annoncé comme fourni"
+  ],
+  "limits": [
+    "Pack documentaire et médias préparés ; dépôt DS Studio non modifié",
+    "Build et recette responsive à effectuer par Codex dans le dépôt",
+    "Finition des boutons à affiner"
+  ]
+}

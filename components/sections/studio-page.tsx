@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { studio } from "@/app/config/studio";
 import { ContactForm } from "@/components/forms/contact-form";
 import { ContactLink } from "@/components/contact/contact-link";
@@ -48,6 +49,7 @@ export function StudioPage() {
             </figure>
             <h3>{studio.projects.items[0].title}</h3><p>{studio.projects.items[0].description}</p>
             <a className="text-link" href={studio.portfolio.url} target="_blank" rel="noreferrer">Voir le prototype<span className="sr-only"> (nouvel onglet)</span></a>
+            <p><Link className="text-link" href="/portfolio-artiste">Découvrir les formules Portfolio artiste</Link></p>
           </article>
           <article className="project-card">
             <figure className="project-visual">

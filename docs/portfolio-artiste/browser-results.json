@@ -1,0 +1,1014 @@
+{
+  "date": "2026-12-10T12:28:31.803Z",
+  "browser": "158.0.8127.38",
+  "origin": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "Route de production locale répond 200",
+      "pass": true
+    },
+    {
+      "name": "Responsive 320 × 568, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 360 × 740, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 390 × 844, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 768 × 1024, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 1024 × 800, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 1280 × 900, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Responsive 1440 × 1000, CTA entiers et tarifs alignés/empilés",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Texte à 200 % sur 320px sans débordement",
+      "pass": true,
+      "details": {
+        "scrollWidth": 320,
+        "outside": [],
+        "clippedButtons": []
+      }
+    },
+    {
+      "name": "Texte à 200 % sur 390px sans débordement",
+      "pass": true,
+      "details": {
+        "scrollWidth": 390,
+        "outside": [],
+        "clippedButtons": []
+      }
+    },
+    {
+      "name": "Texte à 200 % sur 768px sans débordement",
+      "pass": true,
+      "details": {
+        "scrollWidth": 768,
+        "outside": [],
+        "clippedButtons": []
+      }
+    },
+    {
+      "name": "Texte à 200 % sur 1440px sans débordement",
+      "pass": true,
+      "details": {
+        "scrollWidth": 1440,
+        "outside": [],
+        "clippedButtons": []
+      }
+    },
+    {
+      "name": "H1 unique, métadonnées et français",
+      "pass": true
+    },
+    {
+      "name": "Toutes les ancres locales existent",
+      "pass": true
+    },
+    {
+      "name": "Image de démo liée, aucun faux lecteur",
+      "pass": true
+    },
+    {
+      "name": "Tous les CTA démo utilisent la destination vérifiée",
+      "pass": true
+    },
+    {
+      "name": "Images décodées et hero entier",
+      "pass": true
+    },
+    {
+      "name": "Capsules : dégradé très clair et fin alpha zéro",
+      "pass": true
+    },
+    {
+      "name": "Survol sans aplat",
+      "pass": true
+    },
+    {
+      "name": "Contraste des capsules au moins 4,5:1 sur leurs fonds",
+      "pass": true,
+      "details": 9.227736572917381
+    },
+    {
+      "name": "Lien d’évitement premier au clavier",
+      "pass": true
+    },
+    {
+      "name": "Lien d’évitement mène au contenu",
+      "pass": true
+    },
+    {
+      "name": "Menu clavier modal et focus intérieur",
+      "pass": true
+    },
+    {
+      "name": "Focus contenu dans le menu",
+      "pass": true
+    },
+    {
+      "name": "Escape ferme et restitue le focus",
+      "pass": true
+    },
+    {
+      "name": "Menu : destination visible et focus transféré",
+      "pass": true
+    },
+    {
+      "name": "Choix Présentation préremplit formulaire et URL",
+      "pass": true
+    },
+    {
+      "name": "Changer d’offre préserve le brouillon",
+      "pass": true
+    },
+    {
+      "name": "Retour navigateur synchronise l’offre",
+      "pass": true
+    },
+    {
+      "name": "Rechargement conserve l’offre",
+      "pass": true
+    },
+    {
+      "name": "Sélecteur synchronise l’URL",
+      "pass": true
+    },
+    {
+      "name": "Contact e-mail direct conserve la formule",
+      "pass": true
+    },
+    {
+      "name": "Formulaire vide refusé",
+      "pass": true
+    },
+    {
+      "name": "E-mail invalide refusé",
+      "pass": true
+    },
+    {
+      "name": "Formulaire valide accepté",
+      "pass": true
+    },
+    {
+      "name": "Focus clavier bouton visible",
+      "pass": true
+    },
+    {
+      "name": "E-mail réel préparé avec destinataire, offre, prix et message",
+      "pass": true,
+      "details": {
+        "destination": "contact@devsteph.fr",
+        "subject": "Votre projet — Portfolio — à partir de 790 €"
+      }
+    },
+    {
+      "name": "Aucun faux succès d’envoi",
+      "pass": true
+    },
+    {
+      "name": "Aucune donnée de formulaire stockée",
+      "pass": true
+    },
+    {
+      "name": "Offre inconnue ignorée",
+      "pass": true
+    },
+    {
+      "name": "Mouvement réduit respecté",
+      "pass": true
+    },
+    {
+      "name": "Sept vrais assets, alpha conservé, aucune retouche",
+      "pass": true
+    },
+    {
+      "name": "Nouvelle page accessible depuis l’accueil",
+      "pass": true
+    },
+    {
+      "name": "Contact existant de l’accueil préservé",
+      "pass": true
+    },
+    {
+      "name": "Lien interne /mentions-legales",
+      "pass": true
+    },
+    {
+      "name": "Lien interne /portfolio-artiste",
+      "pass": true
+    },
+    {
+      "name": "Contenu et contact lisibles sans JavaScript",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript ou réponse locale en échec",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Ouvrir le menu",
+          "width": 44,
+          "height": 46,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 280,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 280,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 230,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 230,
+          "height": 74.78125,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 243.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 246,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 20,
+          "y": 2730.109375,
+          "width": 280,
+          "height": 759.5625,
+          "top": 2730.109375,
+          "right": 300,
+          "bottom": 3489.671875,
+          "left": 20
+        },
+        {
+          "x": 20,
+          "y": 3509.671875,
+          "width": 280,
+          "height": 846.734375,
+          "top": 3509.671875,
+          "right": 300,
+          "bottom": 4356.40625,
+          "left": 20
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "scrollWidth": 360,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Ouvrir le menu",
+          "width": 44,
+          "height": 46,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 320,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 320,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 270,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 270,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 243.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 286,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 20,
+          "y": 2662.984375,
+          "width": 320,
+          "height": 706.78125,
+          "top": 2662.984375,
+          "right": 340,
+          "bottom": 3369.765625,
+          "left": 20
+        },
+        {
+          "x": 20,
+          "y": 3389.765625,
+          "width": 320,
+          "height": 793.953125,
+          "top": 3389.765625,
+          "right": 340,
+          "bottom": 4183.71875,
+          "left": 20
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Ouvrir le menu",
+          "width": 44,
+          "height": 46,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 350,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 350,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 300,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 300,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 243.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 316,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 20,
+          "y": 2601.8125,
+          "width": 350,
+          "height": 706.78125,
+          "top": 2601.8125,
+          "right": 370,
+          "bottom": 3308.59375,
+          "left": 20
+        },
+        {
+          "x": 20,
+          "y": 3328.59375,
+          "width": 350,
+          "height": 793.953125,
+          "top": 3328.59375,
+          "right": 370,
+          "bottom": 4122.546875,
+          "left": 20
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Ouvrir le menu",
+          "width": 44,
+          "height": 46,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 239.921875,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 213.859375,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 292,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 292,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 251.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 596.5625,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 32,
+          "y": -347.796875,
+          "width": 342,
+          "height": 842.390625,
+          "top": -347.796875,
+          "right": 374,
+          "bottom": 494.59375,
+          "left": 32
+        },
+        {
+          "x": 394,
+          "y": -347.796875,
+          "width": 342,
+          "height": 842.390625,
+          "top": -347.796875,
+          "right": 736,
+          "bottom": 494.59375,
+          "left": 394
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 800,
+      "scrollWidth": 1024,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 239.921875,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 213.859375,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 402.5625,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 402.5625,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 251.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 586,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 32,
+          "y": -999.03125,
+          "width": 466,
+          "height": 842.390625,
+          "top": -999.03125,
+          "right": 498,
+          "bottom": -156.640625,
+          "left": 32
+        },
+        {
+          "x": 526,
+          "y": -999.03125,
+          "width": 466,
+          "height": 842.390625,
+          "top": -999.03125,
+          "right": 992,
+          "bottom": -156.640625,
+          "left": 526
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "scrollWidth": 1280,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Parlons de votre projet",
+          "width": 221.53125,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 239.921875,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 213.859375,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 407.21875,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 407.21875,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 251.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 586,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 140,
+          "y": -794.015625,
+          "width": 486,
+          "height": 842.390625,
+          "top": -794.015625,
+          "right": 626,
+          "bottom": 48.375,
+          "left": 140
+        },
+        {
+          "x": 654,
+          "y": -794.015625,
+          "width": 486,
+          "height": 842.390625,
+          "top": -794.015625,
+          "right": 1140,
+          "bottom": 48.375,
+          "left": 654
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "bad": [],
+      "buttons": [
+        {
+          "text": "Parlons de votre projet",
+          "width": 221.53125,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 239.921875,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Voir la démonstration",
+          "width": 213.859375,
+          "height": 47.09375,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.12) 0px, rgba(219, 201, 183, 0.043) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Explorer le portfolio démo",
+          "width": 256.03125,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Choisir Présentation",
+          "width": 397.625,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 397.625,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Parlons de votre portfolio",
+          "width": 251.359375,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        },
+        {
+          "text": "Préparer mon e-mail",
+          "width": 586,
+          "height": 48.390625,
+          "clipped": false,
+          "gradient": "linear-gradient(105deg, rgba(219, 201, 183, 0.24) 0px, rgba(219, 201, 183, 0.1) 45%, rgba(219, 201, 183, 0) 100%)",
+          "background": "rgba(0, 0, 0, 0)",
+          "radius": "999px"
+        }
+      ],
+      "cards": [
+        {
+          "x": 220,
+          "y": -704.84375,
+          "width": 486,
+          "height": 842.390625,
+          "top": -704.84375,
+          "right": 706,
+          "bottom": 137.546875,
+          "left": 220
+        },
+        {
+          "x": 734,
+          "y": -704.84375,
+          "width": 486,
+          "height": 842.390625,
+          "top": -704.84375,
+          "right": 1220,
+          "bottom": 137.546875,
+          "left": 734
+        }
+      ],
+      "aligned": true,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "externalProtocolMessages": [],
+  "media": [
+    {
+      "file": "demo-danse.webp",
+      "width": 1280,
+      "height": 720,
+      "alpha": false,
+      "cornerAlpha": 255,
+      "identicalToPack": true
+    },
+    {
+      "file": "hero-devices.webp",
+      "width": 1200,
+      "height": 800,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    },
+    {
+      "file": "icon-contact.webp",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    },
+    {
+      "file": "icon-projets.webp",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    },
+    {
+      "file": "icon-video.webp",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    },
+    {
+      "file": "pricing-portfolio.webp",
+      "width": 768,
+      "height": 576,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    },
+    {
+      "file": "pricing-presentation.webp",
+      "width": 768,
+      "height": 576,
+      "alpha": true,
+      "cornerAlpha": 0,
+      "identicalToPack": true
+    }
+  ],
+  "pass": true
+}

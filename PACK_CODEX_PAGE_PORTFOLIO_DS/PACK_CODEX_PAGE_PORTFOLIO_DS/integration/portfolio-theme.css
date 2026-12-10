@@ -1,0 +1,43 @@
+/* Base légère optionnelle, à adapter aux composants du dépôt. */
+.portfolio-page {
+  --pf-bg: #faf8f6;
+  --pf-text: #211d1a;
+  --pf-muted: #59524c;
+  --pf-accent: #8b4e31;
+  color: var(--pf-text);
+  background: var(--pf-bg);
+  position: relative;
+  isolation: isolate;
+}
+.portfolio-page .pf-container {
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+}
+.portfolio-page .pf-section { padding-block: clamp(2.5rem,5vw,4rem); }
+.portfolio-page .pf-section + .pf-section { margin-block-start: clamp(1rem,3vw,2rem); }
+.portfolio-page .pf-muted { color: var(--pf-muted); line-height: 1.65; }
+.portfolio-page .pf-anchor { scroll-margin-block-start: 6rem; }
+.portfolio-page .pf-relief { position: relative; isolation: isolate; }
+.portfolio-page .pf-relief::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 100% 20%,rgba(255,255,255,.7) 0%,rgba(255,255,255,0) 55%),
+    linear-gradient(160deg,transparent 58%,rgba(228,225,222,.10) 59%,rgba(255,255,255,.38) 66%,transparent 73%);
+}
+.portfolio-page .pf-price-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 28px;
+  padding: clamp(1.5rem,3.2vw,2.5rem);
+  background: linear-gradient(145deg,rgba(255,255,255,.70),rgba(255,255,255,.20));
+  box-shadow: 0 14px 36px rgba(45,34,26,.045);
+}
+.portfolio-page .pf-price-card .pf-button { margin-block-start: auto; }
+@media(min-width:768px) {
+  .portfolio-page .pf-container { width: min(100% - 64px,1200px); }
+}

@@ -1,0 +1,66 @@
+/* Base à ajuster : la finition des boutons reste à affiner avec le client.
+   Scoper au wrapper .portfolio-page pour conserver le reste de DS Studio. */
+.portfolio-page {
+  --pf-btn-tint: 219, 201, 183;
+  --pf-btn-start-alpha: .24;
+  --pf-btn-mid-alpha: .10;
+  --pf-btn-angle: 105deg;
+  --pf-btn-ink: #59351f;
+  --pf-btn-border: rgba(130, 102, 79, .12);
+  --pf-focus: #75503a;
+}
+.portfolio-page .pf-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  box-sizing: border-box;
+  padding: .8rem 1.35rem;
+  border: 1px solid var(--pf-btn-border);
+  border-radius: 999px;
+  color: var(--pf-btn-ink);
+  background: linear-gradient(var(--pf-btn-angle),
+    rgba(var(--pf-btn-tint), var(--pf-btn-start-alpha)) 0%,
+    rgba(var(--pf-btn-tint), var(--pf-btn-mid-alpha)) 45%,
+    rgba(var(--pf-btn-tint), 0) 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 2px 6px rgba(50,35,25,.035);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.portfolio-page .pf-button--secondary {
+  --pf-btn-start-alpha: .12;
+  --pf-btn-mid-alpha: .045;
+}
+.portfolio-page .pf-button > svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  flex: 0 0 auto;
+  transition: transform .2s ease;
+}
+@media (hover: hover) {
+  .portfolio-page .pf-button:hover {
+    border-color: rgba(130,102,79,.24);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 3px 8px rgba(50,35,25,.055);
+  }
+  .portfolio-page .pf-button:hover > svg { transform: translate(2px,-2px); }
+}
+.portfolio-page .pf-button:focus-visible {
+  outline: 2px solid var(--pf-focus);
+  outline-offset: 4px;
+}
+@media (max-width: 420px) {
+  .portfolio-page .pf-actions { display: grid; gap: .75rem; }
+  .portfolio-page .pf-actions .pf-button { inline-size: 100%; padding-inline: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-page .pf-button,
+  .portfolio-page .pf-button > svg { transition: none; }
+  .portfolio-page .pf-button:hover > svg { transform: none; }
+}

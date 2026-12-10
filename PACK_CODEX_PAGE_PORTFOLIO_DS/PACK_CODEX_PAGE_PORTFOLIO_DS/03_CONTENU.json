@@ -1,0 +1,159 @@
+{
+  "routeSuggestion": "/portfolio-artiste",
+  "demoUrlToVerify": "https://portfolioartist-eosin.vercel.app/",
+  "brand": "DS Studio",
+  "anchors": {
+    "hero": "portfolio",
+    "method": "votre-site",
+    "pricing": "tarifs",
+    "contact": "contact-portfolio"
+  },
+  "navigation": [
+    {
+      "label": "Le portfolio",
+      "href": "#portfolio"
+    },
+    {
+      "label": "Votre site",
+      "href": "#votre-site"
+    },
+    {
+      "label": "Les tarifs",
+      "href": "#tarifs"
+    }
+  ],
+  "hero": {
+    "eyebrow": "PORTFOLIOS POUR ARTISTES",
+    "title": "Votre talent mérite une scène en ligne.",
+    "accentText": "une scène en ligne.",
+    "description": "Un site à votre image pour présenter vos vidéos, valoriser vos projets et faciliter les contacts professionnels.",
+    "primaryCta": "Parlons de votre portfolio",
+    "secondaryCta": "Voir la démonstration",
+    "audience": "Danseurs · Chorégraphes · Artistes",
+    "asset": "hero-devices",
+    "caption": "Aperçu illustratif du portfolio"
+  },
+  "benefitsTitle": "Votre univers, enfin réuni.",
+  "benefits": [
+    {
+      "title": "Vos vidéos à l’honneur",
+      "description": "Une expérience immersive.",
+      "asset": "icon-video"
+    },
+    {
+      "title": "Vos projets mis en lumière",
+      "description": "Votre parcours, vos créations.",
+      "asset": "icon-projets"
+    },
+    {
+      "title": "Des contacts facilités",
+      "description": "De nouvelles collaborations.",
+      "asset": "icon-contact"
+    }
+  ],
+  "demo": {
+    "eyebrow": "DÉCOUVREZ L’EXPÉRIENCE",
+    "title": "Un portfolio qui se regarde. Et qui se partage.",
+    "description": "Pensé pour le téléphone comme pour l’ordinateur.",
+    "cta": "Explorer le portfolio démo",
+    "asset": "demo-danse",
+    "type": "still-image",
+    "accessibleLinkName": "Découvrir le portfolio de démonstration"
+  },
+  "method": {
+    "title": "De votre idée à votre site en ligne.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "On échange",
+        "description": "Vos envies, votre univers."
+      },
+      {
+        "number": "02",
+        "title": "Je personnalise",
+        "description": "Vos photos, vidéos et textes."
+      },
+      {
+        "number": "03",
+        "title": "Vous partagez",
+        "description": "Votre portfolio est prêt."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Deux formules pour votre univers.",
+    "description": "Une présence en ligne adaptée à vos besoins.",
+    "offers": [
+      {
+        "id": "presentation",
+        "title": "Présentation",
+        "subtitle": "Une page pour vous faire connaître.",
+        "amount": 300,
+        "currency": "EUR",
+        "startingAt": false,
+        "displayPrice": "300 €",
+        "payment": "Paiement unique",
+        "asset": "pricing-presentation",
+        "features": [
+          "1 page claire et élégante",
+          "1 vidéo et jusqu’à 6 photos",
+          "Couleurs adaptées à votre univers",
+          "Contact et réseaux sociaux",
+          "1 série de retouches"
+        ],
+        "cta": "Choisir Présentation"
+      },
+      {
+        "id": "portfolio",
+        "title": "Portfolio",
+        "subtitle": "Un écrin pour vos projets et votre identité.",
+        "amount": 790,
+        "currency": "EUR",
+        "startingAt": true,
+        "pricePrefix": "À partir de",
+        "displayPrice": "790 €",
+        "payment": "Paiement unique",
+        "asset": "pricing-portfolio",
+        "features": [
+          "Jusqu’à 4 pages",
+          "Design personnalisé",
+          "Projets et galeries vidéo",
+          "Vidéos optimisées pour le web",
+          "Animations soignées",
+          "2 séries de retouches"
+        ],
+        "cta": "Parlons de votre portfolio"
+      }
+    ],
+    "notes": [
+      "Mise en ligne et affichage mobile inclus.",
+      "Textes, photos et vidéos fournis par vos soins. Nom de domaine et hébergement en supplément.",
+      "Gestion autonome des contenus et fonctionnalités supplémentaires en option, sur devis."
+    ]
+  },
+  "contact": {
+    "title": "Et si on donnait une scène à votre talent ?",
+    "description": "Parlez-moi de votre projet, simplement.",
+    "cta": "Parlons de votre portfolio",
+    "reassurance": "Échange sans engagement",
+    "offerOptions": [
+      {
+        "value": "",
+        "label": "À définir"
+      },
+      {
+        "value": "presentation",
+        "label": "Présentation — 300 €"
+      },
+      {
+        "value": "portfolio",
+        "label": "Portfolio — à partir de 790 €"
+      }
+    ]
+  },
+  "footerTagline": "Création de sites et d’applications",
+  "seo": {
+    "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+    "description": "Présentez vos vidéos, projets et créations avec un site à votre image. Deux formules : Présentation à 300 € et Portfolio à partir de 790 €."
+  }
+}
