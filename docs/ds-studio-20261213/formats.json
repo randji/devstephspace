@@ -1,0 +1,3667 @@
+{
+  "issues": [],
+  "checks": [
+    {
+      "name": "320x480/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "320x480 profils",
+      "value": [
+        [
+          20,
+          628,
+          132,
+          244,
+          872
+        ],
+        [
+          168,
+          628,
+          132,
+          244,
+          872
+        ],
+        [
+          94,
+          888,
+          132,
+          244,
+          1132
+        ]
+      ]
+    },
+    {
+      "name": "320x480 hero",
+      "value": [
+        [
+          17,
+          247,
+          184,
+          44,
+          291
+        ],
+        [
+          17,
+          299,
+          184,
+          44,
+          343
+        ]
+      ]
+    },
+    {
+      "name": "320x480 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "320x480/ menu Esc"
+    },
+    {
+      "name": "320x480/ FAQ"
+    },
+    {
+      "name": "320x480/ texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "320x480/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "320x480 première action",
+      "value": [
+        [
+          20,
+          336,
+          280,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          280,
+          47,
+          442
+        ]
+      ]
+    },
+    {
+      "name": "320x480/portfolio-artiste menu Esc"
+    },
+    {
+      "name": "320x480/portfolio-artiste FAQ"
+    },
+    {
+      "name": "320x480/portfolio-artiste texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "390x844/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x844 profils",
+      "value": [
+        [
+          24,
+          960,
+          163,
+          273,
+          1233
+        ],
+        [
+          203,
+          960,
+          163,
+          273,
+          1233
+        ],
+        [
+          114,
+          1249,
+          163,
+          273,
+          1522
+        ]
+      ]
+    },
+    {
+      "name": "390x844 hero",
+      "value": [
+        [
+          20,
+          449,
+          184,
+          44,
+          493
+        ],
+        [
+          20,
+          503,
+          184,
+          44,
+          547
+        ]
+      ]
+    },
+    {
+      "name": "390x844 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "390x844/ menu Esc"
+    },
+    {
+      "name": "390x844/ FAQ"
+    },
+    {
+      "name": "390x844/ texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "390x844/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x844 première action",
+      "value": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ]
+    },
+    {
+      "name": "390x844/portfolio-artiste menu Esc"
+    },
+    {
+      "name": "390x844/portfolio-artiste FAQ"
+    },
+    {
+      "name": "390x844/portfolio-artiste texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "1280x802/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1280x802 profils",
+      "value": [
+        [
+          80,
+          949,
+          357,
+          420,
+          1369
+        ],
+        [
+          461,
+          949,
+          357,
+          420,
+          1369
+        ],
+        [
+          843,
+          949,
+          357,
+          420,
+          1369
+        ]
+      ]
+    },
+    {
+      "name": "1280x802 hero",
+      "value": [
+        [
+          80,
+          630,
+          184,
+          44,
+          674
+        ],
+        [
+          276,
+          630,
+          184,
+          44,
+          674
+        ]
+      ]
+    },
+    {
+      "name": "1280x802 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "1280x802/ FAQ"
+    },
+    {
+      "name": "1280x802/ texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "1280x802/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1280x802 première action",
+      "value": [
+        [
+          40,
+          497,
+          214,
+          47,
+          545
+        ],
+        [
+          266,
+          497,
+          196,
+          47,
+          545
+        ]
+      ]
+    },
+    {
+      "name": "1280x802/portfolio-artiste FAQ"
+    },
+    {
+      "name": "1280x802/portfolio-artiste texte 200%",
+      "value": {
+        "overflow": 0,
+        "clipped": []
+      }
+    },
+    {
+      "name": "320x640/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "320x640 profils",
+      "value": [
+        [
+          20,
+          788,
+          132,
+          244,
+          1032
+        ],
+        [
+          168,
+          788,
+          132,
+          244,
+          1032
+        ],
+        [
+          94,
+          1048,
+          132,
+          244,
+          1292
+        ]
+      ]
+    },
+    {
+      "name": "320x640 hero",
+      "value": [
+        [
+          17,
+          329,
+          184,
+          44,
+          373
+        ],
+        [
+          17,
+          381,
+          184,
+          44,
+          425
+        ]
+      ]
+    },
+    {
+      "name": "320x640 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "320x640/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "320x640 première action",
+      "value": [
+        [
+          20,
+          336,
+          280,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          280,
+          47,
+          442
+        ]
+      ]
+    },
+    {
+      "name": "360x800/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "360x800 profils",
+      "value": [
+        [
+          24,
+          916,
+          148,
+          252,
+          1168
+        ],
+        [
+          188,
+          916,
+          148,
+          252,
+          1168
+        ],
+        [
+          106,
+          1184,
+          148,
+          252,
+          1436
+        ]
+      ]
+    },
+    {
+      "name": "360x800 hero",
+      "value": [
+        [
+          19,
+          424,
+          184,
+          44,
+          468
+        ],
+        [
+          19,
+          478,
+          184,
+          44,
+          522
+        ]
+      ]
+    },
+    {
+      "name": "360x800 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "360x800/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "360x800 première action",
+      "value": [
+        [
+          20,
+          336,
+          320,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          320,
+          47,
+          442
+        ]
+      ]
+    },
+    {
+      "name": "412x915/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "412x915 profils",
+      "value": [
+        [
+          24,
+          1031,
+          174,
+          288,
+          1319
+        ],
+        [
+          214,
+          1031,
+          174,
+          288,
+          1319
+        ],
+        [
+          119,
+          1335,
+          174,
+          288,
+          1624
+        ]
+      ]
+    },
+    {
+      "name": "412x915 hero",
+      "value": [
+        [
+          21,
+          486,
+          184,
+          44,
+          530
+        ],
+        [
+          21,
+          540,
+          184,
+          44,
+          584
+        ]
+      ]
+    },
+    {
+      "name": "412x915 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "412x915/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "412x915 première action",
+      "value": [
+        [
+          20,
+          296,
+          372,
+          47,
+          344
+        ],
+        [
+          20,
+          356,
+          372,
+          47,
+          403
+        ]
+      ]
+    },
+    {
+      "name": "768x1024/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "768x1024 profils",
+      "value": [
+        [
+          24,
+          1140,
+          224,
+          320,
+          1460
+        ],
+        [
+          272,
+          1140,
+          224,
+          320,
+          1460
+        ],
+        [
+          520,
+          1140,
+          224,
+          320,
+          1460
+        ]
+      ]
+    },
+    {
+      "name": "768x1024 hero",
+      "value": [
+        [
+          54,
+          551,
+          184,
+          44,
+          595
+        ],
+        [
+          54,
+          605,
+          184,
+          44,
+          649
+        ]
+      ]
+    },
+    {
+      "name": "768x1024 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "768x1024/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "768x1024 première action",
+      "value": [
+        [
+          32,
+          411,
+          214,
+          47,
+          458
+        ],
+        [
+          258,
+          411,
+          196,
+          47,
+          458
+        ]
+      ]
+    },
+    {
+      "name": "1024x768/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1024x768 profils",
+      "value": [
+        [
+          24,
+          896,
+          309,
+          348,
+          1244
+        ],
+        [
+          357,
+          896,
+          309,
+          348,
+          1244
+        ],
+        [
+          691,
+          896,
+          309,
+          348,
+          1244
+        ]
+      ]
+    },
+    {
+      "name": "1024x768 hero",
+      "value": [
+        [
+          64,
+          601,
+          184,
+          44,
+          645
+        ],
+        [
+          260,
+          601,
+          184,
+          44,
+          645
+        ]
+      ]
+    },
+    {
+      "name": "1024x768 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "1024x768/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1024x768 première action",
+      "value": [
+        [
+          32,
+          452,
+          214,
+          47,
+          499
+        ],
+        [
+          258,
+          452,
+          196,
+          47,
+          499
+        ]
+      ]
+    },
+    {
+      "name": "1363x936/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1363x936 profils",
+      "value": [
+        [
+          122,
+          1086,
+          357,
+          420,
+          1506
+        ],
+        [
+          503,
+          1086,
+          357,
+          420,
+          1506
+        ],
+        [
+          884,
+          1086,
+          357,
+          420,
+          1506
+        ]
+      ]
+    },
+    {
+      "name": "1363x936 hero",
+      "value": [
+        [
+          85,
+          742,
+          184,
+          44,
+          786
+        ],
+        [
+          281,
+          742,
+          184,
+          44,
+          786
+        ]
+      ]
+    },
+    {
+      "name": "1363x936 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "1363x936/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1363x936 première action",
+      "value": [
+        [
+          82,
+          504,
+          214,
+          47,
+          551
+        ],
+        [
+          307,
+          504,
+          196,
+          47,
+          551
+        ]
+      ]
+    },
+    {
+      "name": "1600x992/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1600x992 profils",
+      "value": [
+        [
+          240,
+          1142,
+          357,
+          420,
+          1562
+        ],
+        [
+          621,
+          1142,
+          357,
+          420,
+          1562
+        ],
+        [
+          1003,
+          1142,
+          357,
+          420,
+          1562
+        ]
+      ]
+    },
+    {
+      "name": "1600x992 hero",
+      "value": [
+        [
+          100,
+          789,
+          184,
+          44,
+          833
+        ],
+        [
+          296,
+          789,
+          184,
+          44,
+          833
+        ]
+      ]
+    },
+    {
+      "name": "1600x992 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "1600x992/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "1600x992 première action",
+      "value": [
+        [
+          200,
+          522,
+          214,
+          47,
+          569
+        ],
+        [
+          426,
+          522,
+          196,
+          47,
+          569
+        ]
+      ]
+    },
+    {
+      "name": "700x390/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "700x390 profils",
+      "value": [
+        [
+          110,
+          506,
+          232,
+          352,
+          858
+        ],
+        [
+          358,
+          506,
+          232,
+          352,
+          858
+        ],
+        [
+          234,
+          874,
+          232,
+          352,
+          1226
+        ]
+      ]
+    },
+    {
+      "name": "700x390 hero",
+      "value": [
+        [
+          49,
+          198,
+          184,
+          44,
+          242
+        ],
+        [
+          49,
+          250,
+          184,
+          44,
+          294
+        ]
+      ]
+    },
+    {
+      "name": "700x390 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "700x390/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "700x390 première action",
+      "value": [
+        [
+          20,
+          411,
+          214,
+          47,
+          458
+        ],
+        [
+          246,
+          411,
+          196,
+          47,
+          458
+        ]
+      ]
+    },
+    {
+      "name": "390x700/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x700 profils",
+      "value": [
+        [
+          24,
+          816,
+          163,
+          273,
+          1089
+        ],
+        [
+          203,
+          816,
+          163,
+          273,
+          1089
+        ],
+        [
+          114,
+          1105,
+          163,
+          273,
+          1378
+        ]
+      ]
+    },
+    {
+      "name": "390x700 hero",
+      "value": [
+        [
+          20,
+          364,
+          184,
+          44,
+          408
+        ],
+        [
+          20,
+          416,
+          184,
+          44,
+          460
+        ]
+      ]
+    },
+    {
+      "name": "390x700 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "390x700/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x700 première action",
+      "value": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ]
+    },
+    {
+      "name": "390x701/ dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x701 profils",
+      "value": [
+        [
+          24,
+          817,
+          163,
+          273,
+          1090
+        ],
+        [
+          203,
+          817,
+          163,
+          273,
+          1090
+        ],
+        [
+          114,
+          1106,
+          163,
+          273,
+          1379
+        ]
+      ]
+    },
+    {
+      "name": "390x701 hero",
+      "value": [
+        [
+          20,
+          375,
+          184,
+          44,
+          419
+        ],
+        [
+          20,
+          429,
+          184,
+          44,
+          473
+        ]
+      ]
+    },
+    {
+      "name": "390x701 3 vidéos",
+      "value": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "name": "390x701/portfolio-artiste dimensions",
+      "value": [
+        0,
+        [],
+        []
+      ]
+    },
+    {
+      "name": "390x701 première action",
+      "value": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "id": "320x480",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          20,
+          628,
+          132,
+          244,
+          872
+        ],
+        [
+          168,
+          628,
+          132,
+          244,
+          872
+        ],
+        [
+          94,
+          888,
+          132,
+          244,
+          1132
+        ]
+      ],
+      "copy": [
+        [
+          17,
+          144,
+          211,
+          199,
+          343
+        ]
+      ],
+      "row": [
+        [
+          0,
+          128,
+          320,
+          231,
+          359
+        ]
+      ],
+      "actions": [
+        [
+          17,
+          247,
+          184,
+          44,
+          291
+        ],
+        [
+          17,
+          299,
+          184,
+          44,
+          343
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          20,
+          1164,
+          280,
+          1730,
+          2894
+        ]
+      ],
+      "height": 6249,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "320x480",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          336,
+          280,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          280,
+          47,
+          442
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3517,
+          230,
+          48,
+          3566
+        ],
+        [
+          45,
+          4357,
+          230,
+          48,
+          4406
+        ]
+      ],
+      "projects": [],
+      "height": 6981,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x844",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          960,
+          163,
+          273,
+          1233
+        ],
+        [
+          203,
+          960,
+          163,
+          273,
+          1233
+        ],
+        [
+          114,
+          1249,
+          163,
+          273,
+          1522
+        ]
+      ],
+      "copy": [
+        [
+          20,
+          313,
+          257,
+          233,
+          547
+        ]
+      ],
+      "row": [
+        [
+          0,
+          297,
+          390,
+          266,
+          563
+        ]
+      ],
+      "actions": [
+        [
+          20,
+          449,
+          184,
+          44,
+          493
+        ],
+        [
+          20,
+          503,
+          184,
+          44,
+          547
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1554,
+          342,
+          1715,
+          3269
+        ]
+      ],
+      "height": 6521,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x844",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3336,
+          300,
+          48,
+          3385
+        ],
+        [
+          45,
+          4150,
+          300,
+          48,
+          4199
+        ]
+      ],
+      "projects": [],
+      "height": 6502,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1280x802",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          80,
+          949,
+          357,
+          420,
+          1369
+        ],
+        [
+          461,
+          949,
+          357,
+          420,
+          1369
+        ],
+        [
+          843,
+          949,
+          357,
+          420,
+          1369
+        ]
+      ],
+      "copy": [
+        [
+          80,
+          416,
+          760,
+          258,
+          674
+        ]
+      ],
+      "row": [
+        [
+          427,
+          0,
+          427,
+          802,
+          802
+        ]
+      ],
+      "actions": [
+        [
+          80,
+          630,
+          184,
+          44,
+          674
+        ],
+        [
+          276,
+          630,
+          184,
+          44,
+          674
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          80,
+          1420,
+          1120,
+          1390,
+          2810
+        ]
+      ],
+      "height": 5604,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1280x802",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          40,
+          497,
+          214,
+          47,
+          545
+        ],
+        [
+          266,
+          497,
+          196,
+          47,
+          545
+        ]
+      ],
+      "priceActions": [
+        [
+          179,
+          2872,
+          407,
+          48,
+          2920
+        ],
+        [
+          693,
+          2872,
+          407,
+          48,
+          2920
+        ]
+      ],
+      "projects": [],
+      "height": 5010,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "320x640",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          20,
+          788,
+          132,
+          244,
+          1032
+        ],
+        [
+          168,
+          788,
+          132,
+          244,
+          1032
+        ],
+        [
+          94,
+          1048,
+          132,
+          244,
+          1292
+        ]
+      ],
+      "copy": [
+        [
+          17,
+          226,
+          211,
+          199,
+          425
+        ]
+      ],
+      "row": [
+        [
+          0,
+          210,
+          320,
+          231,
+          441
+        ]
+      ],
+      "actions": [
+        [
+          17,
+          329,
+          184,
+          44,
+          373
+        ],
+        [
+          17,
+          381,
+          184,
+          44,
+          425
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          20,
+          1324,
+          280,
+          1730,
+          3054
+        ]
+      ],
+      "height": 6409,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "320x640",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          336,
+          280,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          280,
+          47,
+          442
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3517,
+          230,
+          48,
+          3566
+        ],
+        [
+          45,
+          4357,
+          230,
+          48,
+          4406
+        ]
+      ],
+      "projects": [],
+      "height": 6981,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "360x800",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          916,
+          148,
+          252,
+          1168
+        ],
+        [
+          188,
+          916,
+          148,
+          252,
+          1168
+        ],
+        [
+          106,
+          1184,
+          148,
+          252,
+          1436
+        ]
+      ],
+      "copy": [
+        [
+          19,
+          293,
+          238,
+          229,
+          522
+        ]
+      ],
+      "row": [
+        [
+          0,
+          277,
+          360,
+          261,
+          538
+        ]
+      ],
+      "actions": [
+        [
+          19,
+          424,
+          184,
+          44,
+          468
+        ],
+        [
+          19,
+          478,
+          184,
+          44,
+          522
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1468,
+          312,
+          1755,
+          3223
+        ]
+      ],
+      "height": 6544,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "360x800",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          336,
+          320,
+          47,
+          383
+        ],
+        [
+          20,
+          395,
+          320,
+          47,
+          442
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3445,
+          270,
+          48,
+          3493
+        ],
+        [
+          45,
+          4259,
+          270,
+          48,
+          4307
+        ]
+      ],
+      "projects": [],
+      "height": 6713,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "412x915",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          1031,
+          174,
+          288,
+          1319
+        ],
+        [
+          214,
+          1031,
+          174,
+          288,
+          1319
+        ],
+        [
+          119,
+          1335,
+          174,
+          288,
+          1624
+        ]
+      ],
+      "copy": [
+        [
+          21,
+          348,
+          272,
+          236,
+          584
+        ]
+      ],
+      "row": [
+        [
+          0,
+          322,
+          412,
+          288,
+          610
+        ]
+      ],
+      "actions": [
+        [
+          21,
+          486,
+          184,
+          44,
+          530
+        ],
+        [
+          21,
+          540,
+          184,
+          44,
+          584
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1656,
+          364,
+          1725,
+          3380
+        ]
+      ],
+      "height": 6599,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "412x915",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          296,
+          372,
+          47,
+          344
+        ],
+        [
+          20,
+          356,
+          372,
+          47,
+          403
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3344,
+          322,
+          48,
+          3392
+        ],
+        [
+          45,
+          4158,
+          322,
+          48,
+          4206
+        ]
+      ],
+      "projects": [],
+      "height": 6475,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "768x1024",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          1140,
+          224,
+          320,
+          1460
+        ],
+        [
+          272,
+          1140,
+          224,
+          320,
+          1460
+        ],
+        [
+          520,
+          1140,
+          224,
+          320,
+          1460
+        ]
+      ],
+      "copy": [
+        [
+          54,
+          395,
+          430,
+          254,
+          649
+        ]
+      ],
+      "row": [
+        [
+          0,
+          360,
+          768,
+          323,
+          683
+        ]
+      ],
+      "actions": [
+        [
+          54,
+          551,
+          184,
+          44,
+          595
+        ],
+        [
+          54,
+          605,
+          184,
+          44,
+          649
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1492,
+          720,
+          1041,
+          2533
+        ]
+      ],
+      "height": 5114,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "768x1024",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          32,
+          411,
+          214,
+          47,
+          458
+        ],
+        [
+          258,
+          411,
+          196,
+          47,
+          458
+        ]
+      ],
+      "priceActions": [
+        [
+          57,
+          3456,
+          292,
+          48,
+          3504
+        ],
+        [
+          419,
+          3456,
+          292,
+          48,
+          3504
+        ]
+      ],
+      "projects": [],
+      "height": 5398,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1024x768",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          896,
+          309,
+          348,
+          1244
+        ],
+        [
+          357,
+          896,
+          309,
+          348,
+          1244
+        ],
+        [
+          691,
+          896,
+          309,
+          348,
+          1244
+        ]
+      ],
+      "copy": [
+        [
+          64,
+          411,
+          717,
+          235,
+          645
+        ]
+      ],
+      "row": [
+        [
+          341,
+          0,
+          341,
+          768,
+          768
+        ]
+      ],
+      "actions": [
+        [
+          64,
+          601,
+          184,
+          44,
+          645
+        ],
+        [
+          260,
+          601,
+          184,
+          44,
+          645
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1285,
+          976,
+          1231,
+          2516
+        ]
+      ],
+      "height": 5139,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1024x768",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          32,
+          452,
+          214,
+          47,
+          499
+        ],
+        [
+          258,
+          452,
+          196,
+          47,
+          499
+        ]
+      ],
+      "priceActions": [
+        [
+          64,
+          2792,
+          403,
+          48,
+          2840
+        ],
+        [
+          558,
+          2792,
+          403,
+          48,
+          2840
+        ]
+      ],
+      "projects": [],
+      "height": 4804,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1363x936",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          122,
+          1086,
+          357,
+          420,
+          1506
+        ],
+        [
+          503,
+          1086,
+          357,
+          420,
+          1506
+        ],
+        [
+          884,
+          1086,
+          357,
+          420,
+          1506
+        ]
+      ],
+      "copy": [
+        [
+          85,
+          521,
+          760,
+          266,
+          786
+        ]
+      ],
+      "row": [
+        [
+          454,
+          0,
+          454,
+          936,
+          936
+        ]
+      ],
+      "actions": [
+        [
+          85,
+          742,
+          184,
+          44,
+          786
+        ],
+        [
+          281,
+          742,
+          184,
+          44,
+          786
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          122,
+          1558,
+          1120,
+          1398,
+          2956
+        ]
+      ],
+      "height": 5766,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1363x936",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          82,
+          504,
+          214,
+          47,
+          551
+        ],
+        [
+          307,
+          504,
+          196,
+          47,
+          551
+        ]
+      ],
+      "priceActions": [
+        [
+          223,
+          2931,
+          402,
+          48,
+          2979
+        ],
+        [
+          737,
+          2931,
+          402,
+          48,
+          2979
+        ]
+      ],
+      "projects": [],
+      "height": 5097,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1600x992",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          240,
+          1142,
+          357,
+          420,
+          1562
+        ],
+        [
+          621,
+          1142,
+          357,
+          420,
+          1562
+        ],
+        [
+          1003,
+          1142,
+          357,
+          420,
+          1562
+        ]
+      ],
+      "copy": [
+        [
+          100,
+          548,
+          760,
+          285,
+          833
+        ]
+      ],
+      "row": [
+        [
+          533,
+          0,
+          533,
+          992,
+          992
+        ]
+      ],
+      "actions": [
+        [
+          100,
+          789,
+          184,
+          44,
+          833
+        ],
+        [
+          296,
+          789,
+          184,
+          44,
+          833
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          240,
+          1614,
+          1120,
+          1405,
+          3018
+        ]
+      ],
+      "height": 5828,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "1600x992",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          200,
+          522,
+          214,
+          47,
+          569
+        ],
+        [
+          426,
+          522,
+          196,
+          47,
+          569
+        ]
+      ],
+      "priceActions": [
+        [
+          345,
+          2978,
+          396,
+          48,
+          3027
+        ],
+        [
+          859,
+          2978,
+          396,
+          48,
+          3027
+        ]
+      ],
+      "projects": [],
+      "height": 5166,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "700x390",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          110,
+          506,
+          232,
+          352,
+          858
+        ],
+        [
+          358,
+          506,
+          232,
+          352,
+          858
+        ],
+        [
+          234,
+          874,
+          232,
+          352,
+          1226
+        ]
+      ],
+      "copy": [
+        [
+          49,
+          101,
+          392,
+          194,
+          294
+        ]
+      ],
+      "row": [
+        [
+          0,
+          89,
+          700,
+          218,
+          306
+        ]
+      ],
+      "actions": [
+        [
+          49,
+          198,
+          184,
+          44,
+          242
+        ],
+        [
+          49,
+          250,
+          184,
+          44,
+          294
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1258,
+          652,
+          2073,
+          3331
+        ]
+      ],
+      "height": 6507,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "700x390",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          411,
+          214,
+          47,
+          458
+        ],
+        [
+          246,
+          411,
+          196,
+          47,
+          458
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3431,
+          270,
+          48,
+          3480
+        ],
+        [
+          385,
+          3431,
+          270,
+          48,
+          3480
+        ]
+      ],
+      "projects": [],
+      "height": 5580,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x700",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          816,
+          163,
+          273,
+          1089
+        ],
+        [
+          203,
+          816,
+          163,
+          273,
+          1089
+        ],
+        [
+          114,
+          1105,
+          163,
+          273,
+          1378
+        ]
+      ],
+      "copy": [
+        [
+          20,
+          253,
+          257,
+          207,
+          460
+        ]
+      ],
+      "row": [
+        [
+          0,
+          237,
+          390,
+          239,
+          476
+        ]
+      ],
+      "actions": [
+        [
+          20,
+          364,
+          184,
+          44,
+          408
+        ],
+        [
+          20,
+          416,
+          184,
+          44,
+          460
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1410,
+          342,
+          1715,
+          3125
+        ]
+      ],
+      "height": 6377,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x700",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3336,
+          300,
+          48,
+          3385
+        ],
+        [
+          45,
+          4150,
+          300,
+          48,
+          4199
+        ]
+      ],
+      "projects": [],
+      "height": 6502,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x701",
+      "route": "/",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 3,
+      "anchorErrors": [],
+      "profiles": [
+        [
+          24,
+          817,
+          163,
+          273,
+          1090
+        ],
+        [
+          203,
+          817,
+          163,
+          273,
+          1090
+        ],
+        [
+          114,
+          1106,
+          163,
+          273,
+          1379
+        ]
+      ],
+      "copy": [
+        [
+          20,
+          240,
+          257,
+          233,
+          473
+        ]
+      ],
+      "row": [
+        [
+          0,
+          224,
+          390,
+          265,
+          489
+        ]
+      ],
+      "actions": [
+        [
+          20,
+          375,
+          184,
+          44,
+          419
+        ],
+        [
+          20,
+          429,
+          184,
+          44,
+          473
+        ]
+      ],
+      "priceActions": [],
+      "projects": [
+        [
+          24,
+          1411,
+          342,
+          1715,
+          3126
+        ]
+      ],
+      "height": 6378,
+      "sectionOrder": [
+        "publics",
+        "projets",
+        "studio",
+        "stephane",
+        "ds-container ds-section studio-faq",
+        "contact"
+      ],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/video/danseur.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/peintre.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "http://127.0.0.1:3110/studio/video/artisan.mp4",
+          "paused": false,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        },
+        {
+          "src": "",
+          "paused": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "id": "390x701",
+      "route": "/portfolio-artiste",
+      "overflow": 0,
+      "targets": [],
+      "form": 1,
+      "faq": 7,
+      "anchorErrors": [],
+      "profiles": [],
+      "copy": [],
+      "row": [],
+      "actions": [
+        [
+          20,
+          316,
+          350,
+          47,
+          363
+        ],
+        [
+          20,
+          375,
+          350,
+          47,
+          422
+        ]
+      ],
+      "priceActions": [
+        [
+          45,
+          3336,
+          300,
+          48,
+          3385
+        ],
+        [
+          45,
+          4150,
+          300,
+          48,
+          4199
+        ]
+      ],
+      "projects": [],
+      "height": 6502,
+      "sectionOrder": [],
+      "videos": [
+        {
+          "src": "http://127.0.0.1:3110/studio/demo/preview.mp4",
+          "paused": false,
+          "muted": true
+        }
+      ]
+    }
+  ]
+}

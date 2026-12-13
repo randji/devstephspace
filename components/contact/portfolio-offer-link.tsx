@@ -10,8 +10,8 @@ export function PortfolioOfferLink({ offer, children }: { offer: string; childre
     url.searchParams.set("offre", offer);
     url.hash = "contact-portfolio";
     window.history.pushState(null, "", url);
-    window.dispatchEvent(new CustomEvent("studio-contact-need", { detail: offer }));
-    const contact = document.getElementById("contact-portfolio");
+    window.dispatchEvent(new CustomEvent("studio-contact-choice", { detail:{context:'portfolio',value:offer} }));
+    const contact = document.getElementById("contact-form");
     contact?.focus({ preventScroll: true });
     contact?.scrollIntoView({ block: "start" });
   }}>{children}</a>;

@@ -1,0 +1,1735 @@
+{
+  "outputs": [
+    {
+      "port": 3111,
+      "path": "/",
+      "meta": {
+        "canonical": "https://studio.example/",
+        "og": "https://studio.example",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "DS Studio — Sites et applications sur mesure",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "port": 3111,
+      "path": "/portfolio-artiste",
+      "meta": {
+        "canonical": "https://studio.example/portfolio-artiste",
+        "og": "https://studio.example/portfolio-artiste",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "port": 3111,
+      "path": "/mentions-legales",
+      "meta": {
+        "canonical": "https://studio.example/mentions-legales",
+        "og": "https://studio.example/mentions-legales",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "Mentions légales — DS Studio",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "port": 3110,
+      "path": "/",
+      "meta": {
+        "canonical": "https://devstephspace.vercel.app/",
+        "og": "https://devstephspace.vercel.app",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "DS Studio — Sites et applications sur mesure",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "port": 3110,
+      "path": "/portfolio-artiste",
+      "meta": {
+        "canonical": "https://devstephspace.vercel.app/portfolio-artiste",
+        "og": "https://devstephspace.vercel.app/portfolio-artiste",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "port": 3110,
+      "path": "/mentions-legales",
+      "meta": {
+        "canonical": "https://devstephspace.vercel.app/mentions-legales",
+        "og": "https://devstephspace.vercel.app/mentions-legales",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "Mentions légales — DS Studio",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "width": 390,
+      "port": 3112,
+      "phase": "premier écran",
+      "count": 30,
+      "transfer": 3775917,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/6558f301a488bacf.css",
+        "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+        "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+        "/_next/static/chunks/18-68d7739dcfa59da4.js",
+        "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+        "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+        "/_next/static/chunks/362-9c864d538b644257.js",
+        "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/studio/backgrounds/ds-relief-mobile.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/studio/services-bvo-v3/button-triangle.svg",
+        "/logoDSteph.png",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4"
+      ],
+      "data": [
+        [
+          "/",
+          7749
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/6558f301a488bacf.css",
+          13349
+        ],
+        [
+          "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+          2077
+        ],
+        [
+          "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+          54657
+        ],
+        [
+          "/_next/static/chunks/18-68d7739dcfa59da4.js",
+          47019
+        ],
+        [
+          "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+          854
+        ],
+        [
+          "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+          3672
+        ],
+        [
+          "/_next/static/chunks/362-9c864d538b644257.js",
+          6229
+        ],
+        [
+          "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+          7853
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/studio/backgrounds/ds-relief-mobile.webp",
+          5914
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/studio/services-bvo-v3/button-triangle.svg",
+          512
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "port": 3112,
+      "phase": "parcours",
+      "count": 39,
+      "transfer": 3861668,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/6558f301a488bacf.css",
+        "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+        "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+        "/_next/static/chunks/18-68d7739dcfa59da4.js",
+        "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+        "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+        "/_next/static/chunks/362-9c864d538b644257.js",
+        "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/studio/backgrounds/ds-relief-mobile.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/studio/services-bvo-v3/button-triangle.svg",
+        "/logoDSteph.png",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fportfolio-prototype.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fprojet-taxi-concept.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-site-bleu-320.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-application-violet-320.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-solutions-orange-320.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=384&q=75",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/_next/static/chunks/app/portfolio-artiste/page-f025eea36882f070.js",
+        "/_next/static/css/5e0a8c2401400f0b.css"
+      ],
+      "data": [
+        [
+          "/",
+          7749
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/6558f301a488bacf.css",
+          13349
+        ],
+        [
+          "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+          2077
+        ],
+        [
+          "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+          54657
+        ],
+        [
+          "/_next/static/chunks/18-68d7739dcfa59da4.js",
+          47019
+        ],
+        [
+          "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+          854
+        ],
+        [
+          "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+          3672
+        ],
+        [
+          "/_next/static/chunks/362-9c864d538b644257.js",
+          6229
+        ],
+        [
+          "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+          7853
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/studio/backgrounds/ds-relief-mobile.webp",
+          5914
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/studio/services-bvo-v3/button-triangle.svg",
+          512
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/_next/image",
+          23906
+        ],
+        [
+          "/_next/image",
+          12492
+        ],
+        [
+          "/_next/image",
+          8648
+        ],
+        [
+          "/_next/image",
+          7746
+        ],
+        [
+          "/_next/image",
+          8056
+        ],
+        [
+          "/_next/image",
+          11662
+        ],
+        [
+          "/portfolio-artiste",
+          4739
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-f025eea36882f070.js",
+          5141
+        ],
+        [
+          "/_next/static/css/5e0a8c2401400f0b.css",
+          3361
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "port": 3110,
+      "phase": "premier écran",
+      "count": 31,
+      "transfer": 3780134,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/644b6b101b1d9751.css",
+        "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+        "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+        "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+        "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+        "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+        "/_next/static/chunks/239-951358408401b03b.js",
+        "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+        "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/studio/backgrounds/ds-relief-mobile.webp",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fdesktop.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fmobile.webp&w=256&q=75",
+        "/logoDSteph.png",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+        "/_next/static/css/1caff0fcea1a91ac.css"
+      ],
+      "data": [
+        [
+          "/",
+          9182
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/644b6b101b1d9751.css",
+          13640
+        ],
+        [
+          "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+          2076
+        ],
+        [
+          "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          54658
+        ],
+        [
+          "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+          47007
+        ],
+        [
+          "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+          857
+        ],
+        [
+          "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+          3689
+        ],
+        [
+          "/_next/static/chunks/239-951358408401b03b.js",
+          5635
+        ],
+        [
+          "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+          6382
+        ],
+        [
+          "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+          5613
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/studio/backgrounds/ds-relief-mobile.webp",
+          5914
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/_next/image",
+          22192
+        ],
+        [
+          "/_next/image",
+          11576
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/portfolio-artiste",
+          5543
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+          2485
+        ],
+        [
+          "/_next/static/css/1caff0fcea1a91ac.css",
+          3253
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "port": 3110,
+      "phase": "parcours",
+      "count": 42,
+      "transfer": 4626348,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/644b6b101b1d9751.css",
+        "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+        "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+        "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+        "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+        "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+        "/_next/static/chunks/239-951358408401b03b.js",
+        "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+        "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/studio/backgrounds/ds-relief-mobile.webp",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fdesktop.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fmobile.webp&w=256&q=75",
+        "/logoDSteph.png",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+        "/_next/static/css/1caff0fcea1a91ac.css",
+        "/_next/image?url=%2Fstudio%2Ftaxi%2Ftaxi.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fportfolio-prototype.webp&w=256&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/demo/preview.mp4",
+        "/studio/taxi/taxi.webm",
+        "/studio/services-bvo-v3/button-triangle.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=640&q=75"
+      ],
+      "data": [
+        [
+          "/",
+          9182
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/644b6b101b1d9751.css",
+          13640
+        ],
+        [
+          "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+          2076
+        ],
+        [
+          "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          54658
+        ],
+        [
+          "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+          47007
+        ],
+        [
+          "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+          857
+        ],
+        [
+          "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+          3689
+        ],
+        [
+          "/_next/static/chunks/239-951358408401b03b.js",
+          5635
+        ],
+        [
+          "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+          6382
+        ],
+        [
+          "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+          5613
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/studio/backgrounds/ds-relief-mobile.webp",
+          5914
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/_next/image",
+          22192
+        ],
+        [
+          "/_next/image",
+          11576
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/portfolio-artiste",
+          5543
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+          2485
+        ],
+        [
+          "/_next/static/css/1caff0fcea1a91ac.css",
+          3253
+        ],
+        [
+          "/_next/image",
+          40070
+        ],
+        [
+          "/_next/image",
+          6030
+        ],
+        [
+          "/_next/image",
+          7322
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/demo/preview.mp4",
+          439972
+        ],
+        [
+          "/studio/taxi/taxi.webm",
+          280670
+        ],
+        [
+          "/studio/services-bvo-v3/button-triangle.svg",
+          512
+        ],
+        [
+          "/_next/image",
+          26038
+        ]
+      ]
+    },
+    {
+      "width": 1280,
+      "port": 3112,
+      "phase": "premier écran",
+      "count": 29,
+      "transfer": 3776695,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/6558f301a488bacf.css",
+        "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+        "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+        "/_next/static/chunks/18-68d7739dcfa59da4.js",
+        "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+        "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+        "/_next/static/chunks/362-9c864d538b644257.js",
+        "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/studio/backgrounds/ds-relief-desktop.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/logoDSteph.png",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4"
+      ],
+      "data": [
+        [
+          "/",
+          7749
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/6558f301a488bacf.css",
+          13349
+        ],
+        [
+          "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+          2077
+        ],
+        [
+          "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+          54657
+        ],
+        [
+          "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+          854
+        ],
+        [
+          "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+          3672
+        ],
+        [
+          "/_next/static/chunks/18-68d7739dcfa59da4.js",
+          47019
+        ],
+        [
+          "/_next/static/chunks/362-9c864d538b644257.js",
+          6229
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+          7853
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/studio/backgrounds/ds-relief-desktop.webp",
+          7204
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ]
+      ]
+    },
+    {
+      "width": 1280,
+      "port": 3112,
+      "phase": "parcours",
+      "count": 41,
+      "transfer": 3874141,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/6558f301a488bacf.css",
+        "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+        "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+        "/_next/static/chunks/18-68d7739dcfa59da4.js",
+        "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+        "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+        "/_next/static/chunks/362-9c864d538b644257.js",
+        "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/studio/backgrounds/ds-relief-desktop.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/menu.svg",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/logoDSteph.png",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/studio/services-bvo-v3/button-triangle.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fportfolio-prototype.webp&w=750&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fprojet-taxi-concept.webp&w=750&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-site-bleu-320.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-application-violet-320.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Fservices-bvo-v3%2Ficon-solutions-orange-320.webp&w=256&q=75",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/_next/static/chunks/app/portfolio-artiste/page-f025eea36882f070.js",
+        "/_next/static/css/5e0a8c2401400f0b.css",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=384&q=75",
+        "/mentions-legales?_rsc=1p-R_iEY6bj0jY31",
+        "/_next/static/chunks/app/mentions-legales/page-676a4903f0a03117.js"
+      ],
+      "data": [
+        [
+          "/",
+          7749
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/6558f301a488bacf.css",
+          13349
+        ],
+        [
+          "/_next/static/chunks/webpack-a5f65c1392749d4e.js",
+          2077
+        ],
+        [
+          "/_next/static/chunks/87c73c54-24122e7b92478d00.js",
+          54657
+        ],
+        [
+          "/_next/static/chunks/main-app-64e2f1efc54a7f13.js",
+          854
+        ],
+        [
+          "/_next/static/chunks/664-6d821dc1aacb6b48.js",
+          3672
+        ],
+        [
+          "/_next/static/chunks/18-68d7739dcfa59da4.js",
+          47019
+        ],
+        [
+          "/_next/static/chunks/362-9c864d538b644257.js",
+          6229
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/_next/static/chunks/app/page-6a06fd0dbba08d0c.js",
+          7853
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/studio/backgrounds/ds-relief-desktop.webp",
+          7204
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/menu.svg",
+          525
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/studio/services-bvo-v3/button-triangle.svg",
+          512
+        ],
+        [
+          "/_next/image",
+          29432
+        ],
+        [
+          "/_next/image",
+          15230
+        ],
+        [
+          "/_next/image",
+          8648
+        ],
+        [
+          "/_next/image",
+          8056
+        ],
+        [
+          "/_next/image",
+          7746
+        ],
+        [
+          "/portfolio-artiste",
+          4739
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-f025eea36882f070.js",
+          5141
+        ],
+        [
+          "/_next/static/css/5e0a8c2401400f0b.css",
+          3361
+        ],
+        [
+          "/_next/image",
+          11662
+        ],
+        [
+          "/mentions-legales",
+          2437
+        ],
+        [
+          "/_next/static/chunks/app/mentions-legales/page-676a4903f0a03117.js",
+          482
+        ]
+      ]
+    },
+    {
+      "width": 1280,
+      "port": 3110,
+      "phase": "premier écran",
+      "count": 31,
+      "transfer": 3820969,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/644b6b101b1d9751.css",
+        "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+        "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+        "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+        "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+        "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+        "/_next/static/chunks/239-951358408401b03b.js",
+        "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+        "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/studio/backgrounds/ds-relief-desktop.webp",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fdesktop.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fmobile.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Ftaxi%2Ftaxi.webp&w=640&q=75",
+        "/logoDSteph.png",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+        "/_next/static/css/1caff0fcea1a91ac.css"
+      ],
+      "data": [
+        [
+          "/",
+          9182
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/644b6b101b1d9751.css",
+          13640
+        ],
+        [
+          "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+          2076
+        ],
+        [
+          "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          54658
+        ],
+        [
+          "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+          857
+        ],
+        [
+          "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+          3689
+        ],
+        [
+          "/_next/static/chunks/239-951358408401b03b.js",
+          5635
+        ],
+        [
+          "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+          47007
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+          5613
+        ],
+        [
+          "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+          6382
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/studio/backgrounds/ds-relief-desktop.webp",
+          7204
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/_next/image",
+          22192
+        ],
+        [
+          "/_next/image",
+          11576
+        ],
+        [
+          "/_next/image",
+          40070
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/portfolio-artiste",
+          5543
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+          2485
+        ],
+        [
+          "/_next/static/css/1caff0fcea1a91ac.css",
+          3253
+        ]
+      ]
+    },
+    {
+      "width": 1280,
+      "port": 3110,
+      "phase": "parcours",
+      "count": 43,
+      "transfer": 4641143,
+      "requests": [
+        "/",
+        "/_next/image?url=%2FlogoDSteph.png&w=384&q=75",
+        "/_next/static/css/644b6b101b1d9751.css",
+        "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+        "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+        "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+        "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+        "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+        "/_next/static/chunks/239-951358408401b03b.js",
+        "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+        "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+        "/studio/posters/danseur.webp",
+        "/studio/posters/peintre.webp",
+        "/studio/posters/artisan.webp",
+        "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+        "/studio/backgrounds/ds-relief-desktop.webp",
+        "/_next/static/media/6d664cce900333ee-s.p.woff2",
+        "/studio/icons/arrow-up-right.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-artiste.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-independant.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fpublic-association.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fdesktop.webp&w=640&q=75",
+        "/_next/image?url=%2Fstudio%2Fdemo%2Fmobile.webp&w=256&q=75",
+        "/_next/image?url=%2Fstudio%2Ftaxi%2Ftaxi.webp&w=640&q=75",
+        "/logoDSteph.png",
+        "/portfolio-artiste?_rsc=1p-R_iEY6bj0jY31",
+        "/studio/video/danseur.mp4",
+        "/studio/video/peintre.mp4",
+        "/studio/video/artisan.mp4",
+        "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+        "/_next/static/css/1caff0fcea1a91ac.css",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=384&q=75",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fportfolio-prototype.webp&w=384&q=75",
+        "/studio/services-bvo-v3/waves.svg",
+        "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+        "/studio/services-bvo-v3/icon-application-violet-320.webp",
+        "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+        "/studio/taxi/taxi.webm",
+        "/studio/demo/preview.mp4",
+        "/studio/services-bvo-v3/button-triangle.svg",
+        "/_next/image?url=%2Fstudio%2Fimages%2Fmethode-atelier.webp&w=640&q=75",
+        "/mentions-legales?_rsc=1p-R_iEY6bj0jY31",
+        "/_next/static/chunks/app/mentions-legales/page-94f057d864136a73.js"
+      ],
+      "data": [
+        [
+          "/",
+          9182
+        ],
+        [
+          "/_next/image",
+          17476
+        ],
+        [
+          "/_next/static/css/644b6b101b1d9751.css",
+          13640
+        ],
+        [
+          "/_next/static/chunks/webpack-3afb3b9965736cb7.js",
+          2076
+        ],
+        [
+          "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+          54658
+        ],
+        [
+          "/_next/static/chunks/main-app-c00fc0b0ae5607e1.js",
+          857
+        ],
+        [
+          "/_next/static/chunks/619-ba102abea3e3d0e4.js",
+          3689
+        ],
+        [
+          "/_next/static/chunks/239-951358408401b03b.js",
+          5635
+        ],
+        [
+          "/_next/static/chunks/255-73938ce8a8eac1ad.js",
+          47007
+        ],
+        [
+          "/studio/posters/danseur.webp",
+          42082
+        ],
+        [
+          "/_next/static/chunks/app/page-0a84c40f076ebf79.js",
+          5613
+        ],
+        [
+          "/_next/static/chunks/969-66dd4eddca31a3bb.js",
+          6382
+        ],
+        [
+          "/studio/posters/peintre.webp",
+          30526
+        ],
+        [
+          "/studio/posters/artisan.webp",
+          29360
+        ],
+        [
+          "/_next/static/media/4de1fea1a954a5b6-s.p.woff2",
+          14280
+        ],
+        [
+          "/studio/backgrounds/ds-relief-desktop.webp",
+          7204
+        ],
+        [
+          "/_next/static/media/6d664cce900333ee-s.p.woff2",
+          14468
+        ],
+        [
+          "/studio/icons/arrow-up-right.svg",
+          522
+        ],
+        [
+          "/_next/image",
+          8778
+        ],
+        [
+          "/_next/image",
+          15254
+        ],
+        [
+          "/_next/image",
+          14526
+        ],
+        [
+          "/_next/image",
+          22192
+        ],
+        [
+          "/_next/image",
+          11576
+        ],
+        [
+          "/_next/image",
+          40070
+        ],
+        [
+          "/logoDSteph.png",
+          78711
+        ],
+        [
+          "/favicon.ico",
+          17314
+        ],
+        [
+          "/portfolio-artiste",
+          5543
+        ],
+        [
+          "/studio/video/danseur.mp4",
+          1265811
+        ],
+        [
+          "/studio/video/peintre.mp4",
+          1774011
+        ],
+        [
+          "/studio/video/artisan.mp4",
+          256788
+        ],
+        [
+          "/_next/static/chunks/app/portfolio-artiste/page-a75dff6ea681b769.js",
+          2485
+        ],
+        [
+          "/_next/static/css/1caff0fcea1a91ac.css",
+          3253
+        ],
+        [
+          "/_next/image",
+          11662
+        ],
+        [
+          "/_next/image",
+          12456
+        ],
+        [
+          "/studio/services-bvo-v3/waves.svg",
+          748
+        ],
+        [
+          "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          15256
+        ],
+        [
+          "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          15518
+        ],
+        [
+          "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          14078
+        ],
+        [
+          "/studio/taxi/taxi.webm",
+          280670
+        ],
+        [
+          "/studio/demo/preview.mp4",
+          439972
+        ],
+        [
+          "/studio/services-bvo-v3/button-triangle.svg",
+          512
+        ],
+        [
+          "/_next/image",
+          26038
+        ],
+        [
+          "/mentions-legales",
+          2783
+        ],
+        [
+          "/_next/static/chunks/app/mentions-legales/page-94f057d864136a73.js",
+          481
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "3111/",
+      "value": {
+        "canonical": "https://studio.example/",
+        "og": "https://studio.example",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "DS Studio — Sites et applications sur mesure",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "name": "zoom sans débordement"
+    },
+    {
+      "name": "3111/portfolio-artiste",
+      "value": {
+        "canonical": "https://studio.example/portfolio-artiste",
+        "og": "https://studio.example/portfolio-artiste",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "name": "3111/mentions-legales",
+      "value": {
+        "canonical": "https://studio.example/mentions-legales",
+        "og": "https://studio.example/mentions-legales",
+        "img": "https://studio.example/studio/demo/desktop.webp",
+        "robots": "noindex, nofollow",
+        "title": "Mentions légales — DS Studio",
+        "unconfirmed": 0,
+        "header": "noindex, nofollow"
+      }
+    },
+    {
+      "name": "3111/sitemap.xml",
+      "value": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://studio.example/</loc>\n</url>\n<url>\n<loc>https://studio.example/portfolio-artiste</loc>\n</url>\n<url>\n<loc>https://studio.example/mentions-legales</loc>\n</url>\n</urlset>\n"
+    },
+    {
+      "name": "3111/robots.txt",
+      "value": "User-Agent: *\nDisallow: /\n\nSitemap: https://studio.example/sitemap.xml\n"
+    },
+    {
+      "name": "route inactive"
+    },
+    {
+      "name": "3110/",
+      "value": {
+        "canonical": "https://devstephspace.vercel.app/",
+        "og": "https://devstephspace.vercel.app",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "DS Studio — Sites et applications sur mesure",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "name": "zoom sans débordement"
+    },
+    {
+      "name": "3110/portfolio-artiste",
+      "value": {
+        "canonical": "https://devstephspace.vercel.app/portfolio-artiste",
+        "og": "https://devstephspace.vercel.app/portfolio-artiste",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "name": "3110/mentions-legales",
+      "value": {
+        "canonical": "https://devstephspace.vercel.app/mentions-legales",
+        "og": "https://devstephspace.vercel.app/mentions-legales",
+        "img": "https://devstephspace.vercel.app/studio/demo/desktop.webp",
+        "title": "Mentions légales — DS Studio",
+        "unconfirmed": 0
+      }
+    },
+    {
+      "name": "3110/sitemap.xml",
+      "value": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://devstephspace.vercel.app/</loc>\n</url>\n<url>\n<loc>https://devstephspace.vercel.app/portfolio-artiste</loc>\n</url>\n<url>\n<loc>https://devstephspace.vercel.app/mentions-legales</loc>\n</url>\n</urlset>\n"
+    },
+    {
+      "name": "3110/robots.txt",
+      "value": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://devstephspace.vercel.app/sitemap.xml\n"
+    },
+    {
+      "name": "route inactive"
+    },
+    {
+      "name": "aucun clip ni pack"
+    },
+    {
+      "name": "aucun clip ni pack"
+    },
+    {
+      "name": "aucun clip ni pack"
+    },
+    {
+      "name": "aucun clip ni pack"
+    }
+  ],
+  "issues": []
+}

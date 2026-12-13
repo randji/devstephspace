@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import "./studio.css";
 import { studio } from "./config/studio";
+import { publicConfig } from './config/public';
 
 const lato = localFont({
   src: [
@@ -13,9 +14,12 @@ const lato = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(publicConfig.studioOrigin),
   title: `${studio.brand.name} — Sites et applications sur mesure`,
   description: "Sites internet, applications et solutions adaptées aux artistes, associations et indépendants. Découvrez les prototypes du studio et parlons de votre projet.",
   icons: { icon: "/logoDSteph.png", apple: "/logoDSteph.png" },
+  robots: process.env.VERCEL_ENV === 'preview' ? {index:false,follow:false} : undefined,
+  openGraph: {title:`${studio.brand.name} — Sites et applications sur mesure`,siteName:studio.brand.name,locale:'fr_FR',type:'website',images:[{url:'/studio/images/portfolio-prototype.webp',width:1440,height:900,alt:'Prototype de portfolio artiste'}]},
 };
 
 export default function RootLayout({

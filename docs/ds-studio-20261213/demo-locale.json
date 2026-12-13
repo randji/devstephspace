@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "name": "bandeau 320"
+    },
+    {
+      "name": "bandeau sous les flèches"
+    },
+    {
+      "name": "destination 320"
+    },
+    {
+      "name": "contact après fermeture"
+    },
+    {
+      "name": "retour local 320"
+    },
+    {
+      "name": "URL démo"
+    },
+    {
+      "name": "bandeau 390"
+    },
+    {
+      "name": "bandeau sous les flèches"
+    },
+    {
+      "name": "lecteur agrandi"
+    },
+    {
+      "name": "bandeau restauré"
+    },
+    {
+      "name": "destination 390"
+    },
+    {
+      "name": "contact après fermeture"
+    },
+    {
+      "name": "retour local 390"
+    },
+    {
+      "name": "bandeau 1280"
+    },
+    {
+      "name": "destination 1280"
+    },
+    {
+      "name": "retour local 1280"
+    }
+  ],
+  "issues": [],
+  "method": "Les URL de destination sont contrôlées avant interception. Redirections HTTP 302 locales de test vers les deux builds, sans sortie réseau."
+}

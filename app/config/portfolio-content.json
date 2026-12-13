@@ -1,7 +1,5 @@
 {
   "routeSuggestion": "/portfolio-artiste",
-  "demoUrlToVerify": "https://portfolioartist-eosin.vercel.app/",
-  "brand": "DS Studio",
   "anchors": {
     "hero": "portfolio",
     "method": "votre-site",
@@ -26,12 +24,11 @@
     "eyebrow": "PORTFOLIOS POUR ARTISTES",
     "title": "Votre talent mérite une scène en ligne.",
     "accentText": "une scène en ligne.",
-    "description": "Un site à votre image pour présenter vos vidéos, valoriser vos projets et faciliter les contacts professionnels.",
-    "primaryCta": "Parlons de votre portfolio",
-    "secondaryCta": "Voir la démonstration",
+    "description": "Montrez vos vidéos et vos projets dans un portfolio à envoyer à un programmateur en un seul lien.",
+    "primaryCta": "Voir la démonstration",
+    "secondaryCta": "Découvrir les tarifs",
     "audience": "Danseurs · Chorégraphes · Artistes",
-    "asset": "hero-devices",
-    "caption": "Aperçu illustratif du portfolio"
+    "caption": "Prototype de danse — aperçu réel de la démonstration"
   },
   "benefitsTitle": "Votre univers, enfin réuni.",
   "benefits": [
@@ -56,7 +53,6 @@
     "title": "Un portfolio qui se regarde. Et qui se partage.",
     "description": "Pensé pour le téléphone comme pour l’ordinateur.",
     "cta": "Explorer le portfolio démo",
-    "asset": "demo-danse",
     "type": "still-image",
     "accessibleLinkName": "Découvrir le portfolio de démonstration"
   },
@@ -88,10 +84,6 @@
         "id": "presentation",
         "title": "Présentation",
         "subtitle": "Une page pour vous faire connaître.",
-        "amount": 300,
-        "currency": "EUR",
-        "startingAt": false,
-        "displayPrice": "300 €",
         "payment": "Paiement unique",
         "asset": "pricing-presentation",
         "features": [
@@ -107,11 +99,6 @@
         "id": "portfolio",
         "title": "Portfolio",
         "subtitle": "Un écrin pour vos projets et votre identité.",
-        "amount": 790,
-        "currency": "EUR",
-        "startingAt": true,
-        "pricePrefix": "À partir de",
-        "displayPrice": "790 €",
         "payment": "Paiement unique",
         "asset": "pricing-portfolio",
         "features": [
@@ -122,7 +109,7 @@
           "Animations soignées",
           "2 séries de retouches"
         ],
-        "cta": "Parlons de votre portfolio"
+        "cta": "Choisir Portfolio"
       }
     ],
     "notes": [
@@ -133,27 +120,41 @@
   },
   "contact": {
     "title": "Et si on donnait une scène à votre talent ?",
-    "description": "Parlez-moi de votre projet, simplement.",
-    "cta": "Parlons de votre portfolio",
-    "reassurance": "Échange sans engagement",
-    "offerOptions": [
-      {
-        "value": "",
-        "label": "À définir"
-      },
-      {
-        "value": "presentation",
-        "label": "Présentation — 300 €"
-      },
-      {
-        "value": "portfolio",
-        "label": "Portfolio — à partir de 790 €"
-      }
-    ]
+    "description": "Parlez-moi de votre projet, simplement."
   },
   "footerTagline": "Création de sites et d’applications",
   "seo": {
     "title": "Portfolio artiste : votre site sur mesure | DS Studio",
-    "description": "Présentez vos vidéos, projets et créations avec un site à votre image. Deux formules : Présentation à 300 € et Portfolio à partir de 790 €."
-  }
+    "description": "Présentez vos vidéos, projets et créations avec un site à votre image. Découvrez les formules Présentation et Portfolio."
+  },
+  "faq": [
+    {
+      "question": "Combien de temps faut-il ?",
+      "answer": "Le calendrier est fixé avec vous selon la formule et la disponibilité de vos contenus."
+    },
+    {
+      "question": "Que dois-je préparer ?",
+      "answer": "Votre présentation, vos photos, vos vidéos et les liens que vous souhaitez partager."
+    },
+    {
+      "question": "Puis-je modifier mes vidéos moi-même ?",
+      "answer": "Un espace de gestion autonome peut être proposé sur devis."
+    },
+    {
+      "question": "Combien coûtent le domaine et l’hébergement ?",
+      "answer": "Ils s’ajoutent au prix de création. Le montant dépend du nom choisi et de l’hébergement nécessaire."
+    },
+    {
+      "question": "Puis-je utiliser mes vidéos Instagram ou YouTube ?",
+      "answer": "Envoyez vos liens. Nous vérifierons ensemble les possibilités d’intégration et les contenus que vous pouvez utiliser."
+    },
+    {
+      "question": "Que se passe-t-il après la livraison ?",
+      "answer": "La mise en ligne est incluse. Les besoins de suivi ou de modification sont à préciser ensemble."
+    },
+    {
+      "question": "Puis-je ajouter des projets plus tard ?",
+      "answer": "Oui, les évolutions sont étudiées selon votre formule et les fonctionnalités souhaitées."
+    }
+  ]
 }

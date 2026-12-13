@@ -5,27 +5,30 @@ import content from "@/app/config/portfolio-content.json";
 import { studio } from "@/app/config/studio";
 import { PortfolioNavigation } from "@/components/sections/portfolio-navigation";
 import { PortfolioOfferLink } from "@/components/contact/portfolio-offer-link";
-import { ContactForm } from "@/components/forms/contact-form";
+import { ContactFormSection } from "@/components/forms/contact-form-section";
+import { DevicePreview } from "@/components/sections/device-preview";
+import { offers } from "@/lib/parcours.mjs";
 import { Footer } from "@/components/layout/footer";
 import "./portfolio.css";
 
-// Pas de domaine de production imposé : activer la canonical avec le domaine confirmé.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
-const canonical = siteUrl ? new URL("/portfolio-artiste", siteUrl).toString() : undefined;
+const canonical = "/portfolio-artiste";
 export const metadata: Metadata = {
   title: content.seo.title,
   description: content.seo.description,
-  ...(canonical ? { alternates: { canonical } } : {}),
+  alternates: { canonical },
   openGraph: {
     title: content.seo.title,
     description: content.seo.description,
     type: "website",
     locale: "fr_FR",
-    ...(canonical ? { url: canonical, images: [{ url: new URL("/studio/portfolio-artiste/hero-devices.webp", siteUrl).toString(), width: 1200, height: 800, alt: content.hero.caption }] } : {}),
+    url: canonical, images: [{ url: "/studio/demo/desktop.webp", width: 1088, height: 680, alt: content.hero.caption }],
   },
 };
 
 const asset = (name: string) => `/studio/portfolio-artiste/${name}.webp`;
+const packages = content.pricing.offers.map(offer => ({
+  ...offer, ...offers[offer.id as "presentation" | "portfolio"]
+}));
 const demoUrl = studio.portfolio.url;
 
 export default function PortfolioArtistePage() {
@@ -38,15 +41,15 @@ export default function PortfolioArtistePage() {
           <p className="pf-eyebrow">{content.hero.eyebrow}</p>
           <h1 id="pf-title">Votre talent mérite <span>{content.hero.accentText}</span></h1>
           <p className="pf-lead">{content.hero.description}</p>
+          <p className="pf-prices-intro">Présentation {offers.presentation.amount} € · Portfolio à partir de {offers.portfolio.amount} €</p>
           <div className="pf-actions">
-            <a className="pf-button" href="#contact-portfolio">{content.hero.primaryCta}<ArrowUpRight aria-hidden="true" /></a>
-            <a className="pf-button pf-button--secondary" href={demoUrl}>{content.hero.secondaryCta}<ArrowUpRight aria-hidden="true" /></a>
+            <a className="pf-button" href={demoUrl}>{content.hero.primaryCta}<ArrowUpRight aria-hidden="true" /></a>
+            <a className="pf-button pf-button--secondary" href="#tarifs">{content.hero.secondaryCta}<ArrowUpRight aria-hidden="true" /></a>
           </div>
-          <p className="pf-audience">{content.hero.audience}</p>
+          <p className="pf-audience">Paiement unique pour la création. Hébergement et nom de domaine en supplément.</p>
         </div>
         <figure className="pf-hero-visual">
-          <Image src={asset(content.hero.asset)} alt="Aperçu illustratif d’un portfolio de danse sur ordinateur et téléphone."
-            width={1200} height={800} sizes="(max-width: 899px) calc(100vw - 40px), (max-width: 1299px) 50vw, 660px" priority />
+          <DevicePreview />
           <figcaption>{content.hero.caption}</figcaption>
         </figure>
       </section>
@@ -60,7 +63,7 @@ export default function PortfolioArtistePage() {
       <section className="pf-container pf-section pf-demo" aria-labelledby="pf-demo-title">
         <figure>
           <a className="pf-demo-visual" href={demoUrl} aria-label={content.demo.accessibleLinkName}>
-            <Image src={asset(content.demo.asset)} alt="Danseur contemporain sur une scène sombre." width={1280} height={720}
+            <Image src={studio.portfolio.image} alt="Accueil du prototype de portfolio danse." width={1440} height={900}
               sizes="(max-width: 899px) calc(100vw - 40px), (max-width: 1299px) 50vw, 660px" />
             <span className="pf-demo-label">Découvrir la démo <ArrowUpRight aria-hidden="true" /></span>
           </a>
@@ -70,7 +73,9 @@ export default function PortfolioArtistePage() {
           <p className="pf-eyebrow">{content.demo.eyebrow}</p>
           <h2 id="pf-demo-title">{content.demo.title}</h2>
           <p className="pf-lead">{content.demo.description}</p>
-          <a className="pf-button" href={demoUrl}>{content.demo.cta}<ArrowUpRight aria-hidden="true" /></a>
+          <p className="pf-scope">La démo montre plusieurs vidéos et des animations. La formule Présentation à {offers.presentation.amount} € inclut une vidéo. Le détail des galeries et animations de votre portfolio est précisé dans le devis.</p>
+          <div className="pf-actions"><a className="pf-button" href={demoUrl}>{content.demo.cta}<ArrowUpRight aria-hidden="true" /></a>
+          <a className="pf-button pf-button--secondary" href="#tarifs">Découvrir les tarifs</a></div>
         </div>
       </section>
       <section id="votre-site" className="pf-container pf-section pf-method" tabIndex={-1} aria-labelledby="pf-method-title">
@@ -83,23 +88,23 @@ export default function PortfolioArtistePage() {
       <section id="tarifs" className="pf-container pf-section pf-pricing" tabIndex={-1} aria-labelledby="pf-pricing-title">
         <h2 id="pf-pricing-title">{content.pricing.title}</h2>
         <p className="pf-lead">{content.pricing.description}</p>
-        <div className="pf-price-grid">{content.pricing.offers.map(offer => <article className="pf-price-card" key={offer.id} aria-labelledby={`offer-${offer.id}`}>
+        <div className="pf-price-grid">{packages.map(offer => <article className="pf-price-card" key={offer.id} aria-labelledby={`offer-${offer.id}`}>
           <Image className="pf-price-image" src={asset(offer.asset)} alt="" width={768} height={576} sizes="(max-width: 599px) calc(100vw - 88px), 320px" />
           <h3 id={`offer-${offer.id}`}>{offer.title}</h3>
           <p className="pf-offer-subtitle">{offer.subtitle}</p>
-          <p className="pf-price">{offer.startingAt && <span className="pf-price-prefix">{offer.pricePrefix} </span>}<strong>{offer.displayPrice}</strong></p>
+          <p className="pf-price">{offer.startingAt && <span className="pf-price-prefix">À partir de </span>}<strong>{offer.amount} €</strong></p>
           <p className="pf-payment">{offer.payment}</p>
           <ul>{offer.features.map(feature => <li key={feature}><Check aria-hidden="true" />{feature}</li>)}</ul>
           <PortfolioOfferLink offer={offer.id}>{offer.cta}<ArrowUpRight aria-hidden="true" /></PortfolioOfferLink>
         </article>)}</div>
         <div className="pf-pricing-notes">{content.pricing.notes.map(note => <p key={note}>{note}</p>)}</div>
       </section>
-      <section id="contact-portfolio" className="pf-container pf-section pf-contact" tabIndex={-1} aria-labelledby="pf-contact-title">
-        <h2 id="pf-contact-title">{content.contact.title}</h2>
-        <p className="pf-lead">{content.contact.description}</p>
-        <div className="pf-actions"><a className="pf-button" href="#contact-form">{content.contact.cta}<ArrowUpRight aria-hidden="true" /></a>
-          <p className="pf-reassurance">{content.contact.reassurance}</p></div>
-        <ContactForm offerOptions={content.contact.offerOptions} buttonClassName="pf-button" />
+      <section className="pf-container pf-section studio-faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Vos questions sur le portfolio</h2>
+        {content.faq.map(item => <details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}
+      </section>
+      <section id="contact-portfolio" className="pf-container pf-section pf-contact" tabIndex={-1} aria-label="Contact portfolio">
+        <ContactFormSection context="portfolio" title={content.contact.title} description={content.contact.description} buttonClassName="pf-button" />
       </section>
     </main>
     <Footer contactHref="#contact-portfolio" />

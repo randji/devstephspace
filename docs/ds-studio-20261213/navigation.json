@@ -1,0 +1,170 @@
+{
+  "checks": [
+    {
+      "name": "390 menu stephane"
+    },
+    {
+      "name": "390 menu studio"
+    },
+    {
+      "name": "390 menu projets"
+    },
+    {
+      "name": "390 menu contact-form"
+    },
+    {
+      "name": "logo"
+    },
+    {
+      "name": "390 hero publics"
+    },
+    {
+      "name": "390 hero projets"
+    },
+    {
+      "name": "390 hero contact-form"
+    },
+    {
+      "name": "boutons projets",
+      "value": [
+        [
+          "Voir le prototype (nouvel onglet)",
+          "https://portfolioartist-eosin.vercel.app/",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Découvrir les formules Portfolio artiste",
+          "http://127.0.0.1:3110/portfolio-artiste",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Échanger sur ce projet",
+          "http://127.0.0.1:3110/?besoin=application#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Parlons de votre projet",
+          "http://127.0.0.1:3110/?besoin=ensemble#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Parler d’une solution pour mon activité",
+          "http://127.0.0.1:3110/?besoin=solutions#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "focus profil"
+    },
+    {
+      "name": "mentions"
+    },
+    {
+      "name": "tarifs par menu"
+    },
+    {
+      "name": "1280 menu stephane"
+    },
+    {
+      "name": "1280 menu studio"
+    },
+    {
+      "name": "1280 menu projets"
+    },
+    {
+      "name": "1280 menu contact-form"
+    },
+    {
+      "name": "logo"
+    },
+    {
+      "name": "1280 hero publics"
+    },
+    {
+      "name": "1280 hero projets"
+    },
+    {
+      "name": "1280 hero contact-form"
+    },
+    {
+      "name": "boutons projets",
+      "value": [
+        [
+          "Voir le prototype (nouvel onglet)",
+          "https://portfolioartist-eosin.vercel.app/",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Découvrir les formules Portfolio artiste",
+          "http://127.0.0.1:3110/portfolio-artiste",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Échanger sur ce projet",
+          "http://127.0.0.1:3110/?besoin=application#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Parlons de votre projet",
+          "http://127.0.0.1:3110/?besoin=ensemble#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ],
+        [
+          "Parler d’une solution pour mon activité",
+          "http://127.0.0.1:3110/?besoin=solutions#contact-form",
+          "rgb(89, 53, 31)",
+          "rgb(89, 53, 31)",
+          "rgb(255, 255, 255)",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "focus profil"
+    },
+    {
+      "name": "mentions"
+    },
+    {
+      "name": "tarifs par menu"
+    },
+    {
+      "name": "geste tactile émulé"
+    },
+    {
+      "name": "échec vidéo .device-laptop"
+    },
+    {
+      "name": "échec vidéo .taxi-preview"
+    }
+  ],
+  "issues": []
+}

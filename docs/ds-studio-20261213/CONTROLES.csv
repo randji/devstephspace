@@ -1,0 +1,53 @@
+﻿ID;Lot;Contrôle;Statut;Preuve ou remarque
+00-01;Diagnostic;Branche, état local et instructions des dépôts identifiés;Conforme;BILAN.md · branches locales, révisions et état initial
+00-02;Diagnostic;Écarts avec la version publique et les cinq références relevés;Conforme;diagnostic-initial.json et preuves/public-*.png · accueil public encore DEV-STEPH lors du relevé
+00-03;Diagnostic;Réglages antérieurs, captures et contrôles de départ conservés;Conforme;diagnostic-initial.json et preuves/*-avant.png · réglages contrôlés dans 97a458e
+01-01;Marque et domaine;Nom DS Studio cohérent dans les pages, titres et aperçus;Corrigé et testé;seo-transferts.json · titres des trois pages et partage
+01-02;Marque et domaine;Origines du studio et de la démo centralisées, contact indépendant;Corrigé et testé;unitaires.txt et CONFIGURATION.md · configuration de chaque projet
+01-03;Marque et domaine;Liens internes et anciennes ancres préservés;Conforme;formats.json et navigation.json · cibles présentes et clics
+01-04;Marque et domaine;Canoniques, partage et sitemap cohérents, prévisualisations non indexées;Corrigé et testé;seo-transferts.json · URL, sitemap, robots, en-têtes
+01-05;Marque et domaine;Configuration actuelle active, aucun lien vers le domaine non acquis;Conforme;scan-public.json et seo-transferts.json · origine Vercel conservée
+01-06;Marque et domaine;Compilation avec domaine fictif et retour arrière vérifiés;Corrigé et testé;build-3111.txt puis build-3110.txt · origines vérifiées via localhost uniquement
+01-07;Marque et domaine;Après achat seulement, validation DNS, HTTPS, alias et URL finales;À activer plus tard;CONFIGURATION.md · acquisition et validation externes exclues
+02-01;Accueil et finitions;Bandeau vidéo, cadrages, voile fondu et promesse lisible;Corrigé et testé;preuves/320x480-hero-apres.png et 390-video-*.png · trois instants dans mouvement.json
+02-02;Accueil et finitions;Navigation horizontale, menu mobile, clavier et retour de focus;Corrigé et testé;navigation.json et formats.json · Échap, focus, menu et ancres
+02-03;Accueil et finitions;Ordre des sections et réduction des vides sur ordinateur;Corrigé et testé;formats.json · 5766 px dont projets 1398 px à 1363 × 936
+02-04;Accueil et finitions;Trois cartes à dégradé noir, haut lumineux et textes blancs courts;Corrigé et testé;preuves/390-profils-apres.png et 1280-profils-apres.png · référence 02
+02-05;Accueil et finitions;Deux cartes puis une sur mobile, trois alignées sur ordinateur;Corrigé et testé;formats.json · rectangles des cartes sur les treize fenêtres
+02-06;Accueil et finitions;Chaque profil ouvre une destination utile, sans bouton supplémentaire;Corrigé et testé;parcours.json · trois liens et sélection du service
+02-07;Accueil et finitions;Tous les liens des projets en boutons blancs à contour marron;Corrigé et testé;navigation.json et preuves/1280-projets-apres.png · cinq liens mesurés
+02-08;Accueil et finitions;Portfolio fidèle à la démo et deux tarifs distincts sur l’accueil;Corrigé et testé;capture-demo.json et preuves/390-projets-apres.png · écrans authentiques, deux prix
+02-09;Accueil et finitions;Taxi animé puis image fixe, repli en mouvement réduit;Corrigé et testé;mouvement.json et preuves/taxi-*.png · fin à 2,5 s, image rétablie
+02-10;Accueil et finitions;Planche de conception distincte des icônes de services;Corrigé et testé;preuves/390-projets-apres.png · croquis et interface légendés
+02-11;Accueil et finitions;Transitions à 75 % et attente à 80 % des valeurs avant finitions;Corrigé et testé;mouvement.json · durée WAAPI 675 ms et repos mesuré 4805 à 4811 ms
+02-12;Accueil et finitions;Boucles manuelles et automatiques fluides, y compris carte orange;Corrigé et testé;mouvement.json et preuves/balayage-orange.png · deux boucles, profondeur, inversions et commandes rapides
+02-13;Accueil et finitions;Texte de suspension et espace retirés sans bouton de remplacement;Corrigé et testé;preuves/390-carrousel-apres.png · seuls les onglets restent sous les cartes
+02-14;Accueil et finitions;Interruption à l’interaction, hors champ et en mouvement réduit;Corrigé et testé;mouvement.json · hors champ, survol, clavier, visibilité simulée et mouvement réduit
+02-15;Accueil et finitions;Services et préremplissages adaptés au contexte;Corrigé et testé;parcours.json · besoins et maintien du profil dans le lien
+02-16;Accueil et finitions;Présentation de Stéphane, trois étapes et FAQ générale;Corrigé et testé;formats.json et components/sections/studio-page.tsx · illustration, trois étapes et trois FAQ
+02-17;Accueil et finitions;Un seul bloc de contact et pied de page cohérent;Corrigé et testé;formats.json et navigation.json · formulaire unique et mentions
+03-01;Page artiste;Accès démo et tarifs sur petit écran dès l’introduction;Corrigé et testé;preuves/320x480-offre-apres.png · les deux actions visibles
+03-02;Page artiste;Écrans fidèles au prototype et repli utilisable;Corrigé et testé;capture-demo.json et navigation.json · repli contrôlé avec les vidéos bloquées
+03-03;Page artiste;Prix, retouches, périmètres et suppléments explicites;Corrigé et testé;preuves/1280-tarifs-apres.png et 320-tarifs-apres.png · prix et conditions
+03-04;Page artiste;Présentation à 300 € sélectionnée sur mobile et ordinateur;Conforme;parcours.json et preuves/390-copie-presentation.png · 320, 390 et 1280
+03-05;Page artiste;Portfolio à partir de 790 € sélectionné sur mobile et ordinateur;Conforme;parcours.json et preuves/1280-copie-portfolio.png · 320, 390 et 1280
+03-06;Page artiste;Lien profond, rechargement, choix inconnu et retour arrière;Corrigé et testé;parcours.json · paramètres absents, invalides, doubles, recharge, retour et lien générique
+03-07;Page artiste;Sept réponses FAQ lisibles et accessibles au clavier;Corrigé et testé;formats.json · 7 détails et activation au clavier
+04-01;Démo danse;Mode démonstration isolé des vrais sites clients;Corrigé et testé;demo-edge.txt · test de la fonction avec demoMode faux et revue de la garde de rendu, aucun site client sollicité
+04-02;Démo danse;Bandeau refermable sans gêner la lecture des vidéos;Corrigé et testé;demo-locale.json et preuves/demo-bandeau-390.png · fermeture, lecture et restauration
+04-03;Démo danse;Contact de la démo toujours relié aux formules du studio;Corrigé et testé;preuves/demo-contact-320.png et demo-edge.txt · accès permanent après fermeture
+04-04;Démo danse;Aller et retour vérifiés, y compris entrée directe dans la démo;Corrigé et testé;demo-locale.json · les deux builds locaux, URL publiques interceptées, entrée directe incluse
+04-05;Démo danse;Si dépôt absent, transfert préparé et limite indiquée;Conforme;BILAN.md · sans objet, dépôt PortfolioArtiste identifié et modifié directement
+05-01;Contact;Quatre besoins dans l’ordre exact et ancien choix neutralisé;Corrigé et testé;unitaires.txt et parcours.json · quatre choix, anciennes valeurs neutralisées
+05-02;Contact;Deux formulaires cohérents, téléphone facultatif, labels et erreurs;Corrigé et testé;parcours.json et preuves/test-422.png · saisie, erreurs et focus
+05-03;Contact;Transport serveur testé hors ligne et secrets protégés;Corrigé et testé;unitaires.txt, http-local.json et scan-public.json · transport de test et adaptateur intercepté
+05-04;Contact;Double clic, limitation et reprise sans envoi dupliqué;Corrigé et testé;unitaires.txt et parcours.json · verrou, limite par processus, clé de reprise
+05-05;Contact;Erreur ou délai sans perte des champs, aucune fausse confirmation;Corrigé et testé;preuves/test-502.png, test-504.png et test-503.png · réponses interceptées et champs conservés
+05-06;Contact;Mode sans identifiants et alternative sans boîte confirmée;Corrigé et testé;preuves/320-copie-portfolio.png et unitaires.txt · copie sans boîte, mailto testé comme chaîne
+05-07;Contact;Mentions adaptées au mode réel, données manquantes indiquées;Corrigé et testé;app/mentions-legales/page.tsx et BILAN.md · mode adapté, informations légales encore à fournir
+05-08;Contact;Après autorisation, test de réception dans une boîte contrôlée;Bloqué;CONFIGURATION.md · boîte contrôlée et autorisation requises, aucun envoi effectué
+06-01;Vérifications;Largeurs de 320 à 1600 px, zoom, focus et cibles testés;Corrigé et testé;formats.json et navigation.json · tailles CSS, texte 200 %, cibles principales et focus
+06-02;Vérifications;Comparaisons avant et après, chronométrage et preuves;Conforme;preuves/ et mouvement.json · comparaisons et temps relevés
+06-03;Vérifications;Chargement des médias et transferts vérifiés;Conforme;seo-transferts.json et navigation.json · avant / après, refus vidéo, aucun clip publicitaire
+06-04;Vérifications;Lint, types, compilation et tests de projet exécutés ou limites indiquées;Conforme;BILAN.md, build-3110.txt, build-3111.txt, unitaires.txt et demo-edge.txt
+06-05;Vérifications;Diff relu, état de la démo et étapes de lancement consignés;Conforme;BILAN.md et CONFIGURATION.md · relecture et procédure de retour

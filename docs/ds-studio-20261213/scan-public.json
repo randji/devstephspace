@@ -1,0 +1,46 @@
+{
+  "patterns": [
+    "domaine non acquis",
+    "nom de la clé serveur",
+    "point de terminaison Resend",
+    "dossier privé",
+    "clip publicitaire"
+  ],
+  "scans": [
+    {
+      "scope": "public",
+      "files": 17,
+      "unexpected": []
+    },
+    {
+      "scope": ".tools/build-current/static",
+      "files": 26,
+      "unexpected": []
+    },
+    {
+      "scope": ".tools/build-example/static",
+      "files": 26,
+      "unexpected": []
+    },
+    {
+      "scope": ".tools/build-current/server/app",
+      "files": 19,
+      "unexpected": []
+    },
+    {
+      "scope": ".tools/build-example/server/app",
+      "files": 19,
+      "unexpected": []
+    },
+    {
+      "scope": "../PortfolioArtiste/.next/static",
+      "files": 19,
+      "unexpected": []
+    },
+    {
+      "scope": "../PortfolioArtiste/.next/server/app",
+      "files": 88,
+      "unexpected": []
+    }
+  ]
+}

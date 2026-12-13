@@ -1,0 +1,44 @@
+[
+  {
+    "name": "format",
+    "status": 415
+  },
+  {
+    "name": "taille",
+    "status": 413
+  },
+  {
+    "name": "JSON",
+    "status": 400
+  },
+  {
+    "name": "origine",
+    "status": 403,
+    "code": "origin"
+  },
+  {
+    "name": "champ piège",
+    "status": 400,
+    "code": "refused"
+  },
+  {
+    "name": "validation",
+    "status": 422,
+    "code": "validation"
+  },
+  {
+    "name": "acceptation simulée",
+    "status": 200,
+    "simulated": true
+  },
+  {
+    "name": "même référence",
+    "status": 200,
+    "simulated": true
+  },
+  {
+    "name": "référence modifiée",
+    "status": 409,
+    "code": "changed"
+  }
+]

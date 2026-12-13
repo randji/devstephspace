@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-13T14:21:57.078Z",
+  "local": [
+    {
+      "width": 390,
+      "height": 5767,
+      "projects": 1392.0625,
+      "resources": [
+        {
+          "path": "/_next/static/media/lato_bold_latin-s.p.eead68dd.woff2",
+          "transfer": 14468,
+          "encoded": 14168
+        },
+        {
+          "path": "/_next/static/media/lato_regular_latin-s.p.0e564e6e.woff2",
+          "transfer": 14280,
+          "encoded": 13980
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 17476,
+          "encoded": 17176
+        },
+        {
+          "path": "/_next/static/chunks/app_cec6e9a0._.css",
+          "transfer": 17127,
+          "encoded": 16827
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
+          "transfer": 971,
+          "encoded": 671
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+          "transfer": 156600,
+          "encoded": 156300
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
+          "transfer": 50688,
+          "encoded": 50388
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
+          "transfer": 266979,
+          "encoded": 266679
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js",
+          "transfer": 91673,
+          "encoded": 91373
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_%40swc_helpers_cjs_b3dc30d6._.js",
+          "transfer": 1276,
+          "encoded": 976
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_b0daae9a._.js",
+          "transfer": 33233,
+          "encoded": 32933
+        },
+        {
+          "path": "/_next/static/chunks/_a0ff3932._.js",
+          "transfer": 991,
+          "encoded": 691
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-_cdba956c._.js",
+          "transfer": 18414,
+          "encoded": 18114
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_8db7fb1f._.js",
+          "transfer": 22031,
+          "encoded": 21731
+        },
+        {
+          "path": "/_next/static/chunks/app_layout_tsx_0a548d63._.js",
+          "transfer": 544,
+          "encoded": 244
+        },
+        {
+          "path": "/_next/static/chunks/app_favicon_ico_mjs_e98bdb63._.js",
+          "transfer": 562,
+          "encoded": 262
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_4f538737._.js",
+          "transfer": 40338,
+          "encoded": 40038
+        },
+        {
+          "path": "/_next/static/chunks/app_page_tsx_2a0370b5._.js",
+          "transfer": 586,
+          "encoded": 286
+        },
+        {
+          "path": "/_next/static/chunks/_9e3c8ecd._.js",
+          "transfer": 13666,
+          "encoded": 13366
+        },
+        {
+          "path": "/studio/posters/danseur.webp",
+          "transfer": 42082,
+          "encoded": 41782
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_components_builtin_global-error_2a0370b5.js",
+          "transfer": 506,
+          "encoded": 206
+        },
+        {
+          "path": "/studio/posters/peintre.webp",
+          "transfer": 30526,
+          "encoded": 30226
+        },
+        {
+          "path": "/studio/posters/artisan.webp",
+          "transfer": 29360,
+          "encoded": 29060
+        },
+        {
+          "path": "/studio/backgrounds/ds-relief-mobile.webp",
+          "transfer": 5914,
+          "encoded": 5614
+        },
+        {
+          "path": "/studio/icons/menu.svg",
+          "transfer": 525,
+          "encoded": 225
+        },
+        {
+          "path": "/studio/icons/arrow-up-right.svg",
+          "transfer": 522,
+          "encoded": 222
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 8778,
+          "encoded": 8478
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 15254,
+          "encoded": 14954
+        },
+        {
+          "path": "/studio/services-bvo-v3/waves.svg",
+          "transfer": 748,
+          "encoded": 448
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 14526,
+          "encoded": 14226
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          "transfer": 15256,
+          "encoded": 14956
+        },
+        {
+          "path": "/studio/services-bvo-v3/button-triangle.svg",
+          "transfer": 512,
+          "encoded": 212
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js",
+          "transfer": 4307,
+          "encoded": 4007
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_285433b7._.js",
+          "transfer": 588,
+          "encoded": 288
+        },
+        {
+          "path": "/logoDSteph.png",
+          "transfer": 78711,
+          "encoded": 78411
+        },
+        {
+          "path": "/favicon.ico",
+          "transfer": 17314,
+          "encoded": 17014
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          "transfer": 15518,
+          "encoded": 15218
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          "transfer": 14078,
+          "encoded": 13778
+        },
+        {
+          "path": "/studio/video/danseur.mp4",
+          "transfer": 1265811,
+          "encoded": 1265511
+        },
+        {
+          "path": "/studio/video/peintre.mp4",
+          "transfer": 1774011,
+          "encoded": 1773711
+        },
+        {
+          "path": "/studio/video/artisan.mp4",
+          "transfer": 256788,
+          "encoded": 256488
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 23906,
+          "encoded": 23606
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 12492,
+          "encoded": 12192
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 8648,
+          "encoded": 8348
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 8056,
+          "encoded": 7756
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 7746,
+          "encoded": 7446
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 11662,
+          "encoded": 11362
+        }
+      ],
+      "title": "DEV-STEPH — Sites et applications sur mesure"
+    },
+    {
+      "width": 1280,
+      "height": 6471,
+      "projects": 2252.546875,
+      "resources": [
+        {
+          "path": "/_next/static/media/lato_bold_latin-s.p.eead68dd.woff2",
+          "transfer": 0,
+          "encoded": 14168
+        },
+        {
+          "path": "/_next/static/media/lato_regular_latin-s.p.0e564e6e.woff2",
+          "transfer": 0,
+          "encoded": 13980
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/static/chunks/app_cec6e9a0._.css",
+          "transfer": 17127,
+          "encoded": 16827
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
+          "transfer": 971,
+          "encoded": 671
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+          "transfer": 156600,
+          "encoded": 156300
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
+          "transfer": 266979,
+          "encoded": 266679
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
+          "transfer": 50688,
+          "encoded": 50388
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_b0daae9a._.js",
+          "transfer": 33233,
+          "encoded": 32933
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js",
+          "transfer": 91673,
+          "encoded": 91373
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_%40swc_helpers_cjs_b3dc30d6._.js",
+          "transfer": 1276,
+          "encoded": 976
+        },
+        {
+          "path": "/_next/static/chunks/_a0ff3932._.js",
+          "transfer": 991,
+          "encoded": 691
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-_cdba956c._.js",
+          "transfer": 18414,
+          "encoded": 18114
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_8db7fb1f._.js",
+          "transfer": 22031,
+          "encoded": 21731
+        },
+        {
+          "path": "/_next/static/chunks/app_favicon_ico_mjs_e98bdb63._.js",
+          "transfer": 562,
+          "encoded": 262
+        },
+        {
+          "path": "/_next/static/chunks/app_layout_tsx_0a548d63._.js",
+          "transfer": 544,
+          "encoded": 244
+        },
+        {
+          "path": "/_next/static/chunks/app_page_tsx_2a0370b5._.js",
+          "transfer": 586,
+          "encoded": 286
+        },
+        {
+          "path": "/_next/static/chunks/_9e3c8ecd._.js",
+          "transfer": 13666,
+          "encoded": 13366
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_4f538737._.js",
+          "transfer": 40338,
+          "encoded": 40038
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_components_builtin_global-error_2a0370b5.js",
+          "transfer": 506,
+          "encoded": 206
+        },
+        {
+          "path": "/studio/posters/danseur.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/posters/peintre.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/posters/artisan.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/icons/menu.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/icons/arrow-up-right.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/waves.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/button-triangle.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/backgrounds/ds-relief-desktop.webp",
+          "transfer": 7204,
+          "encoded": 6904
+        },
+        {
+          "path": "/__nextjs_font/geist-latin.woff2",
+          "transfer": 0,
+          "encoded": 28356
+        },
+        {
+          "path": "/logoDSteph.png",
+          "transfer": 300,
+          "encoded": 78411
+        },
+        {
+          "path": "/favicon.ico",
+          "transfer": 17314,
+          "encoded": 17014
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js",
+          "transfer": 4307,
+          "encoded": 4007
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_285433b7._.js",
+          "transfer": 588,
+          "encoded": 288
+        },
+        {
+          "path": "/__nextjs_original-stack-frames",
+          "transfer": 1652,
+          "encoded": 1352
+        },
+        {
+          "path": "/studio/video/danseur.mp4",
+          "transfer": 1265811,
+          "encoded": 1265511
+        },
+        {
+          "path": "/studio/video/peintre.mp4",
+          "transfer": 1774011,
+          "encoded": 1773711
+        },
+        {
+          "path": "/studio/video/artisan.mp4",
+          "transfer": 256788,
+          "encoded": 256488
+        },
+        {
+          "path": "/studio/backgrounds/ds-relief-mobile.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 29432,
+          "encoded": 29132
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 15230,
+          "encoded": 14930
+        }
+      ],
+      "title": "DEV-STEPH — Sites et applications sur mesure"
+    },
+    {
+      "width": 1363,
+      "height": 6490,
+      "projects": 2255.984375,
+      "resources": [
+        {
+          "path": "/_next/static/media/lato_bold_latin-s.p.eead68dd.woff2",
+          "transfer": 0,
+          "encoded": 14168
+        },
+        {
+          "path": "/_next/static/media/lato_regular_latin-s.p.0e564e6e.woff2",
+          "transfer": 0,
+          "encoded": 13980
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/static/chunks/app_cec6e9a0._.css",
+          "transfer": 17127,
+          "encoded": 16827
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
+          "transfer": 971,
+          "encoded": 671
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+          "transfer": 156600,
+          "encoded": 156300
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
+          "transfer": 50688,
+          "encoded": 50388
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
+          "transfer": 266979,
+          "encoded": 266679
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_b0daae9a._.js",
+          "transfer": 33233,
+          "encoded": 32933
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_cf1d9188._.js",
+          "transfer": 91673,
+          "encoded": 91373
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_%40swc_helpers_cjs_b3dc30d6._.js",
+          "transfer": 1276,
+          "encoded": 976
+        },
+        {
+          "path": "/_next/static/chunks/_a0ff3932._.js",
+          "transfer": 991,
+          "encoded": 691
+        },
+        {
+          "path": "/_next/static/chunks/turbopack-_cdba956c._.js",
+          "transfer": 18414,
+          "encoded": 18114
+        },
+        {
+          "path": "/_next/static/chunks/app_favicon_ico_mjs_e98bdb63._.js",
+          "transfer": 562,
+          "encoded": 262
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_8db7fb1f._.js",
+          "transfer": 22031,
+          "encoded": 21731
+        },
+        {
+          "path": "/_next/static/chunks/app_layout_tsx_0a548d63._.js",
+          "transfer": 544,
+          "encoded": 244
+        },
+        {
+          "path": "/_next/static/chunks/_9e3c8ecd._.js",
+          "transfer": 13666,
+          "encoded": 13366
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_4f538737._.js",
+          "transfer": 40338,
+          "encoded": 40038
+        },
+        {
+          "path": "/_next/static/chunks/app_page_tsx_2a0370b5._.js",
+          "transfer": 586,
+          "encoded": 286
+        },
+        {
+          "path": "/_next/static/chunks/node_modules_next_dist_client_components_builtin_global-error_2a0370b5.js",
+          "transfer": 506,
+          "encoded": 206
+        },
+        {
+          "path": "/studio/posters/danseur.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/posters/peintre.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/posters/artisan.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/_next/image",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/icons/menu.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/icons/arrow-up-right.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/waves.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/button-triangle.svg",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-application-violet-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/studio/backgrounds/ds-relief-desktop.webp",
+          "transfer": 300,
+          "encoded": 0
+        },
+        {
+          "path": "/__nextjs_font/geist-latin.woff2",
+          "transfer": 0,
+          "encoded": 28356
+        },
+        {
+          "path": "/logoDSteph.png",
+          "transfer": 300,
+          "encoded": 78411
+        },
+        {
+          "path": "/favicon.ico",
+          "transfer": 17314,
+          "encoded": 17014
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js",
+          "transfer": 4307,
+          "encoded": 4007
+        },
+        {
+          "path": "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_285433b7._.js",
+          "transfer": 588,
+          "encoded": 288
+        },
+        {
+          "path": "/__nextjs_original-stack-frames",
+          "transfer": 1652,
+          "encoded": 1352
+        },
+        {
+          "path": "/studio/video/danseur.mp4",
+          "transfer": 1265811,
+          "encoded": 1265511
+        },
+        {
+          "path": "/studio/video/peintre.mp4",
+          "transfer": 1774011,
+          "encoded": 1773711
+        },
+        {
+          "path": "/studio/video/artisan.mp4",
+          "transfer": 256788,
+          "encoded": 256488
+        },
+        {
+          "path": "/studio/backgrounds/ds-relief-mobile.webp",
+          "transfer": 300,
+          "encoded": 0
+        }
+      ],
+      "title": "DEV-STEPH — Sites et applications sur mesure"
+    }
+  ],
+  "public": [
+    {
+      "url": "https://devstephspace.vercel.app/",
+      "status": 200,
+      "title": "DEV-STEPH — Sites et applications sur mesure",
+      "h1": [
+        "Vos idées prennent forme."
+      ],
+      "body": "Aller au contenu\nSTUDIO CRÉATIF\nVos idées\nprennent forme.\n\nSites web · Applications · Identité digitale\n\nParlons de votre projet\nVoir les réalisations\nVotre univers. Vos projets.\nArtiste\n\nPrésentez vos créations et votre univers.\n\nIndépendant\n\nValorisez votre activité et votre savoir-faire.\n\nAssociation\n\nFaites connaître vos actions et rassemblez.\n\nLE STUDIO\n\nDes outils qui vous font avancer.\n\nUn site pour être visible. Une application pour vous simplifier la vie.\n\nVotre site internet\n\nPrésentez votre activité et donnez envie de vous contacter.\n\nParlons-en\n: Site internet\nVotre application\n\nUn outil sur mesure pour vos clients et votre quotidien.\n\nParlons-en\n: Application sur mesure\nLes solutions du studio\n\nDes outils déjà conçus, à adapter à vos besoins.\n\nParlons-en\n: Solution du studio\nSite internet\nApplication\nSolutions\nSuspendre la rotation\nDu concret, à découvrir.\nPrototype — capture réelle\nPortfolio artiste\n\nUn univers à partager.\n\nVoir le prototype\n(nouvel onglet)\n\nDécouvrir les formules Portfolio artiste\n\nPrototype — visuel illustratif\nTaxi entre nous\n\nSimplifier la mise en relation.\n\nÉchanger sur ce projet\nExploration visuelle du studio\nIllustration / conception\n\nDes idées mises en images pour donner forme à votre projet.\n\nParlons de votre projet\nIllustration de conception\nUn projet, un interlocuteur.\n\nDu terrain au numérique, je conçois des outils utiles, avec vous.\n\n01\nOn échange\n\nVos besoins, vos priorités.\n\n02\nJe conçois\n\nUne solution claire et adaptée.\n\n03\nOn lance\n\nVotre projet prend vie.\n\nEt si on parlait de votre projet ?\n\nUne idée, un besoin, une question : commençons simplement.\n\nParlons de votre projet\nRacontez-moi votre projet.\n\nCe formulaire prépare un e-mail dans votre messagerie. Vous pouvez aussi écrire directement à contact@devsteph.fr.\n\nVotre nom\nVotre e-mail\nVotre besoin (facultatif)\nÀ préciser ensemble\nSite internet\nApplication sur mesure\nSolution du studio\nProjet Taxi entre nous\nIllustration / conception\nVotre message\n\nNom, e-mail et message sont requis. Aucun envoi automatique ni stockage sur ce site.\n\nPréparer mon e-mail\n\nSites web · Applications · Solutions sur mesure\n© 2026 DEV-STEPH\n\ncontact@devsteph.fr\nContact\nMentions légales",
+      "deployment": "cdg1::rht97-1797171740551-14f1ff57cafc"
+    },
+    {
+      "url": "https://devstephspace.vercel.app/portfolio-artiste",
+      "status": 200,
+      "title": "Portfolio artiste : votre site sur mesure | DS Studio",
+      "h1": [
+        "Votre talent mérite une scène en ligne."
+      ],
+      "body": "Aller au contenu\nAccueil\nLe portfolio\nVotre site\nLes tarifs\nParlons de votre projet\n\nPORTFOLIOS POUR ARTISTES\n\nVotre talent mérite\nune scène en ligne.\n\nUn site à votre image pour présenter vos vidéos, valoriser vos projets et faciliter les contacts professionnels.\n\nParlons de votre portfolio\nVoir la démonstration\n\nDanseurs · Chorégraphes · Artistes\n\nAperçu illustratif du portfolio\nVotre univers, enfin réuni.\nVos vidéos à l’honneur\n\nUne expérience immersive.\n\nVos projets mis en lumière\n\nVotre parcours, vos créations.\n\nDes contacts facilités\n\nDe nouvelles collaborations.\n\nDécouvrir la démo\nAperçu illustratif du portfolio\n\nDÉCOUVREZ L’EXPÉRIENCE\n\nUn portfolio qui se regarde. Et qui se partage.\n\nPensé pour le téléphone comme pour l’ordinateur.\n\nExplorer le portfolio démo\nDe votre idée à votre site en ligne.\n01\nOn échange\n\nVos envies, votre univers.\n\n02\nJe personnalise\n\nVos photos, vidéos et textes.\n\n03\nVous partagez\n\nVotre portfolio est prêt.\n\nDeux formules pour votre univers.\n\nUne présence en ligne adaptée à vos besoins.\n\nPrésentation\n\nUne page pour vous faire connaître.\n\n300 €\n\nPaiement unique\n\n1 page claire et élégante\n1 vidéo et jusqu’à 6 photos\nCouleurs adaptées à votre univers\nContact et réseaux sociaux\n1 série de retouches\nChoisir Présentation\nPortfolio\n\nUn écrin pour vos projets et votre identité.\n\nÀ partir de\n790 €\n\nPaiement unique\n\nJusqu’à 4 pages\nDesign personnalisé\nProjets et galeries vidéo\nVidéos optimisées pour le web\nAnimations soignées\n2 séries de retouches\nParlons de votre portfolio\n\nMise en ligne et affichage mobile inclus.\n\nTextes, photos et vidéos fournis par vos soins. Nom de domaine et hébergement en supplément.\n\nGestion autonome des contenus et fonctionnalités supplémentaires en option, sur devis.\n\nEt si on donnait une scène à votre talent ?\n\nParlez-moi de votre projet, simplement.\n\nParlons de votre portfolio\n\nÉchange sans engagement\n\nRacontez-moi votre projet.\n\nCe formulaire prépare un e-mail dans votre messagerie. Vous pouvez aussi écrire directement à contact@devsteph.fr.\n\nVotre nom\nVotre e-mail\nVotre formule\nÀ définir\nPrésentation — 300 €\nPortfolio — à partir de 790 €\nVotre message\n\nNom, e-mail et message sont requis. Aucun envoi automatique ni stockage sur ce site.\n\nPréparer mon e-mail\n\nSites web · Applications · Solutions sur mesure\n© 2026 DEV-STEPH\n\ncontact@devsteph.fr\nContact\nMentions légales",
+      "deployment": "cdg1::rht97-1797171742748-ca6e75321c3a"
+    },
+    {
+      "url": "https://portfolioartist-eosin.vercel.app/",
+      "status": 200,
+      "title": "Portfolio danse — démonstration",
+      "h1": [
+        "Le mouvementcomme signature."
+      ],
+      "body": "Aller aux performances\np/d\nPortfolio danse\nDémonstration\nPrésentation\nPerformances\nContact\n\nDANSE · MOUVEMENT · EXPRESSION\n\nLe mouvement\ncomme signature.\n\nDes gestes. Des lieux. Des présences. La danse, dans toute sa liberté.\n\nVoir les performances\nContacter\n▷\nVoir le film\n\nSTUDIO\n\nStudio Flow\n17 s\n▷\nVoir le film\n\nSESSION URBAINE\n\nTunnel Sessions\n12 s · 2 prises\n▷\nVoir le film\n\nEXPRESSION\n\nYellow Motion\n10 s\nMédias de démonstration · Interprètes distincts\nLe mouvement comme signature\n\nÀ PROPOS DE CETTE SÉLECTION\n\nChaque geste\na sa propre voix.\n\nCe portfolio est une démonstration du modèle. Ces images présentent plusieurs interprètes et ne constituent pas le book d’un même artiste. Les titres des projets sont éditoriaux. La biographie, le portrait et les références d’un futur artiste prendront place ici, à partir de ses contenus.\n\nDanse\nInterprétation\nCréation\n\nSÉLECTION DE MOUVEMENTS\n\nÀ chaque lieu,\nson énergie.\n\nDes regards sur le mouvement.\nDes performances à découvrir en entier.\n\nBalayez ou utilisez les flèches. Centrez une carte, puis lancez le film.\n\n+\nCentrer\n\nSTUDIO\n\nStudio Flow\n17 s\n\nInterprète non identifié·e · média de démonstration\n\n▷\nVoir le film\n\nSESSION URBAINE\n\nTunnel Sessions\n12 s · 2 prises\n\nInterprète non identifié·e · médias de démonstration\n\n+\nCentrer\n\nEXPRESSION\n\nYellow Motion\n10 s\n\nInterprète non identifié·e · média de démonstration\n\nTunnel Sessions\n2 / 3\n\nMédias de démonstration · Interprètes distincts · Titres éditoriaux\n\nCONTACT\n\nEt si l’on créait\nla suite ?\n\nLe contact de l’artiste prendra place ici. Cette démonstration ne collecte aucune demande et n’utilise aucune adresse fictive.\n\nPortfolio danse · Prototype\nPalette provisoire · Aucun traceur tiers\nHaut de page",
+      "deployment": "cdg1::r2jpc-1797171744673-647486e2ff06"
+    }
+  ],
+  "errors": []
+}

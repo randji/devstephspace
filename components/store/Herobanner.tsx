@@ -6,6 +6,7 @@ import { studio } from "@/app/config/studio";
 
 const scenes = ["danseur", "peintre", "artisan"] as const;
 const titleWords = studio.brand.heroTagline.split(" ");
+const navigation=[{href:'#stephane',label:'Studio'},{href:'#studio',label:'Services'},{href:'#projets',label:'Réalisations'},{href:'/portfolio-artiste',label:'Portfolio artiste'},{href:'#contact-form',label:'Contact'}];
 
 export default function HeroBanner() {
   const hero = useRef<HTMLElement>(null);
@@ -58,10 +59,10 @@ export default function HeroBanner() {
   }, [menuOpen]);
 
   function closeMenu(destination?: string) {
-    navigating.current = Boolean(destination);
+    navigating.current = Boolean(destination?.startsWith("#"));
     dialog.current?.close();
     setMenuOpen(false);
-    if (destination) {
+    if (destination?.startsWith("#")) {
       requestAnimationFrame(() => {
         const target = document.querySelector<HTMLElement>(destination);
         if (target) {
@@ -84,8 +85,9 @@ export default function HeroBanner() {
       <header className="ds-hero__header">
         <a className="ds-hero__brand" href="#ds-hero-title" aria-label={`${studio.brand.name}, accueil du studio`}>
           <span className="ds-hero__logo ds-hero__glass"><Image src={studio.brand.logo} alt="DS" width={337} height={353} priority /></span>
-          <span className="ds-hero__brand-name">STUDIO CRÉATIF</span>
+          <span className="ds-hero__brand-name">{studio.brand.name}</span>
         </a>
+        <nav className="ds-hero__desktop-nav" aria-label="Navigation principale">{navigation.map(link=><a key={link.href} href={link.href}>{link.label}</a>)}</nav>
         <button ref={menuButton} className="ds-hero__menu ds-hero__glass" type="button" aria-label="Ouvrir le menu"
           aria-expanded={menuOpen} aria-haspopup="dialog" aria-controls="ds-hero-menu"
           onClick={() => { navigating.current = false; dialog.current?.showModal(); setMenuOpen(true); }}>
@@ -94,7 +96,8 @@ export default function HeroBanner() {
       </header>
       <div className="ds-hero__copy">
         <h1 id="ds-hero-title"><span>{titleWords.slice(0, 2).join(" ")}</span>{" "}<span>{titleWords.slice(2).join(" ")}</span></h1>
-        <p>Sites web · Applications · Identité digitale</p>
+        <p className="hero-intro-full">Je crée des sites et des applications sur mesure pour les artistes, les indépendants et les associations.</p>
+        <p className="hero-intro-short">Sites et applications pour artistes, indépendants et associations.</p>
         <div className="ds-hero__actions">
           <a className="ds-hero__cta ds-hero__cta--primary" href="#contact-form">Parlons de votre projet
             <Image className="ds-hero__icon" src="/studio/icons/arrow-up-right.svg" width={20} height={20} alt="" />
@@ -115,8 +118,7 @@ export default function HeroBanner() {
         </button>
       </div>
       <nav aria-label="Navigation du studio">
-        {[{ href: "#publics", label: "Votre univers. Vos projets." }, { href: "#studio", label: "Le studio" },
-          { href: "#projets", label: "Les réalisations" }, { href: "#contact-form", label: "Parlons de votre projet" }].map((link) =>
+        {navigation.map((link) =>
           <a key={link.href} href={link.href} onClick={() => closeMenu(link.href)}>{link.label}</a>)}
       </nav>
     </dialog>

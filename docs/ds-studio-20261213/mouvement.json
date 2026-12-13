@@ -1,0 +1,221 @@
+{
+  "trace": [
+    [
+      [
+        1.4234,
+        1,
+        true
+      ],
+      [
+        1.3284,
+        1,
+        true
+      ],
+      [
+        1.3278,
+        1,
+        true
+      ]
+    ],
+    [
+      [
+        2.8834,
+        1,
+        true
+      ],
+      [
+        2.7884,
+        1,
+        true
+      ],
+      [
+        2.7878,
+        1,
+        true
+      ]
+    ],
+    [
+      [
+        4.8991,
+        1,
+        true
+      ],
+      [
+        4.8041,
+        1,
+        true
+      ],
+      [
+        4.8035,
+        1,
+        true
+      ]
+    ]
+  ],
+  "timings": [
+    {
+      "from": "site",
+      "to": "application",
+      "waapi": 675,
+      "elapsed": 703,
+      "rest": null
+    },
+    {
+      "from": "application",
+      "to": "solutions",
+      "waapi": 675,
+      "elapsed": 705,
+      "rest": 4805
+    },
+    {
+      "from": "solutions",
+      "to": "site",
+      "waapi": 675,
+      "elapsed": 743,
+      "rest": 4805
+    },
+    {
+      "from": "site",
+      "to": "application",
+      "waapi": 675,
+      "elapsed": 693,
+      "rest": 4811
+    },
+    {
+      "from": "application",
+      "to": "solutions",
+      "waapi": 675,
+      "elapsed": 690,
+      "rest": 4809
+    },
+    {
+      "from": "solutions",
+      "to": "site",
+      "waapi": 675,
+      "elapsed": 692,
+      "rest": 4809
+    }
+  ],
+  "issues": [],
+  "checks": [
+    {
+      "name": "hero hors champ"
+    },
+    {
+      "name": "taxi final",
+      "value": [
+        2.5,
+        true,
+        null,
+        "visible"
+      ]
+    },
+    {
+      "name": "rotation"
+    },
+    {
+      "name": "boucle démo hors champ"
+    },
+    {
+      "name": "2 boucles",
+      "value": [
+        {
+          "from": "site",
+          "to": "application",
+          "waapi": 675,
+          "elapsed": 703,
+          "rest": null
+        },
+        {
+          "from": "application",
+          "to": "solutions",
+          "waapi": 675,
+          "elapsed": 705,
+          "rest": 4805
+        },
+        {
+          "from": "solutions",
+          "to": "site",
+          "waapi": 675,
+          "elapsed": 743,
+          "rest": 4805
+        },
+        {
+          "from": "site",
+          "to": "application",
+          "waapi": 675,
+          "elapsed": 693,
+          "rest": 4811
+        },
+        {
+          "from": "application",
+          "to": "solutions",
+          "waapi": 675,
+          "elapsed": 690,
+          "rest": 4809
+        },
+        {
+          "from": "solutions",
+          "to": "site",
+          "waapi": 675,
+          "elapsed": 692,
+          "rest": 4809
+        }
+      ]
+    },
+    {
+      "name": "survol"
+    },
+    {
+      "name": "manuel-1-3",
+      "value": {
+        "z": -424.468,
+        "id": "service-panel-application",
+        "duration": 675,
+        "pointer": "none",
+        "inert": true
+      }
+    },
+    {
+      "name": "manuel-3-1",
+      "value": {
+        "z": -366.655,
+        "id": "service-panel-application",
+        "duration": 675,
+        "pointer": "none",
+        "inert": true
+      }
+    },
+    {
+      "name": "balayage-orange",
+      "value": {
+        "z": -368.889,
+        "id": "service-panel-solutions",
+        "duration": 675,
+        "pointer": "none",
+        "inert": true
+      }
+    },
+    {
+      "name": "rapide + arrêt durable"
+    },
+    {
+      "name": "hors champ"
+    },
+    {
+      "name": "visibilité simulée masquée"
+    },
+    {
+      "name": "visibilité simulée restaurée"
+    },
+    {
+      "name": "arrêt après clavier"
+    },
+    {
+      "name": "réduit"
+    },
+    {
+      "name": "réduit manuel"
+    }
+  ]
+}

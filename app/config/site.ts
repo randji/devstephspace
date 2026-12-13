@@ -1,13 +1,14 @@
 import { Code } from 'lucide-react'
 import type { SiteConfig, Service, Project } from "@/app/types";
 import content from "./studio-content.json";
+import { BRAND, REFERENCE_EMAIL } from '@/lib/parcours.mjs';
 
 export const siteConfig: SiteConfig = {
-  name: content.brand.name,
+  name: BRAND,
   title: "Développeur Full-Stack",
   subtitle: content.brand.heroTagline,
   description: "Spécialisé dans la création d'applications web et mobiles modernes, je transforme vos idées en solutions digitales performantes et esthétiques.",
-  email: "contact@devsteph.fr",
+  email: REFERENCE_EMAIL,
   phone: "+33 7 50 89 35 47",
   location: "Paris, France",
   links: {

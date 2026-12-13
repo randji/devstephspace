@@ -4,6 +4,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState, type Keyboar
 import Image from "next/image";
 import { studio } from "@/app/config/studio";
 import { ContactLink } from "@/components/contact/contact-link";
+import {SERVICE_REST_MS,SERVICE_TRANSITION_MS} from '@/app/config/motion';
 
 const services = studio.services.items;
 const labels = ["Site internet", "Application", "Solutions"];
@@ -39,6 +40,7 @@ export function ServicesCarousel() {
   const [manipulating, setManipulating] = useState(false);
   const [paused, setPaused] = useState(false);
   const [interaction, setInteraction] = useState(0);
+  const [profile,setProfile]=useState('');
 
   const step = useCallback((direction: Direction) => {
     queue.current.push(direction);
@@ -47,12 +49,19 @@ export function ServicesCarousel() {
   }, []);
 
   const select = useCallback((index: number, focus = false) => {
+    setPaused(true);
     const next = cycle(index);
     const distance = cycle(next - destination.current);
     if (distance) step(distance === 1 ? 1 : -1);
     else setInteraction((value) => value + 1);
     if (focus) tabs.current[next]?.focus({ preventScroll: true });
   }, [step]);
+
+  useEffect(()=>{
+    const sync=()=>{const values=new URLSearchParams(location.search).getAll('profil');const value=values.length===1&&['association','independant'].includes(values[0])?values[0]:'';setProfile(value);if(value)select(value==='association'?2:0);};
+    sync();addEventListener('studio-profile',sync);addEventListener('popstate',sync);
+    return()=>{removeEventListener('studio-profile',sync);removeEventListener('popstate',sync);};
+  },[select]);
 
   useEffect(() => {
     const element = root.current!;
@@ -102,7 +111,7 @@ export function ServicesCarousel() {
         { ...restingFrame(to), offset: 1 },
       ] : [restingFrame(from), restingFrame(to)];
       card!.dataset.recycling = String(recycling);
-      return card!.animate(frames, { duration: 900, easing: "ease-in-out", fill: "forwards" });
+      return card!.animate(frames, { duration: SERVICE_TRANSITION_MS, easing: "ease-in-out", fill: "forwards" });
     });
     void Promise.all(animations.current.map((animation) => animation.finished)).then(() => {
       completed.current = true;
@@ -121,7 +130,7 @@ export function ServicesCarousel() {
   useEffect(() => {
     if (!enhanced || reduced || moving || !visible || hidden || hovered || focused || manipulating || paused) return;
     // Un seul délai, nettoyé à chaque pause, interaction ou changement de carte.
-    const timer = window.setTimeout(() => step(1), 6000);
+    const timer = window.setTimeout(() => step(1), SERVICE_REST_MS);
     return () => window.clearTimeout(timer);
   }, [active, enhanced, reduced, moving, visible, hidden, hovered, focused, manipulating, paused, interaction, step]);
 
@@ -136,6 +145,7 @@ export function ServicesCarousel() {
     const dx = event.clientX - start.x, dy = event.clientY - start.y;
     if (!cancelled && start.horizontal && Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
       suppressClickUntil.current = performance.now() + 450;
+      setPaused(true);
       step(dx < 0 ? 1 : -1);
     }
     pointer.current = null;
@@ -149,8 +159,9 @@ export function ServicesCarousel() {
     role="region" aria-roledescription="carrousel" aria-label="Les services du studio"
     onPointerEnter={(event) => { if (event.pointerType === "mouse") setHovered(true); }}
     onPointerLeave={(event) => { if (event.pointerType === "mouse") setHovered(false); }}
-    onFocusCapture={() => setFocused(true)}
+    onFocusCapture={() => {setFocused(true);setPaused(true);}}
     onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocused(false); setInteraction((value) => value + 1); } }}>
+    {profile&&<p className="service-profile" role="status">{profile==='association'?'Pour votre association : présentez vos actions et facilitez les inscriptions.':'Pour votre activité indépendante : montrez vos réalisations et recevez des demandes de devis.'}</p>}
     <div className="service-viewport" onDragStart={(event) => event.preventDefault()}
       onPointerDown={(event) => { if (event.button !== 0) return; pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY, horizontal: false }; setManipulating(true); }}
       onPointerMove={(event) => { const start = pointer.current; if (!start || start.id !== event.pointerId) return;
@@ -176,9 +187,10 @@ export function ServicesCarousel() {
               </picture>
             </div>
             <div className="ds-service-body"><h3 id={`service-title-${service.id}`}>{service.title}</h3><p>{service.description}</p>
-              <ContactLink need={service.contactNeed} className="ds-service-cta"><span className="ds-service-cta-label">Parlons-en<span className="sr-only"> : {service.contactNeed}</span></span>
+              {service.id==='solutions'?<a href={service.href} className="ds-service-cta"><span className="ds-service-cta-label">{service.cta}</span><span className="ds-service-cta-arrow" aria-hidden="true"><Image src="/studio/services-bvo-v3/button-triangle.svg" width={13} height={16} alt="" unoptimized/></span></a>:
+              <ContactLink need={service.contactNeed} className="ds-service-cta"><span className="ds-service-cta-label">{service.cta}</span>
                 <span className="ds-service-cta-arrow" aria-hidden="true"><Image src="/studio/services-bvo-v3/button-triangle.svg" width={13} height={16} alt="" unoptimized /></span>
-              </ContactLink>
+              </ContactLink>}
             </div>
           </div>
           {enhanced && !isActive && <button className="service-select" type="button" tabIndex={-1} onClick={() => select(index)} aria-label={`Afficher ${service.title}`} />}
@@ -192,9 +204,6 @@ export function ServicesCarousel() {
           aria-controls={`service-panel-${service.id}`} tabIndex={active === index ? 0 : -1}
           onClick={() => select(index)} onKeyDown={(event) => keyboard(event, index)}>{labels[index]}</button>)}
       </div>
-      {!reduced && <button className="carousel-pause" type="button" aria-pressed={paused} onClick={() => setPaused((value) => !value)}>
-        {paused ? "Reprendre la rotation" : "Suspendre la rotation"}
-      </button>}
     </div>}
   </div>;
 }

@@ -41,3 +41,9 @@ yarn-error.log*
 /.tools/
 /*ffmpeg*.tgz
 next-env.d.ts
+
+# Références de travail privées, jamais à publier en bloc.
+/PACK_CODEX_DS_STUDIO/
+/PACK_CODEX_DS_STUDIO.zip
+/.codex-attachments/
+!.env.example

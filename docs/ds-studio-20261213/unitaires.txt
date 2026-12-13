@@ -1,0 +1,24 @@
+> devstephspace@0.1.0 test
+> node --test scripts/ds-contact.test.mjs
+
+✔ Origines normalisées et HTTP local uniquement en développement (1.7319ms)
+✔ Catalogue et anciens paramètres (1.7964ms)
+✔ Modes interdits et configuration incomplète (0.3611ms)
+✔ Validation et téléphone facultatif (0.4804ms)
+✔ Origine, taille, piège, référence, désactivation (1.3758ms)
+✔ Transport local success (45.2553ms)
+✔ Transport local refused (45.6021ms)
+✔ Transport local delay (47.7957ms)
+✔ Transport local unavailable (45.7455ms)
+✔ Appels concurrents, référence stable, contenu différent (33.0135ms)
+✔ Limite et expiration locale (90.4606ms)
+✔ Adaptateur avec fetch injecté sans réseau, tarif du serveur, réponse et idempotence (35.9695ms)
+✔ Brouillon réservé à une boîte explicitement configurée, sans appel externe (1.0671ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 536.8422

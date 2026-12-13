@@ -1,98 +1,217 @@
 import Image from "next/image";
 import Link from "next/link";
 import { studio } from "@/app/config/studio";
-import { ContactForm } from "@/components/forms/contact-form";
+import { offers } from "@/lib/parcours.mjs";
+import { ContactFormSection } from "@/components/forms/contact-form-section";
 import { ContactLink } from "@/components/contact/contact-link";
-import { ServicesCarousel } from "@/components/sections/services-carousel";
+import { ServicesCarousel } from "./services-carousel";
+import { ProfileLink } from "./profile-link";
+import { DevicePreview } from "./device-preview";
+import { TaxiPreview } from "./taxi-preview";
 
-const audienceOrder = ["artiste", "independant", "association"];
-const audienceDescriptions: Record<string, string> = {
-  artiste: "Présentez vos créations et votre univers.",
-  independant: "Valorisez votre activité et votre savoir-faire.",
-  association: "Faites connaître vos actions et rassemblez.",
-};
-const audiencePositions: Record<string, string> = {
-  artiste: "50% 12%",
-  independant: "50% 12%",
-  association: "50% 20%",
-};
-
+const audienceOrder = ["artiste", "independant", "association"] as const;
 export function StudioPage() {
   return (
     <div data-studio>
-      <section className="ds-container ds-section audiences" id="publics" tabIndex={-1} aria-labelledby="audiences-title">
-        <h2 id="audiences-title" className="audience-heading">Votre univers. Vos projets.</h2>
+      <section
+        className="ds-container ds-section audiences"
+        id="publics"
+        tabIndex={-1}
+        aria-labelledby="audiences-title"
+      >
+        <h2 id="audiences-title" className="audience-heading">
+          Votre univers. Vos projets.
+        </h2>
         <div className="audience-grid">
-          {[...studio.audiences].sort((a, b) => audienceOrder.indexOf(a.id) - audienceOrder.indexOf(b.id)).map((audience) => (
-            <article className="audience-card" key={audience.id}>
-              <Image src={audience.image} alt="" width={1122} height={1402} sizes="(max-width: 767px) 42vw, 220px"
-                style={{ objectPosition: audiencePositions[audience.id] }} />
-              <div className="audience-copy"><h3>{audience.title}</h3><p>{audienceDescriptions[audience.id]}</p></div>
-            </article>
-          ))}
+          {audienceOrder.map((id) => {
+            const audience = studio.audiences.find((item) => item.id === id)!;
+            const contents = (
+              <>
+                <Image
+                  src={audience.image}
+                  alt=""
+                  width={1122}
+                  height={1402}
+                  sizes="(max-width:767px) 42vw, 350px"
+                  style={{ objectPosition: audience.imagePosition }}
+                />
+                <div className="audience-copy">
+                  <h3>{audience.title}</h3>
+                  <p>{audience.description}</p>
+                </div>
+              </>
+            );
+            return id === "artiste" ? (
+              <Link className="audience-card" key={id} href="/portfolio-artiste">
+                {contents}
+              </Link>
+            ) : (
+              <ProfileLink key={id} profile={id}>
+                {contents}
+              </ProfileLink>
+            );
+          })}
         </div>
       </section>
-      <section className="ds-container ds-section services-section" id="studio" tabIndex={-1} aria-labelledby="services-title">
-        <p className="eyebrow">{studio.services.eyebrow}</p>
-        <h2 id="services-title" className="services-title">{studio.services.title}</h2>
-        <p className="section-intro">{studio.services.description}</p>
-        <ServicesCarousel />
-      </section>
-      <section className="ds-container ds-section projects-section" id="projets" tabIndex={-1} aria-labelledby="projects-title">
+      <section
+        className="ds-container ds-section projects-section"
+        id="projets"
+        tabIndex={-1}
+        aria-labelledby="projects-title"
+      >
         <h2 id="projects-title">{studio.projects.title}</h2>
         <div className="project-grid">
           <article className="project-card">
             <figure className="project-visual portfolio-visual">
-              <Image src={studio.portfolio.image} alt="Capture réelle du prototype Portfolio artiste" width={1440} height={900}
-                sizes="(max-width: 767px) 84vw, 680px" />
-              <figcaption>Prototype — capture réelle</figcaption>
+              <DevicePreview />
+              <figcaption>Prototype — aperçus réels de la démo danse</figcaption>
             </figure>
-            <h3>{studio.projects.items[0].title}</h3><p>{studio.projects.items[0].description}</p>
-            <a className="text-link" href={studio.portfolio.url} target="_blank" rel="noreferrer">Voir le prototype<span className="sr-only"> (nouvel onglet)</span></a>
-            <p><Link className="text-link" href="/portfolio-artiste">Découvrir les formules Portfolio artiste</Link></p>
+            <div className="project-copy">
+              <h3>{studio.projects.items[0].title}</h3>
+              <p>{studio.projects.items[0].description}</p>
+              <p className="project-price">
+                Page de présentation dès {offers.presentation.amount} €<br />
+                Portfolio à partir de {offers.portfolio.amount} €
+              </p>
+              <div className="project-actions">
+                <a className="project-button" href={studio.portfolio.url} target="_blank" rel="noreferrer">
+                  Voir le prototype<span className="sr-only"> (nouvel onglet)</span>
+                </a>
+                <Link className="project-button" href="/portfolio-artiste">
+                  Découvrir les formules Portfolio artiste
+                </Link>
+              </div>
+            </div>
           </article>
-          <article className="project-card">
-            <figure className="project-visual">
-              <Image src={studio.projects.items[1].fallbackImage} alt="Concept illustratif d’une application de demande de trajet" width={1448} height={1086}
-                sizes="(max-width: 767px) 84vw, 680px" />
-              <figcaption>{studio.projects.items[1].fallbackCaption}</figcaption>
+          <article className="project-card project-card--reverse">
+            <figure className="project-visual taxi-visual">
+              <TaxiPreview />
+              <figcaption>Prototype — animation illustrative</figcaption>
             </figure>
-            <h3>{studio.projects.items[1].title}</h3><p>{studio.projects.items[1].description}</p>
-            <ContactLink need="Projet Taxi entre nous" className="text-link">Échanger sur ce projet</ContactLink>
+            <div className="project-copy">
+              <h3>{studio.projects.items[1].title}</h3>
+              <p>{studio.projects.items[1].description}</p>
+              <div className="project-actions">
+                <ContactLink need="application" className="project-button">
+                  Échanger sur ce projet
+                </ContactLink>
+              </div>
+            </div>
           </article>
           <article className="project-card">
             <figure className="project-visual conception-visual">
-              <div className="conception-board" role="img" aria-label="Planche de conception composée des icônes de site, d’application et de solutions du studio">
-                {studio.services.items.map((service) => <Image key={service.id} src={service.iconVariant320} width={320} height={320} alt="" sizes="(max-width: 767px) 31vw, 230px" />)}
+              <div className="conception-board">
+                <div>
+                  <Image
+                    src={studio.method.image}
+                    width={1448}
+                    height={1086}
+                    alt="Croquis illustratif d’une interface dans un carnet"
+                    sizes="(max-width:767px) 40vw, 260px"
+                  />
+                  <span>Le croquis</span>
+                </div>
+                <span className="conception-arrow" aria-hidden="true">
+                  →
+                </span>
+                <div>
+                  <Image
+                    src={studio.portfolio.image}
+                    width={1440}
+                    height={900}
+                    alt="Interface réelle du prototype Portfolio artiste"
+                    sizes="(max-width:767px) 40vw, 260px"
+                  />
+                  <span>L’interface</span>
+                </div>
               </div>
-              <figcaption>Exploration visuelle du studio</figcaption>
+              <figcaption>Planche de conception — illustration et capture réelle</figcaption>
             </figure>
-            <h3>Illustration / conception</h3><p>Des idées mises en images pour donner forme à votre projet.</p>
-            <ContactLink need="Illustration / conception" className="text-link">Parlons de votre projet</ContactLink>
+            <div className="project-copy">
+              <h3>{studio.projects.items[2].title}</h3>
+              <p>{studio.projects.items[2].description}</p>
+              <div className="project-actions">
+                <ContactLink need="ensemble" className="project-button">
+                  Parlons de votre projet
+                </ContactLink>
+              </div>
+            </div>
           </article>
         </div>
+        <p className="solutions-context" id="exemples-solutions">
+          Ces prototypes illustrent des outils à adapter à votre activité, y compris pour une association.
+        </p>
+        <div className="project-actions">
+          <ContactLink need="solutions" className="project-button">
+            Parler d’une solution pour mon activité
+          </ContactLink>
+        </div>
       </section>
-      <section className="ds-container ds-section method-grid" aria-labelledby="method-title">
+      <section
+        className="ds-container ds-section services-section"
+        id="studio"
+        tabIndex={-1}
+        aria-labelledby="services-title"
+      >
+        <p className="eyebrow">{studio.services.eyebrow}</p>
+        <h2 id="services-title">{studio.services.title}</h2>
+        <p className="section-intro">{studio.services.description}</p>
+        <ServicesCarousel />
+      </section>
+      <section
+        className="ds-container ds-section method-grid"
+        id="stephane"
+        tabIndex={-1}
+        aria-labelledby="method-title"
+      >
         <figure className="method-image">
-          <Image src={studio.method.image} alt="Illustration de mains dessinant la structure d’un site dans un carnet" width={1448} height={1086}
-            sizes="(max-width: 767px) calc(100vw - 48px), 330px" />
+          <Image
+            src={studio.method.image}
+            alt="Illustration d’atelier, et non portrait de Stéphane"
+            width={1448}
+            height={1086}
+            sizes="(max-width:767px) 90vw, 400px"
+          />
           <figcaption>Illustration de conception</figcaption>
         </figure>
         <div className="method-copy">
-          <h2 id="method-title">{studio.method.title}</h2><p className="section-intro">{studio.method.description}</p>
-          <ol className="method-steps">{studio.method.steps.map((step) => (
-            <li key={step.number}><span className="step-number" aria-hidden="true">{step.number}</span>
-              <div><h3>{step.title}</h3><p>{step.description}</p></div>
-            </li>
-          ))}</ol>
+          <h2 id="method-title">{studio.method.title}</h2>
+          <p className="section-intro">{studio.method.description}</p>
+          <ol className="method-steps">
+            {studio.method.steps.map((step) => (
+              <li key={step.title}>
+                <span className="step-number" aria-hidden="true">
+                  {step.number}
+                </span>
+                <div>
+                  <h3>{step.title}</h3>
+                  <p>{step.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
-      <section className="ds-container ds-section contact-section" id="contact" aria-labelledby="contact-title">
-        <div className="ds-contact-panel">
-          <div><h2 id="contact-title">{studio.contact.title}</h2><p>{studio.contact.description}</p></div>
-          <a className="ds-button" href="#contact-form">{studio.contact.ctaLabel}</a>
-        </div>
-        <ContactForm />
+      <section className="ds-container ds-section studio-faq" aria-labelledby="questions-title">
+        <h2 id="questions-title">Quelques questions pour commencer.</h2>
+        <details>
+          <summary>Par où commencer ?</summary>
+          <p>Décrivez votre activité et le résultat recherché, même sans cahier des charges.</p>
+        </details>
+        <details>
+          <summary>Site ou application ?</summary>
+          <p>Un site présente votre activité. Une application peut aussi gérer des réservations ou des échanges.</p>
+        </details>
+        <details>
+          <summary>Comment connaître le prix ?</summary>
+          <p>
+            Décrivez votre projet pour obtenir une proposition adaptée.{" "}
+            <Link href="/portfolio-artiste#tarifs">Voir les tarifs Portfolio artiste</Link>.
+          </p>
+        </details>
+      </section>
+      <section className="ds-container ds-section contact-section" id="contact" tabIndex={-1} aria-label="Contact">
+        <ContactFormSection title={studio.contact.title} description={studio.contact.description} />
       </section>
     </div>
   );

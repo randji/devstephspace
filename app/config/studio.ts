@@ -1,14 +1,14 @@
 import content from "./studio-content.json";
-import { siteConfig } from "./site";
+import { publicConfig } from './public';
 
 // Valeurs de travail centralisées, à modifier ici ou dans studio-content.json.
 export const studio = {
   ...content,
-  brand: { ...content.brand, logo: "/logoDSteph.png" },
-  contact: { ...content.contact, email: siteConfig.email },
+  brand: { ...content.brand, name: publicConfig.brand, logo: "/logoDSteph.png" },
+  contact: { ...content.contact, email: publicConfig.contactEmail, referenceEmail: publicConfig.referenceEmail },
   portfolio: {
-    url: content.projects.items[0].candidateDemoUrl!,
-    verifiedOn: "2026-12-08",
+    url: `${publicConfig.demoOrigin}/`,
+    verifiedOn: "2026-12-13",
     image: "/studio/images/portfolio-prototype.webp",
   },
 };

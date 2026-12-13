@@ -1,0 +1,277 @@
+{
+  "checks": [
+    {
+      "name": "320 ancien taxi"
+    },
+    {
+      "name": "4 choix",
+      "value": [
+        "À préciser ensemble",
+        "Site internet",
+        "Application sur mesure",
+        "Solution du studio"
+      ]
+    },
+    {
+      "name": "320.project-card--reverse a"
+    },
+    {
+      "name": "320.project-card:nth-child(3) a"
+    },
+    {
+      "name": "320#projets > .project-actions a"
+    },
+    {
+      "name": "320association"
+    },
+    {
+      "name": "solutions → projets"
+    },
+    {
+      "name": "320association choix"
+    },
+    {
+      "name": "320independant"
+    },
+    {
+      "name": "320independant choix"
+    },
+    {
+      "name": "320 application"
+    },
+    {
+      "name": "menu lien"
+    },
+    {
+      "name": "artiste"
+    },
+    {
+      "name": "320presentation"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie presentation"
+    },
+    {
+      "name": "320portfolio"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie portfolio"
+    },
+    {
+      "name": "retour 320",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=presentation#contact-portfolio"
+    },
+    {
+      "name": "recharge"
+    },
+    {
+      "name": "générique",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=portfolio#contact-portfolio"
+    },
+    {
+      "name": "doublon"
+    },
+    {
+      "name": "inconnu"
+    },
+    {
+      "name": "390 ancien taxi"
+    },
+    {
+      "name": "4 choix",
+      "value": [
+        "À préciser ensemble",
+        "Site internet",
+        "Application sur mesure",
+        "Solution du studio"
+      ]
+    },
+    {
+      "name": "390.project-card--reverse a"
+    },
+    {
+      "name": "390.project-card:nth-child(3) a"
+    },
+    {
+      "name": "390#projets > .project-actions a"
+    },
+    {
+      "name": "390association"
+    },
+    {
+      "name": "solutions → projets"
+    },
+    {
+      "name": "390association choix"
+    },
+    {
+      "name": "390independant"
+    },
+    {
+      "name": "390independant choix"
+    },
+    {
+      "name": "390 application"
+    },
+    {
+      "name": "menu lien"
+    },
+    {
+      "name": "artiste"
+    },
+    {
+      "name": "390presentation"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie presentation"
+    },
+    {
+      "name": "390portfolio"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie portfolio"
+    },
+    {
+      "name": "retour 390",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=presentation#contact-portfolio"
+    },
+    {
+      "name": "recharge"
+    },
+    {
+      "name": "générique",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=portfolio#contact-portfolio"
+    },
+    {
+      "name": "doublon"
+    },
+    {
+      "name": "inconnu"
+    },
+    {
+      "name": "1280 ancien taxi"
+    },
+    {
+      "name": "4 choix",
+      "value": [
+        "À préciser ensemble",
+        "Site internet",
+        "Application sur mesure",
+        "Solution du studio"
+      ]
+    },
+    {
+      "name": "1280.project-card--reverse a"
+    },
+    {
+      "name": "1280.project-card:nth-child(3) a"
+    },
+    {
+      "name": "1280#projets > .project-actions a"
+    },
+    {
+      "name": "1280association"
+    },
+    {
+      "name": "solutions → projets"
+    },
+    {
+      "name": "1280association choix"
+    },
+    {
+      "name": "1280independant"
+    },
+    {
+      "name": "1280independant choix"
+    },
+    {
+      "name": "1280 application"
+    },
+    {
+      "name": "artiste"
+    },
+    {
+      "name": "1280presentation"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie presentation"
+    },
+    {
+      "name": "1280portfolio"
+    },
+    {
+      "name": "requis"
+    },
+    {
+      "name": "copie portfolio"
+    },
+    {
+      "name": "retour 1280",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=presentation#contact-portfolio"
+    },
+    {
+      "name": "recharge"
+    },
+    {
+      "name": "générique",
+      "value": "http://127.0.0.1:3110/portfolio-artiste?offre=portfolio#contact-portfolio"
+    },
+    {
+      "name": "doublon"
+    },
+    {
+      "name": "inconnu"
+    },
+    {
+      "name": "double soumission simulée",
+      "value": [
+        200
+      ]
+    },
+    {
+      "name": "erreur téléphone"
+    },
+    {
+      "name": "réponse interceptée 422"
+    },
+    {
+      "name": "réponse interceptée 502"
+    },
+    {
+      "name": "réponse interceptée 503"
+    },
+    {
+      "name": "réponse interceptée 429"
+    },
+    {
+      "name": "réponse interceptée 504"
+    },
+    {
+      "name": "pas de reprise aveugle"
+    }
+  ],
+  "issues": [],
+  "events": [
+    200,
+    422,
+    502,
+    503,
+    429,
+    504
+  ]
+}
