@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DS Studio — contrôle local du hero et des rythmes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8f6;color:#211d1a;font:17px/1.65 system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:40px 24px}h1{font-size:clamp(28px,4vw,48px);line-height:1.15}h2{font-size:26px;margin-top:64px}a{color:#59351f;text-underline-offset:4px}a:focus-visible,video:focus-visible{outline:3px solid #75503a;outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:12px 28px}nav a{min-height:44px;display:inline-flex;align-items:center}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}figure{margin:0}img,video{display:block;width:100%;height:auto;border-radius:12px;background:#eee}figcaption{font-size:15px;margin-top:8px;color:#59524c}.mobile{max-width:800px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:12px;border-bottom:1px solid #ded5ce}.scroll{overflow:auto}li{margin-block:8px}@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<p>DS STUDIO · RECETTE LOCALE · 15 DÉCEMBRE 2026</p>
+<h1>Hero ordinateur et rythme Référence.</h1>
+<p>Captures réelles de Chrome Windows. Viewports émulés ; aucun push ni déploiement.</p>
+<nav aria-label="Essais locaux"><a href="http://localhost:3110/">Ouvrir l’accueil sans ancre</a><a href="http://localhost:3110/?rythme=initial#projets">Essayer Initial</a><a href="http://localhost:3110/?rythme=ajuste#projets">Essayer Ajusté</a><a href="BILAN.md">Bilan et limites</a></nav>
+<h2>Ordinateur — avant et après</h2>
+<div class="grid"><figure><a href="hero-avant-1440.png"><img src="hero-avant-1440.png" alt="Hero ordinateur avant modification" loading="lazy"></a><figcaption>Avant — 1440 × 900.</figcaption></figure><figure><a href="hero-1440x900.png"><img src="hero-1440x900.png" alt="Marque et textes centrés, H1 blanc, boutons écartés" loading="lazy"></a><figcaption>Après — mêmes médias et cadrages, trois zones centrées.</figcaption></figure></div>
+<h2>Les trois plans pendant leurs boucles</h2>
+<a href="boucles-ordinateur.png"><img src="boucles-ordinateur.png" alt="Six instants réels répartis dans les boucles des trois vidéos du hero" loading="lazy"></a>
+<p>Les trois vidéos restent côte à côte. <a href="sequence-0.png">Début</a> · <a href="sequence-2.png">Milieu</a> · <a href="sequence-5.png">Fin et raccords de boucle</a>. Blanc pur mesuré pendant 22,12 secondes de lecture à vitesse réelle.</p>
+<h2>Mobile et tablette — comparaison du hero seul</h2>
+<figure class="mobile"><a href="comparaison-mobile-390.png"><img src="comparaison-mobile-390.png" alt="Avant et après du hero à 390 pixels, sans changement de présentation" loading="lazy"></a><figcaption>390 × 844 — même instant vidéo à une seconde. <a href="comparaison-mobile-360.png">360 px</a> · <a href="comparaison-mobile-768.png">768 px</a> · <a href="menu-390.png">menu ouvert</a>.</figcaption></figure>
+<h2>Comparer les rythmes en mouvement</h2>
+<p>Initial à gauche, Ajusté à droite. Même page, mêmes dimensions et mêmes positions de défilement. Enregistrements d’environ 14 secondes, sans son. Les légendes sont réservées à ces vidéos de contrôle.</p>
+<figure class="mobile"><video controls preload="metadata" poster="comparaison-rythme-390-apercu.png" src="comparaison-rythme-390.mp4" aria-label="Comparaison des rythmes Initial et Ajusté sur deux fenêtres de 390 par 844 pixels"></video><figcaption>Mobile 390 × 844 — <a href="comparaison-rythme-390.mp4">ouvrir le MP4</a>.</figcaption></figure>
+<figure><video controls preload="metadata" poster="comparaison-rythme-1440-apercu.png" src="comparaison-rythme-1440.mp4" aria-label="Comparaison des rythmes Initial et Ajusté sur deux fenêtres de 1440 par 900 pixels"></video><figcaption>Ordinateur 1440 × 900, rendu côte à côte à 50 % — <a href="comparaison-rythme-1440.mp4">ouvrir le MP4</a>.</figcaption></figure>
+<div class="scroll"><table><caption>Les deux variantes partagent la même géométrie Référence.</caption><thead><tr><th>Réglage</th><th>Initial</th><th>Ajusté</th></tr></thead><tbody><tr><td>Entrée, bord supérieur</td><td>90 %</td><td>82 %</td></tr><tr><td>Attente / durée</td><td>0 / 600 ms</td><td>100 / 720 ms</td></tr><tr><td>Trait, centre du titre</td><td>55 %</td><td>50 %</td></tr><tr><td>Attente / durée du trait</td><td>0 / 780 ms</td><td>100 / 900 ms</td></tr></tbody></table></div>
+<h2>Mise en page Référence et écran court</h2>
+<div class="grid"><figure><a href="reference-ajuste-1440.png"><img src="reference-ajuste-1440.png" alt="Projets en colonnes alternées sur ordinateur" loading="lazy"></a><figcaption>Référence — 1440 px.</figcaption></figure><figure><a href="reference-ajuste-390.png"><img src="reference-ajuste-390.png" alt="Projets avec média au-dessus du texte sur mobile" loading="lazy"></a><figcaption>Référence — 390 px, textes complets conservés.</figcaption></figure></div>
+<ul><li><a href="hero-900x480.png">Hero sur écran court : 900 × 480</a></li><li><a href="hero-200-900.png">Texte à 200 % sur 900 × 480</a></li><li><a href="hero-899x800.png">899 px</a> · <a href="hero-900x800.png">900 px</a> · <a href="hero-901x800.png">901 px</a></li><li><a href="controle.json">75 contrôles de formats et de rythme</a> · <a href="interactions.json">11 contrôles complémentaires</a> · <a href="production.json">7 contrôles du build local et des vidéos</a></li></ul>
+</main></html>

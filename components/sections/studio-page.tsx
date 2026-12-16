@@ -8,11 +8,13 @@ import { ServicesCarousel } from "./services-carousel";
 import { ProfileLink } from "./profile-link";
 import { DevicePreview } from "./device-preview";
 import { TaxiPreview } from "./taxi-preview";
+import { StudioRhythm } from "./studio-rhythm";
+import { StudioHeadingMark } from "./studio-heading-mark";
 
 const audienceOrder = ["artiste", "independant", "association"] as const;
 export function StudioPage() {
   return (
-    <div data-studio>
+    <StudioRhythm>
       <section
         className="ds-container ds-section audiences"
         id="publics"
@@ -54,12 +56,13 @@ export function StudioPage() {
         </div>
       </section>
       <section
-        className="ds-container ds-section projects-section"
+        className="ds-container ds-section ds-reference-section projects-section"
         id="projets"
         tabIndex={-1}
         aria-labelledby="projects-title"
       >
-        <h2 id="projects-title">{studio.projects.title}</h2>
+        <p className="eyebrow projects-eyebrow">Les réalisations</p>
+        <h2 id="projects-title" data-ds-line>{studio.projects.title.endsWith("à découvrir.") ? <>{studio.projects.title.slice(0, -12)}<span className="ds-title-accent">à découvrir.</span></> : studio.projects.title}<StudioHeadingMark /></h2>
         <div className="project-grid">
           <article className="project-card">
             <figure className="project-visual portfolio-visual">
@@ -67,12 +70,12 @@ export function StudioPage() {
               <figcaption>Prototype — aperçus réels de la démo danse</figcaption>
             </figure>
             <div className="project-copy">
-              <h3>{studio.projects.items[0].title}</h3>
+              <h3 data-ds-line>{studio.projects.items[0].title}<StudioHeadingMark /></h3>
               <p>{studio.projects.items[0].description}</p>
-              <p className="project-price">
-                Page de présentation dès {offers.presentation.amount} €<br />
-                Portfolio à partir de {offers.portfolio.amount} €
-              </p>
+              <dl className="project-prices">
+                <div><dt>Page de présentation</dt><dd>dès {offers.presentation.amount} €</dd></div>
+                <div><dt>Portfolio</dt><dd>à partir de {offers.portfolio.amount} €</dd></div>
+              </dl>
               <div className="project-actions">
                 <a className="project-button" href={studio.portfolio.url} target="_blank" rel="noreferrer">
                   Voir le prototype<span className="sr-only"> (nouvel onglet)</span>
@@ -89,7 +92,7 @@ export function StudioPage() {
               <figcaption>Prototype — animation illustrative</figcaption>
             </figure>
             <div className="project-copy">
-              <h3>{studio.projects.items[1].title}</h3>
+              <h3 data-ds-line>{studio.projects.items[1].title}<StudioHeadingMark /></h3>
               <p>{studio.projects.items[1].description}</p>
               <div className="project-actions">
                 <ContactLink need="application" className="project-button">
@@ -128,7 +131,7 @@ export function StudioPage() {
               <figcaption>Planche de conception — illustration et capture réelle</figcaption>
             </figure>
             <div className="project-copy">
-              <h3>{studio.projects.items[2].title}</h3>
+              <h3 data-ds-line>{studio.projects.items[2].title}<StudioHeadingMark /></h3>
               <p>{studio.projects.items[2].description}</p>
               <div className="project-actions">
                 <ContactLink need="ensemble" className="project-button">
@@ -138,28 +141,28 @@ export function StudioPage() {
             </div>
           </article>
         </div>
-        <p className="solutions-context" id="exemples-solutions">
+        <div className="project-bridge"><p className="solutions-context" id="exemples-solutions">
           Ces prototypes illustrent des outils à adapter à votre activité, y compris pour une association.
         </p>
         <div className="project-actions">
           <ContactLink need="solutions" className="project-button">
             Parler d’une solution pour mon activité
           </ContactLink>
-        </div>
+        </div></div>
       </section>
       <section
-        className="ds-container ds-section services-section"
+        className="ds-container ds-section ds-reference-section services-section"
         id="studio"
         tabIndex={-1}
         aria-labelledby="services-title"
       >
         <p className="eyebrow">{studio.services.eyebrow}</p>
-        <h2 id="services-title">{studio.services.title}</h2>
+        <h2 id="services-title" data-ds-line>{studio.services.title}<StudioHeadingMark /></h2>
         <p className="section-intro">{studio.services.description}</p>
-        <ServicesCarousel />
+        <div data-ds-entry><div data-ds-entry-content><ServicesCarousel /></div></div>
       </section>
       <section
-        className="ds-container ds-section method-grid"
+        className="ds-container ds-section ds-reference-section method-grid"
         id="stephane"
         tabIndex={-1}
         aria-labelledby="method-title"
@@ -175,11 +178,11 @@ export function StudioPage() {
           <figcaption>Illustration de conception</figcaption>
         </figure>
         <div className="method-copy">
-          <h2 id="method-title">{studio.method.title}</h2>
+          <h2 id="method-title" data-ds-line>{studio.method.title}<StudioHeadingMark /></h2>
           <p className="section-intro">{studio.method.description}</p>
           <ol className="method-steps">
-            {studio.method.steps.map((step) => (
-              <li key={step.title}>
+            {studio.method.steps.map((step, index) => (
+              <li key={step.title} data-ds-entry data-ds-stagger={index}><div data-ds-entry-content className="ds-step-content">
                 <span className="step-number" aria-hidden="true">
                   {step.number}
                 </span>
@@ -187,7 +190,7 @@ export function StudioPage() {
                   <h3>{step.title}</h3>
                   <p>{step.description}</p>
                 </div>
-              </li>
+              </div></li>
             ))}
           </ol>
         </div>
@@ -213,6 +216,6 @@ export function StudioPage() {
       <section className="ds-container ds-section contact-section" id="contact" tabIndex={-1} aria-label="Contact">
         <ContactFormSection title={studio.contact.title} description={studio.contact.description} />
       </section>
-    </div>
+    </StudioRhythm>
   );
 }

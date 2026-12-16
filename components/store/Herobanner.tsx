@@ -58,6 +58,19 @@ export default function HeroBanner() {
     return () => { document.documentElement.style.overflow = previous; };
   }, [menuOpen]);
 
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 900px)");
+    const closeOnDesktop = () => {
+      if (!desktop.matches || !dialog.current?.open) return;
+      navigating.current = true;
+      dialog.current.close();
+      setMenuOpen(false);
+      hero.current?.querySelector<HTMLAnchorElement>(".ds-hero__brand")?.focus({ preventScroll: true });
+    };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
   function closeMenu(destination?: string) {
     navigating.current = Boolean(destination?.startsWith("#"));
     dialog.current?.close();
@@ -95,9 +108,11 @@ export default function HeroBanner() {
         </button>
       </header>
       <div className="ds-hero__copy">
+        <div className="ds-hero__text">
         <h1 id="ds-hero-title"><span>{titleWords.slice(0, 2).join(" ")}</span>{" "}<span>{titleWords.slice(2).join(" ")}</span></h1>
         <p className="hero-intro-full">Je crée des sites et des applications sur mesure pour les artistes, les indépendants et les associations.</p>
         <p className="hero-intro-short">Sites et applications pour artistes, indépendants et associations.</p>
+        </div>
         <div className="ds-hero__actions">
           <a className="ds-hero__cta ds-hero__cta--primary" href="#contact-form">Parlons de votre projet
             <Image className="ds-hero__icon" src="/studio/icons/arrow-up-right.svg" width={20} height={20} alt="" />

@@ -1,0 +1,39 @@
+> devstephspace@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 11.9s
+   Linting and checking validity of types ...
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+       - include was updated to add '.tools/ds-v2-build/types/**/*.ts'
+
+   Collecting page data ...
+   Generating static pages (0/9) ...
+   Generating static pages (2/9)
+   Generating static pages (4/9)
+   Generating static pages (6/9)
+ ✓ Generating static pages (9/9)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                     6.6 kB         124 kB
+├ ○ /_not-found                            995 B         104 kB
+├ ƒ /api/contact                           131 B         103 kB
+├ ○ /mentions-legales                      162 B         106 kB
+├ ○ /portfolio-artiste                   2.19 kB         120 kB
+├ ○ /robots.txt                            131 B         103 kB
+└ ○ /sitemap.xml                           131 B         103 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-73938ce8a8eac1ad.js       46.6 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)          2.01 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand

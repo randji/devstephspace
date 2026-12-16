@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "name": "Build 390px : HTTP 200, Ajusté imposé en production",
+      "pass": true
+    },
+    {
+      "name": "Build 390px : H1 blanc, un formulaire, ancres valides",
+      "pass": true
+    },
+    {
+      "name": "Build 1440px : HTTP 200, Ajusté imposé en production",
+      "pass": true
+    },
+    {
+      "name": "Build 1440px : H1 blanc, un formulaire, ancres valides",
+      "pass": true
+    },
+    {
+      "name": "Pas d’erreur JavaScript sur le build",
+      "pass": true
+    },
+    {
+      "name": "MP4 390px décodé à 8 secondes",
+      "pass": true
+    },
+    {
+      "name": "MP4 1440px décodé à 8 secondes",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

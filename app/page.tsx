@@ -2,6 +2,7 @@ import HeroBanner from "@/components/store/Herobanner";
 import { StudioPage } from "@/components/sections/studio-page";
 import { Footer } from "@/components/layout/footer";
 import { publicConfig } from "./config/public";
+import "./studio-rhythm.css";
 
 export const metadata = {
   alternates: { canonical: publicConfig.studioOrigin + "/" },

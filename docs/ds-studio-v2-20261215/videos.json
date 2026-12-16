@@ -1,0 +1,26 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "frames": 128,
+    "duration": 13.984000205993652,
+    "maxCaptureSkewMs": 1,
+    "video": "docs/ds-studio-v2-20261215/comparaison-rythme-390.mp4",
+    "scrollPoints": {
+      "project": 920.90625,
+      "end": 5243.678125
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "frames": 127,
+    "duration": 13.897000074386597,
+    "maxCaptureSkewMs": 1,
+    "video": "docs/ds-studio-v2-20261215/comparaison-rythme-1440.mp4",
+    "scrollPoints": {
+      "project": 846.59375,
+      "end": 4859.1875
+    }
+  }
+]

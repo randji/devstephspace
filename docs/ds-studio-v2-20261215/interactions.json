@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "name": "Carrousel : 675 ms par mouvement et 4800 ms de repos conservés",
+      "pass": true,
+      "details": [
+        {
+          "time": 6629,
+          "moving": true,
+          "active": "site",
+          "duration": 675
+        },
+        {
+          "time": 7323.5999999940395,
+          "moving": false,
+          "active": "application"
+        },
+        {
+          "time": 12143.90000000596,
+          "moving": true,
+          "active": "application",
+          "duration": 675
+        },
+        {
+          "time": 12839.5,
+          "moving": false,
+          "active": "solutions"
+        }
+      ]
+    },
+    {
+      "name": "Vidéo portfolio réelle en lecture, hero arrêté hors écran",
+      "pass": true
+    },
+    {
+      "name": "Taxi : animation puis retour à l’image",
+      "pass": true
+    },
+    {
+      "name": "Redimensionnement : entrée en attente juste après le nouveau seuil",
+      "pass": true
+    },
+    {
+      "name": "Redimensionnement : seuil recalculé à 820 px",
+      "pass": true
+    },
+    {
+      "name": "Changement de variante : animation nettoyée, contenu déjà lu complet",
+      "pass": true
+    },
+    {
+      "name": "Réduction activée pendant une entrée : fin immédiate",
+      "pass": true
+    },
+    {
+      "name": "Sections à 200 % sur 320px : pas de débordement",
+      "pass": true
+    },
+    {
+      "name": "Sections à 200 % sur 390px : pas de débordement",
+      "pass": true
+    },
+    {
+      "name": "Aucun fichier média modifié",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

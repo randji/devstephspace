@@ -1,0 +1,1685 @@
+{
+  "sizes": [
+    {
+      "width": 360,
+      "height": 800,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 800,
+            "top": 0,
+            "right": 360,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 18,
+            "y": 16,
+            "width": 149.046875,
+            "height": 54,
+            "top": 16,
+            "right": 167.046875,
+            "bottom": 70,
+            "left": 18
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 18.71875,
+            "y": 293,
+            "width": 237.59375,
+            "height": 228.9375,
+            "top": 293,
+            "right": 256.3125,
+            "bottom": 521.9375,
+            "left": 18.71875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 18.71875,
+            "y": 293,
+            "width": 237.59375,
+            "height": 50.375,
+            "top": 293,
+            "right": 256.3125,
+            "bottom": 343.375,
+            "left": 18.71875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 23.76px / 25.1856px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 18.71875,
+            "y": 353.375,
+            "width": 237.59375,
+            "height": 54.5625,
+            "top": 353.375,
+            "right": 256.3125,
+            "bottom": 407.9375,
+            "left": 18.71875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 18.71875,
+            "y": 423.9375,
+            "width": 184,
+            "height": 44,
+            "top": 423.9375,
+            "right": 202.71875,
+            "bottom": 467.9375,
+            "left": 18.71875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 18.71875,
+            "y": 477.9375,
+            "width": 184,
+            "height": 44,
+            "top": 477.9375,
+            "right": 202.71875,
+            "bottom": 521.9375,
+            "left": 18.71875
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 296,
+            "y": 20,
+            "width": 46,
+            "height": 46,
+            "top": 20,
+            "right": 342,
+            "bottom": 66,
+            "left": 296
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 157,
+            "y": 736,
+            "width": 46,
+            "height": 46,
+            "top": 736,
+            "right": 203,
+            "bottom": 782,
+            "left": 157
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 277,
+            "top": 0,
+            "right": 360,
+            "bottom": 277,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 136.796875,
+            "y": 277,
+            "width": 360,
+            "height": 260.9375,
+            "top": 277,
+            "right": 496.796875,
+            "bottom": 537.9375,
+            "left": 136.796875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "0% 32%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 0,
+            "y": 537.9375,
+            "width": 360,
+            "height": 262.046875,
+            "top": 537.9375,
+            "right": 360,
+            "bottom": 799.984375,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "55% 52%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 19.5,
+            "y": 16,
+            "width": 149.046875,
+            "height": 54,
+            "top": 16,
+            "right": 168.546875,
+            "bottom": 70,
+            "left": 19.5
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 20.265625,
+            "y": 313.453125,
+            "width": 257.390625,
+            "height": 233.09375,
+            "top": 313.453125,
+            "right": 277.65625,
+            "bottom": 546.546875,
+            "left": 20.265625
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 20.265625,
+            "y": 313.453125,
+            "width": 257.390625,
+            "height": 54.53125,
+            "top": 313.453125,
+            "right": 277.65625,
+            "bottom": 367.984375,
+            "left": 20.265625
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 25.74px / 27.2844px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 20.265625,
+            "y": 377.984375,
+            "width": 257.390625,
+            "height": 54.5625,
+            "top": 377.984375,
+            "right": 277.65625,
+            "bottom": 432.546875,
+            "left": 20.265625
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 20.265625,
+            "y": 448.546875,
+            "width": 184,
+            "height": 44,
+            "top": 448.546875,
+            "right": 204.265625,
+            "bottom": 492.546875,
+            "left": 20.265625
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 20.265625,
+            "y": 502.546875,
+            "width": 184,
+            "height": 44,
+            "top": 502.546875,
+            "right": 204.265625,
+            "bottom": 546.546875,
+            "left": 20.265625
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 324.5,
+            "y": 20,
+            "width": 46,
+            "height": 46,
+            "top": 20,
+            "right": 370.5,
+            "bottom": 66,
+            "left": 324.5
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 172,
+            "y": 780,
+            "width": 46,
+            "height": 46,
+            "top": 780,
+            "right": 218,
+            "bottom": 826,
+            "left": 172
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 297.078125,
+            "top": 0,
+            "right": 390,
+            "bottom": 297.078125,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 148.1875,
+            "y": 297.078125,
+            "width": 390,
+            "height": 265.859375,
+            "top": 297.078125,
+            "right": 538.1875,
+            "bottom": 562.9375,
+            "left": 148.1875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "0% 32%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 0,
+            "y": 562.9375,
+            "width": 390,
+            "height": 281.046875,
+            "top": 562.9375,
+            "right": 390,
+            "bottom": 843.984375,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "55% 52%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 1024,
+            "top": 0,
+            "right": 768,
+            "bottom": 1024,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 38.390625,
+            "y": 16,
+            "width": 149.046875,
+            "height": 54,
+            "top": 16,
+            "right": 187.4375,
+            "bottom": 70,
+            "left": 38.390625
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 53.75,
+            "y": 394.90625,
+            "width": 430.078125,
+            "height": 253.625,
+            "top": 394.90625,
+            "right": 483.828125,
+            "bottom": 648.53125,
+            "left": 53.75
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 53.75,
+            "y": 394.90625,
+            "width": 430.078125,
+            "height": 93.25,
+            "top": 394.90625,
+            "right": 483.828125,
+            "bottom": 488.15625,
+            "left": 53.75
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 44px / 46.64px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 53.75,
+            "y": 498.15625,
+            "width": 361.90625,
+            "height": 36.375,
+            "top": 498.15625,
+            "right": 415.65625,
+            "bottom": 534.53125,
+            "left": 53.75
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 53.75,
+            "y": 550.53125,
+            "width": 184,
+            "height": 44,
+            "top": 550.53125,
+            "right": 237.75,
+            "bottom": 594.53125,
+            "left": 53.75
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 53.75,
+            "y": 604.53125,
+            "width": 184,
+            "height": 44,
+            "top": 604.53125,
+            "right": 237.75,
+            "bottom": 648.53125,
+            "left": 53.75
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 683.609375,
+            "y": 20,
+            "width": 46,
+            "height": 46,
+            "top": 20,
+            "right": 729.609375,
+            "bottom": 66,
+            "left": 683.609375
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 361,
+            "y": 960,
+            "width": 46,
+            "height": 46,
+            "top": 960,
+            "right": 407,
+            "bottom": 1006,
+            "left": 361
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 360.4375,
+            "top": 0,
+            "right": 768,
+            "bottom": 360.4375,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 276.46875,
+            "y": 360.4375,
+            "width": 768,
+            "height": 322.5625,
+            "top": 360.4375,
+            "right": 1044.46875,
+            "bottom": 683,
+            "left": 276.46875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "0% 32%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 0,
+            "y": 683,
+            "width": 768,
+            "height": 340.984375,
+            "top": 683,
+            "right": 768,
+            "bottom": 1023.984375,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "55% 52%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 899,
+      "height": 800,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 899,
+            "height": 800,
+            "top": 0,
+            "right": 899,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 44.9375,
+            "y": 16,
+            "width": 149.046875,
+            "height": 54,
+            "top": 16,
+            "right": 193.984375,
+            "bottom": 70,
+            "left": 44.9375
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 62.921875,
+            "y": 280.3125,
+            "width": 503.4375,
+            "height": 253.625,
+            "top": 280.3125,
+            "right": 566.359375,
+            "bottom": 533.9375,
+            "left": 62.921875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 62.921875,
+            "y": 280.3125,
+            "width": 503.4375,
+            "height": 93.25,
+            "top": 280.3125,
+            "right": 566.359375,
+            "bottom": 373.5625,
+            "left": 62.921875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 44px / 46.64px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 62.921875,
+            "y": 383.5625,
+            "width": 361.90625,
+            "height": 36.375,
+            "top": 383.5625,
+            "right": 424.828125,
+            "bottom": 419.9375,
+            "left": 62.921875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "13px / 18.2px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 62.921875,
+            "y": 435.9375,
+            "width": 184,
+            "height": 44,
+            "top": 435.9375,
+            "right": 246.921875,
+            "bottom": 479.9375,
+            "left": 62.921875
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 62.921875,
+            "y": 489.9375,
+            "width": 184,
+            "height": 44,
+            "top": 489.9375,
+            "right": 246.921875,
+            "bottom": 533.9375,
+            "left": 62.921875
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 808.0625,
+            "y": 20,
+            "width": 46,
+            "height": 46,
+            "top": 20,
+            "right": 854.0625,
+            "bottom": 66,
+            "left": 808.0625
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 426.5,
+            "y": 736,
+            "width": 46,
+            "height": 46,
+            "top": 736,
+            "right": 472.5,
+            "bottom": 782,
+            "left": 426.5
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 899,
+            "height": 264.3125,
+            "top": 0,
+            "right": 899,
+            "bottom": 264.3125,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 323.625,
+            "y": 264.3125,
+            "width": 899,
+            "height": 285.625,
+            "top": 264.3125,
+            "right": 1222.625,
+            "bottom": 549.9375,
+            "left": 323.625
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "0% 32%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 0,
+            "y": 549.9375,
+            "width": 899,
+            "height": 250.0625,
+            "top": 549.9375,
+            "right": 899,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "55% 52%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 900,
+            "height": 800,
+            "top": 0,
+            "right": 900,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 36,
+            "y": 24,
+            "width": 170.71875,
+            "height": 64,
+            "top": 24,
+            "right": 206.71875,
+            "bottom": 88,
+            "left": 36
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 56.25,
+            "y": 437.46875,
+            "width": 630,
+            "height": 234.53125,
+            "top": 437.46875,
+            "right": 686.25,
+            "bottom": 672,
+            "left": 56.25
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 56.25,
+            "y": 437.46875,
+            "width": 630,
+            "height": 101.75,
+            "top": 437.46875,
+            "right": 686.25,
+            "bottom": 539.21875,
+            "left": 56.25
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 48px / 50.88px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 56.25,
+            "y": 557.21875,
+            "width": 445.4375,
+            "height": 44.78125,
+            "top": 557.21875,
+            "right": 501.6875,
+            "bottom": 602,
+            "left": 56.25
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 56.25,
+            "y": 628,
+            "width": 184,
+            "height": 44,
+            "top": 628,
+            "right": 240.25,
+            "bottom": 672,
+            "left": 56.25
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 252.25,
+            "y": 628,
+            "width": 184,
+            "height": 44,
+            "top": 628,
+            "right": 436.25,
+            "bottom": 672,
+            "left": 252.25
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 818,
+            "y": 33,
+            "width": 46,
+            "height": 46,
+            "top": 33,
+            "right": 864,
+            "bottom": 79,
+            "left": 818
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 427,
+            "y": 736,
+            "width": 46,
+            "height": 46,
+            "top": 736,
+            "right": 473,
+            "bottom": 782,
+            "left": 427
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 299.984375,
+            "height": 800,
+            "top": 0,
+            "right": 299.984375,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 299.984375,
+            "y": 0,
+            "width": 299.984375,
+            "height": 800,
+            "top": 0,
+            "right": 599.96875,
+            "bottom": 800,
+            "left": 299.984375
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "42% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 600,
+            "y": 0,
+            "width": 299.984375,
+            "height": 800,
+            "top": 0,
+            "right": 899.984375,
+            "bottom": 800,
+            "left": 600
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "85% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 901,
+            "height": 800,
+            "top": 0,
+            "right": 901,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 36.03125,
+            "y": 24,
+            "width": 170.71875,
+            "height": 64,
+            "top": 24,
+            "right": 206.75,
+            "bottom": 88,
+            "left": 36.03125
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 56.3125,
+            "y": 437.46875,
+            "width": 630.6875,
+            "height": 234.53125,
+            "top": 437.46875,
+            "right": 687,
+            "bottom": 672,
+            "left": 56.3125
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 56.3125,
+            "y": 437.46875,
+            "width": 630.6875,
+            "height": 101.75,
+            "top": 437.46875,
+            "right": 687,
+            "bottom": 539.21875,
+            "left": 56.3125
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 48px / 50.88px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 56.3125,
+            "y": 557.21875,
+            "width": 445.4375,
+            "height": 44.78125,
+            "top": 557.21875,
+            "right": 501.75,
+            "bottom": 602,
+            "left": 56.3125
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 56.3125,
+            "y": 628,
+            "width": 184,
+            "height": 44,
+            "top": 628,
+            "right": 240.3125,
+            "bottom": 672,
+            "left": 56.3125
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 252.3125,
+            "y": 628,
+            "width": 184,
+            "height": 44,
+            "top": 628,
+            "right": 436.3125,
+            "bottom": 672,
+            "left": 252.3125
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 818.96875,
+            "y": 33,
+            "width": 46,
+            "height": 46,
+            "top": 33,
+            "right": 864.96875,
+            "bottom": 79,
+            "left": 818.96875
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 427.5,
+            "y": 736,
+            "width": 46,
+            "height": 46,
+            "top": 736,
+            "right": 473.5,
+            "bottom": 782,
+            "left": 427.5
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 300.328125,
+            "height": 800,
+            "top": 0,
+            "right": 300.328125,
+            "bottom": 800,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 300.328125,
+            "y": 0,
+            "width": 300.328125,
+            "height": 800,
+            "top": 0,
+            "right": 600.65625,
+            "bottom": 800,
+            "left": 300.328125
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "42% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 600.65625,
+            "y": 0,
+            "width": 300.328125,
+            "height": 800,
+            "top": 0,
+            "right": 900.984375,
+            "bottom": 800,
+            "left": 600.65625
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "85% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "measurements": {
+        ".ds-hero": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900,
+            "top": 0,
+            "right": 1440,
+            "bottom": 900,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgb(93, 76, 64) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__brand": {
+          "rect": {
+            "x": 57.59375,
+            "y": 24,
+            "width": 170.71875,
+            "height": 64,
+            "top": 24,
+            "right": 228.3125,
+            "bottom": 88,
+            "left": 57.59375
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__copy": {
+          "rect": {
+            "x": 90,
+            "y": 482.8125,
+            "width": 760,
+            "height": 273.1875,
+            "top": 482.8125,
+            "right": 850,
+            "bottom": 756,
+            "left": 90
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        "h1": {
+          "rect": {
+            "x": 90,
+            "y": 482.8125,
+            "width": 760,
+            "height": 140.40625,
+            "top": 482.8125,
+            "right": 850,
+            "bottom": 623.21875,
+            "left": 90
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 66.24px / 70.2144px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-full": {
+          "rect": {
+            "x": 90,
+            "y": 641.21875,
+            "width": 445.4375,
+            "height": 44.78125,
+            "top": 641.21875,
+            "right": 535.4375,
+            "bottom": 686,
+            "left": 90
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".hero-intro-short": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "16px / 22.4px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--primary": {
+          "rect": {
+            "x": 90,
+            "y": 712,
+            "width": 184,
+            "height": 44,
+            "top": 712,
+            "right": 274,
+            "bottom": 756,
+            "left": 90
+          },
+          "color": "rgb(255, 255, 255)",
+          "font": "700 14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(130, 87, 56, 0.85), rgba(77, 47, 30, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__cta--secondary": {
+          "rect": {
+            "x": 286,
+            "y": 712,
+            "width": 184,
+            "height": 44,
+            "top": 712,
+            "right": 470,
+            "bottom": 756,
+            "left": 286
+          },
+          "color": "rgb(33, 27, 23)",
+          "font": "14px / 18.2px lato, \"lato Fallback\"",
+          "display": "flex",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(120deg, rgba(255, 248, 241, 0.92), rgba(242, 232, 218, 0.85)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__menu": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "none",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(140deg, rgba(255, 248, 237, 0.53), rgba(255, 243, 229, 0.19)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scroll": {
+          "rect": {
+            "x": 697,
+            "y": 836,
+            "width": 46,
+            "height": 46,
+            "top": 836,
+            "right": 743,
+            "bottom": 882,
+            "left": 697
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "grid",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) linear-gradient(135deg, rgba(169, 124, 83, 0.7), rgba(100, 69, 44, 0.68)) repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "matrix(1, 0, 0, 1, -23, 0)"
+        },
+        ".ds-hero__scene--danseur video": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 479.984375,
+            "height": 900,
+            "top": 0,
+            "right": 479.984375,
+            "bottom": 900,
+            "left": 0
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "50% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--peintre video": {
+          "rect": {
+            "x": 479.984375,
+            "y": 0,
+            "width": 479.984375,
+            "height": 900,
+            "top": 0,
+            "right": 959.96875,
+            "bottom": 900,
+            "left": 479.984375
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "42% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        },
+        ".ds-hero__scene--artisan video": {
+          "rect": {
+            "x": 960,
+            "y": 0,
+            "width": 479.984375,
+            "height": 900,
+            "top": 0,
+            "right": 1439.984375,
+            "bottom": 900,
+            "left": 960
+          },
+          "color": "rgb(255, 250, 246)",
+          "font": "16px / 24px lato, \"lato Fallback\"",
+          "display": "block",
+          "objectPosition": "85% 50%",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "transform": "none"
+        }
+      }
+    }
+  ],
+  "videos": []
+}
