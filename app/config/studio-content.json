@@ -81,9 +81,10 @@
         "description": "Réunissez vos vidéos, vos créations et vos coordonnées professionnelles dans un site à votre image."
       },
       {
-        "id": "taxi-entre-nous",
-        "title": "Taxi entre nous",
-        "description": "Une demande de trajet, une réponse du chauffeur et une confirmation au même endroit."
+        "id": "mise-en-relation",
+        "title": "Application de mise en relation",
+        "question": "Vous proposez un service de transport, de garde d’enfants ou de ménage ?",
+        "description": "Je crée votre application pour recevoir les demandes, trouver un prestataire disponible et faciliter les échanges avec vos clients."
       },
       {
         "id": "conception",

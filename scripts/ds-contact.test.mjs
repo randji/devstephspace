@@ -45,8 +45,15 @@ test("Origines normalisées et HTTP local uniquement en développement", () => {
   ])
     assert.throws(() => normalizeOrigin(url));
 });
+test("Le besoin de mise en relation est validé et conservé dans le brouillon", () => {
+  const request = { ...raw, context: "home", choice: needFromQuery("?besoin=relation") };
+  assert.deepEqual(validateContact(request).errors, {});
+  const draft = new URL(prepareMailto("contact@dsstudioweb.fr", request));
+  assert.equal(draft.searchParams.get("subject"), "DS Studio — Application de mise en relation");
+  assert.match(draft.searchParams.get("body"), /Besoin : Application de mise en relation/);
+});
 test("Catalogue et anciens paramètres", () => {
-  assert.deepEqual(Object.keys(needs), ["ensemble", "site", "application", "solutions"]);
+  assert.deepEqual(Object.keys(needs), ["ensemble", "site", "application", "solutions", "relation"]);
   for (const v of [
     "Projet Taxi entre nous",
     "Illustration / conception",

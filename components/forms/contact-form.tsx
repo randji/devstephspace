@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
+  REFERENCE_EMAIL,
   needs,
   offers,
   normalizeNeed,
@@ -39,6 +40,7 @@ export function ContactForm({
     setStatus("");
     setErrors({});
   }, [choice]);
+  const contactEmail = config.email || (choice === "relation" ? REFERENCE_EMAIL : "");
   const online = config.mode === "live" || config.mode === "test";
   useEffect(() => {
     const sync = () =>
@@ -94,8 +96,8 @@ export function ContactForm({
     if (!online) {
       const text = draftMessage(data);
       setPrepared(text);
-      if (config.email) {
-        location.href = prepareMailto(config.email, data);
+      if (contactEmail) {
+        location.href = prepareMailto(contactEmail, data);
         setStatus(
           "Votre messagerie a été sollicitée. Terminez l’envoi dans celle-ci. Aucun message envoyé par ce site.",
         );
@@ -172,7 +174,7 @@ export function ContactForm({
           ? "Mode de test local : aucun e-mail réel ne sera envoyé."
           : online
             ? "Votre demande est transmise par un service d’envoi sécurisé."
-            : config.email
+            : contactEmail
               ? "Ce formulaire ouvre votre messagerie. Vous devrez terminer vous-même l’envoi."
               : "L’envoi en ligne n’est pas encore activé. Préparez et copiez votre demande. Aucun message ne sera transmis ici."}
       </p>
@@ -285,7 +287,7 @@ export function ContactForm({
                 ? "Tester la demande (sans envoi)"
                 : online
                   ? "Envoyer ma demande"
-                  : config.email
+                  : contactEmail
                     ? "Préparer mon e-mail"
                     : "Préparer ma demande"}
         </button>
@@ -314,7 +316,7 @@ export function ContactForm({
             >
               Copier le message
             </button>
-            {config.email && <a href={`mailto:${config.email}`}>Écrire à {config.email}</a>}
+            {contactEmail && <a href={`mailto:${contactEmail}`}>Écrire à {contactEmail}</a>}
           </div>
         )}
       </form>

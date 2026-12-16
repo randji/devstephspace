@@ -1,0 +1,189 @@
+dialog.taxi-demo {
+  width: min(94%, 460px);
+  max-width: 96vw;
+
+  border: 0;
+  border-radius: 25px;
+  padding: 0;
+  overscroll-behavior: contain;
+}
+dialog.taxi-demo::backdrop {
+  background: #1423339e;
+  backdrop-filter: blur(6px);
+}
+.taxi-demo .bar {
+  background: #e8f4ff;
+  color: #174e83;
+  padding: 6px 10px 6px 23px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.taxi-demo .bar button {
+  width: 44px;
+  height: 44px;
+  font-size: 1.7rem;
+  line-height: 1;
+  border-radius: 50%;
+}
+.taxi-demo .bar button:hover {
+  background: white;
+}
+.taxi-demo #screen {
+  padding: 20px clamp(16px, 5vw, 26px) 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.taxi-demo .taxi-art {
+  --art-height: clamp(110px, 22dvh, 204px);
+  height: var(--art-height);
+  background: linear-gradient(160deg, #90b4d2, #7197b8 50%, #b4d2ec);
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 0 auto 18px;
+}
+.taxi-demo .taxi-art img {
+  width: var(--art-height);
+  height: 100%;
+  margin: auto;
+  object-fit: cover;
+  object-position: 50% 74%;
+  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+}
+.taxi-demo #screen h2 {
+  font-size: 1.65rem;
+  margin-bottom: 18px;
+  outline: none;
+}
+.taxi-demo #screen label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin: 11px 0;
+}
+.taxi-demo #screen select,
+.taxi-demo #screen input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #becddb;
+  border-radius: 10px;
+  background: white;
+  color: #1c344b;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-top: 3px;
+  min-height: 46px;
+}
+.taxi-demo #screen .ds-amber {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 48px;
+  padding: 12px;
+}
+.taxi-demo #screen .ds-amber:hover {
+  transform: none;
+}
+.taxi-demo .safety {
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 9px 10px max(10px, env(safe-area-inset-bottom));
+  margin: 0;
+}
+.taxi-demo #screen p {
+  font-size: 1rem;
+}
+.taxi-demo #screen .recap,
+.taxi-demo #messages p {
+  background: #eef6ff;
+  color: #20476c;
+  border-radius: 16px;
+  padding: 15px;
+  margin: 10px 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.taxi-demo #messages {
+  max-height: min(36dvh, calc(var(--visible-height) * 0.32));
+  overflow-y: auto;
+}
+.taxi-demo #messages .mine {
+  margin-left: 15%;
+  background: #154c81;
+  color: white;
+}
+.taxi-demo #messages p:not(.mine) {
+  margin-right: 15%;
+}
+
+.taxi-demo #screen select {
+  appearance: none;
+  padding-right: 32px;
+  background: white
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23174e83' stroke-width='2'/%3E%3C/svg%3E")
+    no-repeat right 12px center;
+}
+
+@media (min-width: 761px) {
+  .taxi-demo .taxi-art {
+    max-width: 320px;
+    margin-inline: auto;
+  }
+}
+
+html:has(.taxi-demo[open]),
+body:has(.taxi-demo[open]) {
+  overflow: hidden;
+}
+dialog.taxi-demo {
+  --visible-height: 100dvh;
+  position: fixed;
+  inset: 0 auto auto 50%;
+  transform: translate(-50%, calc((var(--visible-height) - 100%) / 2));
+  max-height: calc(var(--visible-height) - 16px);
+  margin: 0;
+  overflow: hidden;
+  background: white;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #221e1b;
+  box-shadow: 0 12px 60px #102f4929;
+}
+dialog.taxi-demo[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.taxi-demo h2 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+.taxi-demo .safety {
+  color: #514d49;
+  line-height: 1.3;
+}
+.taxi-demo .bar button {
+  background: none;
+  border: 0;
+}
+
+.taxi-demo #screen :focus-visible:not(h2) {
+  outline: 3px solid #1973c7;
+  outline-offset: 3px;
+}
+.taxi-demo input {
+  scroll-margin-block: 14px 80px;
+}
+@media (max-height: 500px) {
+  .taxi-demo .bar {
+    padding-block: 0;
+  }
+  .taxi-demo #screen {
+    padding-block: 12px;
+  }
+  .taxi-demo .safety {
+    padding-block: 5px;
+  }
+}

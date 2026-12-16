@@ -7,7 +7,8 @@ import { ContactLink } from "@/components/contact/contact-link";
 import { ServicesCarousel } from "./services-carousel";
 import { ProfileLink } from "./profile-link";
 import { DevicePreview } from "./device-preview";
-import { TaxiPreview } from "./taxi-preview";
+import { DemoButton, TaxiDemoProvider } from "@/components/relation/taxi-demo";
+import { RelationImage, StartingPrice } from "@/components/relation/presentation";
 import { StudioRhythm } from "./studio-rhythm";
 import { StudioHeadingMark } from "./studio-heading-mark";
 
@@ -87,17 +88,17 @@ export function StudioPage() {
             </div>
           </article>
           <article className="project-card project-card--reverse">
-            <figure className="project-visual taxi-visual">
-              <TaxiPreview />
-              <figcaption>Prototype — animation illustrative</figcaption>
+            <figure className="project-visual">
+              <RelationImage />
             </figure>
             <div className="project-copy">
               <h3 data-ds-line>{studio.projects.items[1].title}<StudioHeadingMark /></h3>
+              <p>{studio.projects.items[1].question}</p>
               <p>{studio.projects.items[1].description}</p>
+              <div className="relation-price"><StartingPrice /></div>
               <div className="project-actions">
-                <ContactLink need="application" className="project-button">
-                  Échanger sur ce projet
-                </ContactLink>
+                <Link className="ds-amber" href="/mise-en-relation">Découvrir la solution</Link>
+                <TaxiDemoProvider><DemoButton /></TaxiDemoProvider>
               </div>
             </div>
           </article>
