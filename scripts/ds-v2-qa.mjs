@@ -35,6 +35,7 @@ async function hero(){return page.evaluate(()=>{
  const visible=e=>!!e.getBoundingClientRect().width;
  return{width:innerWidth,height:innerHeight,hero:rect('.ds-hero'),brand,title,text,paragraph,
  centers:[center(brand),center(title),center(paragraph)],buttons,
+ logo:rect('.ds-hero__logo'),brandName:rect('.ds-hero__brand-name'),
  colors:[...document.querySelectorAll('h1,h1 span')].map(e=>getComputedStyle(e).color),
  sceneRects:[...document.querySelectorAll('.ds-hero__scene')].map(e=>e.getBoundingClientRect().toJSON()),
  nav:[...document.querySelectorAll('.ds-hero__desktop-nav a,.ds-hero__menu')].filter(visible).length,
@@ -89,11 +90,13 @@ try{
   const desktop=width>=900;
   const pass=m.overflow===0&&m.h1===1&&m.buttons.every(b=>!b.clipped)&&(!desktop||(
    m.centers.every(c=>Math.abs(c-width/2)<1)&&m.colors.every(c=>c==='rgb(255, 255, 255)')&&m.nav===0&&
+   Math.abs(m.logo.left-m.sceneRects[1].left)<1&&Math.abs(m.brandName.right-m.sceneRects[1].right)<1&&
+   m.brand.bottom<m.title.top&&
    Math.abs(m.buttons[0].rect.top-m.buttons[1].rect.top)<1&&
    m.buttons.every((b,i)=>Math.abs(b.rect.left+b.rect.width/2-(m.sceneRects[2*i].left+m.sceneRects[2*i].width/2))<=2)&&
    m.sceneRects.every(r=>Math.abs(r.top)<1&&Math.abs(r.height-m.hero.height)<1)&&
    m.buttons.every(b=>b.rect.bottom<m.hero.bottom-60)&&m.title.bottom<m.paragraph.top));
-  await check(`Hero ${width} × ${height} : centrage, boutons, blanc et couverture vidéo`,pass,m);
+  await check(`Hero ${width} × ${height} : largeur de marque, centrage, boutons, blanc et couverture vidéo`,pass,m);
   await page.locator('.ds-hero').screenshot({path:`${out}/hero-${width}x${height}.png`});
  }
  for(const [width,height] of [[900,480],[1280,720],[1440,900]]){
