@@ -253,6 +253,8 @@ button { cursor: pointer; }
   .ds-hero__header {
     position: relative;
     inset: auto;
+    /* Rapprocher la marque du titre sans déplacer les autres lignes de la grille. */
+    top: clamp(8px, 8svh - 2rem, 56px);
     grid-area: 1 / 2 / 2 / 3;
     align-self: center;
     container-type: inline-size;
