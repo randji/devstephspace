@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import Image from "next/image";
+import { Pause, Play } from "lucide-react";
 import { studio } from "@/app/config/studio";
 import { ContactLink } from "@/components/contact/contact-link";
 import {SERVICE_REST_MS,SERVICE_TRANSITION_MS} from '@/app/config/motion';
@@ -11,10 +12,32 @@ const labels = ["Site internet", "Application", "Solutions"];
 const cycle = (index: number) => (index + services.length) % services.length;
 type Direction = 1 | -1;
 const position = (index: number, active: number) => index === active ? 0 : cycle(index - active) === 1 ? 1 : -1;
-const frame = (x: number, z: number, angle: number, scale: number, opacity = 1): Keyframe => ({
-  transform: `translate(-50%,-50%) translate3d(calc(var(--service-card-width) * ${x}),0,${z}px) rotateY(${angle}deg) scale(${scale})`, opacity,
+// Les images de départ et d'arrivée réutilisent exactement les positions CSS responsives.
+const restingFrame = (side: number): Keyframe => ({
+  transform: `var(--card-${side === 0 ? "center" : side < 0 ? "left" : "right"})`,
 });
-const restingFrame = (side: number) => frame(side * .86, side ? -40 : 0, side * -14, side ? .8 : 1);
+const frame = (side: number, z: number, scale: number): Keyframe => ({
+  transform: `translate(-50%,-50%) translate3d(calc(var(--side-x) * ${side}),0,${z}px) rotateY(calc(var(--side-angle) * ${-side * .55})) scale(${scale})`,
+});
+
+// À mi-course les deux faces ont la même profondeur. Écarter leurs axes
+// d'une largeur de carte inclinée évite de couper les textes à l'intersection.
+function exchangeFrames(from: number, to: number) {
+  const side = from || to;
+  const frames = [restingFrame(0)];
+  for (let i = 1; i < 12; i++) {
+    const t = i / 12;
+    const arc = Math.sin(Math.PI * t);
+    frames.push({
+      transform: `translate(-50%,-50%)
+        translate3d(calc(var(--side-x) * ${side * (t - arc / 2)} + var(--service-card-width) * ${side * .455 * arc}),0,calc(var(--side-z) * ${t}))
+        rotateY(calc(var(--side-angle) * ${-side * t}))
+        scale(calc(1 - (1 - var(--side-scale)) * ${t}))`,
+    });
+  }
+  frames.push(restingFrame(side));
+  return from ? frames.reverse() : frames;
+}
 
 export function ServicesCarousel() {
   const root = useRef<HTMLDivElement>(null);
@@ -68,7 +91,7 @@ export function ServicesCarousel() {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const onMotion = () => setReduced(motion.matches);
     const onVisibility = () => setHidden(document.hidden);
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.25 });
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.intersectionRatio >= .25), { threshold: 0.25 });
     onMotion(); onVisibility(); setEnhanced(true);
     observer.observe(element);
     motion.addEventListener("change", onMotion);
@@ -101,15 +124,14 @@ export function ServicesCarousel() {
     animations.current = cards.current.map((card, index) => {
       const from = position(index, active), to = position(index, next);
       const recycling = from === -direction && to === direction;
-      // Le recyclage sort légèrement sur le côté, passe à -460px derrière la scène,
-      // puis revient du côté opposé. Même courbe, inversée, pour toutes les cartes.
+      // Trajet symétrique derrière les deux cartes qui échangent leurs places.
       const frames = recycling ? [
         { ...restingFrame(from), offset: 0 },
-        { ...frame(-direction * 1.02, -180, direction * 10, .74, .94), offset: .22 },
-        { ...frame(0, -460, 0, .66, .86), offset: .5 },
-        { ...frame(direction * 1.02, -180, -direction * 10, .74, .94), offset: .78 },
+        { ...frame(from * 1.08, -220, .81), offset: .20 },
+        { ...frame(0, -460, .66), offset: .5 },
+        { ...frame(to * 1.08, -220, .81), offset: .80 },
         { ...restingFrame(to), offset: 1 },
-      ] : [restingFrame(from), restingFrame(to)];
+      ] : exchangeFrames(from, to);
       card!.dataset.recycling = String(recycling);
       return card!.animate(frames, { duration: SERVICE_TRANSITION_MS, easing: "ease-in-out", fill: "forwards" });
     });
@@ -159,7 +181,11 @@ export function ServicesCarousel() {
     role="region" aria-roledescription="carrousel" aria-label="Les services du studio"
     onPointerEnter={(event) => { if (event.pointerType === "mouse") setHovered(true); }}
     onPointerLeave={(event) => { if (event.pointerType === "mouse") setHovered(false); }}
-    onFocusCapture={() => {setFocused(true);setPaused(true);}}
+    onFocusCapture={(event) => {
+      const playback = event.target.classList.contains("service-playback");
+      setFocused(!playback);
+      if (!playback) setPaused(true);
+    }}
     onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocused(false); setInteraction((value) => value + 1); } }}>
     {profile&&<p className="service-profile" role="status">{profile==='association'?'Pour votre association : présentez vos actions et facilitez les inscriptions.':'Pour votre activité indépendante : montrez vos réalisations et recevez des demandes de devis.'}</p>}
     <div className="service-viewport" onDragStart={(event) => event.preventDefault()}
@@ -204,6 +230,14 @@ export function ServicesCarousel() {
           aria-controls={`service-panel-${service.id}`} tabIndex={active === index ? 0 : -1}
           onClick={() => select(index)} onKeyDown={(event) => keyboard(event, index)}>{labels[index]}</button>)}
       </div>
+      {!reduced && <button type="button" className="service-playback"
+        aria-label={paused ? "Reprendre le défilement automatique" : "Mettre le défilement automatique en pause"}
+        onClick={() => {
+          if (paused) setHovered(false);
+          setPaused(!paused);
+        }}>
+        {paused ? <Play size={17} aria-hidden="true" /> : <Pause size={17} aria-hidden="true" />}
+      </button>}
     </div>}
   </div>;
 }

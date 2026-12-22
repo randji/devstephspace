@@ -10,5 +10,4 @@ export const STUDIO_RHYTHMS = {
   ajuste: { entryPosition: .82, entryDelay: 100, entryDuration: 720, entryEasing: "cubic-bezier(.25,.62,.32,1)", linePosition: .50, lineDelay: 100, lineDuration: 900 },
 } as const;
 export const STUDIO_ENTRY_OFFSET = 14;
-export const STUDIO_ENTRY_STAGGER = 90;
 export const STUDIO_LINE_EASING = "cubic-bezier(.27,.58,.17,1)";

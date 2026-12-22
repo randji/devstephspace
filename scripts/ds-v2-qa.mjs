@@ -2,7 +2,7 @@
 import { chromium } from '../.tools/browser-qa/node_modules/playwright-core/index.mjs';
 import fs from 'node:fs/promises';
 import sharp from 'sharp';
-const origin=process.env.STUDIO_URL||'http://localhost:3110', out='docs/ds-studio-v2-20261215';
+const origin=process.env.STUDIO_URL||'http://localhost:3110', baseline='docs/ds-studio-v2-20261215', out=process.env.STUDIO_QA_DIR||'.tools/studio-qa';
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 const report={date:new Date().toISOString(),origin,browser:browser.version(),checks:[],hero:[],spacing:[],timings:[],errors:[]};
 await fs.mkdir(out,{recursive:true});
@@ -60,7 +60,7 @@ async function layout(){return page.evaluate(()=>{
 };});}
 
 try{
- const before=JSON.parse(await fs.readFile(`${out}/avant.json`,'utf8'));
+ const before=JSON.parse(await fs.readFile(`${baseline}/avant.json`,'utf8'));
  for(const {width,height,measurements} of before.sizes.filter(e=>[360,390,768].includes(e.width))){
   await open(width,height);await still();
   const after=await page.evaluate(selectors=>Object.fromEntries(selectors.map(s=>{const e=document.querySelector(s),c=getComputedStyle(e);return[s,{rect:e.getBoundingClientRect().toJSON(),color:c.color,font:c.font,display:c.display,objectPosition:c.objectPosition,background:c.background,transform:c.transform}];})),Object.keys(measurements));
@@ -71,12 +71,12 @@ try{
   }
   await page.locator('.ds-hero').screenshot({path:`${out}/hero-apres-${width}.png`});
   await check(`Hero ${width}px : mêmes rectangles, police, couleurs, boutons et cadrages`,!differences.length,differences);
-  const a=await sharp(`${out}/hero-avant-${width}.png`).ensureAlpha().raw().toBuffer(),b=await sharp(`${out}/hero-apres-${width}.png`).ensureAlpha().raw().toBuffer();
+  const a=await sharp(`${baseline}/hero-avant-${width}.png`).ensureAlpha().raw().toBuffer(),b=await sharp(`${out}/hero-apres-${width}.png`).ensureAlpha().raw().toBuffer();
   let delta=0;for(let i=0;i<Math.min(a.length,b.length);i++)delta+=Math.abs(a[i]-b[i]);
   await check(`Capture mobile ${width}px : pixels de contrôle`,a.length===b.length&&delta/a.length<1,{meanChannelDifference:delta/a.length});
   await sharp({create:{width:width*2,height:height+36,channels:4,background:'#faf8f6'}}).composite([
    {input:Buffer.from(`<svg width="${width*2}" height="36"><text x="12" y="24" font-size="16">Avant</text><text x="${width+12}" y="24" font-size="16">Après</text></svg>`),top:0,left:0},
-   {input:`${out}/hero-avant-${width}.png`,top:36,left:0},{input:`${out}/hero-apres-${width}.png`,top:36,left:width},
+   {input:`${baseline}/hero-avant-${width}.png`,top:36,left:0},{input:`${out}/hero-apres-${width}.png`,top:36,left:width},
   ]).png().toFile(`${out}/comparaison-mobile-${width}.png`);
   await page.locator('.ds-hero__menu').focus();await page.keyboard.press('Enter');
   await page.waitForFunction(()=>document.querySelector('dialog').open);
@@ -90,7 +90,7 @@ try{
   const pass=m.overflow===0&&m.h1===1&&m.buttons.every(b=>!b.clipped)&&(!desktop||(
    m.centers.every(c=>Math.abs(c-width/2)<1)&&m.colors.every(c=>c==='rgb(255, 255, 255)')&&m.nav===0&&
    Math.abs(m.buttons[0].rect.top-m.buttons[1].rect.top)<1&&
-   m.buttons.every((b,i)=>Math.abs((b.rect.left+b.rect.width/2)/width-[.28,.72][i])<.001)&&
+   m.buttons.every((b,i)=>Math.abs(b.rect.left+b.rect.width/2-(m.sceneRects[2*i].left+m.sceneRects[2*i].width/2))<=2)&&
    m.sceneRects.every(r=>Math.abs(r.top)<1&&Math.abs(r.height-m.hero.height)<1)&&
    m.buttons.every(b=>b.rect.bottom<m.hero.bottom-60)&&m.title.bottom<m.paragraph.top));
   await check(`Hero ${width} × ${height} : centrage, boutons, blanc et couverture vidéo`,pass,m);
@@ -112,11 +112,14 @@ try{
  for(const width of [320,390,768,900,901,1024,1440]){
   const variants=[];
   for(const variant of ['initial','ajuste']){
-   await open(width,900,`?rythme=${variant}&repere=conserve`);const m=await layout();variants.push(m);
+   await open(width,900,`?rythme=${variant}&repere=conserve`);
+   await page.locator('#projets img').evaluateAll(images=>Promise.all(images.map(i=>{i.loading='eager';return i.decode();})));
+   await page.waitForSelector('.service-carousel[data-enhanced]');
+   const m=await layout();variants.push(m);
    report.spacing.push({variant,...m});
    await check(`Référence ${width}px ${variant}, une colonne jusqu’à 900`,m.overflow===0&&(width<=900?m.mediaAbove:m.alternating.join()==='left,right,left'));
    if([390,1440].includes(width)){
-    await page.goto(`${origin}/?rythme=${variant}#projets`);await page.evaluate(()=>document.fonts.ready);
+    await open(width,900,`?rythme=${variant}#projets`);
     await page.locator('#projets img').evaluateAll(async images=>{for(const i of images)i.loading='eager';await Promise.all(images.map(i=>i.decode()));});
     await page.locator('#projets').screenshot({path:`${out}/reference-${variant}-${width}.png`});
    }
@@ -126,20 +129,20 @@ try{
  for(const variant of ['initial','ajuste'])for(const width of [390,1440]){
   await open(width,800,`?rythme=${variant}`);
   const ep=800*(variant==='initial'?.90:.82),lp=800*(variant==='initial'?.55:.50);
-  await at('.method-steps li',ep+4);await page.waitForTimeout(180);
-  await check(`Entrée ${variant} ${width}px : attente avant seuil`,await page.locator('.method-steps li').first().getAttribute('data-ds-entry-state')==='pending');
+  await at('#studio [data-ds-entry]',ep+4);await page.waitForTimeout(180);
+  await check(`Entrée ${variant} ${width}px : attente avant seuil`,await page.locator('#studio [data-ds-entry]').first().getAttribute('data-ds-entry-state')==='pending');
   await page.evaluate(()=>{
-   window.v2Times={};const entry=document.querySelector('.method-steps li'),content=entry.querySelector('[data-ds-entry-content]');
+   window.v2Times={};const entry=document.querySelector('#studio [data-ds-entry]'),content=entry.querySelector('[data-ds-entry-content]');
    const observer=new MutationObserver(()=>{if(entry.dataset.dsEntryState!=='running')return;observer.disconnect();
     const a=content.getAnimations()[0];window.v2Times.entry={top:entry.getBoundingClientRect().top,timing:a.effect.getTiming(),keyframes:a.effect.getKeyframes()};
     a.finished.then(()=>{window.v2Times.entry.elapsed=performance.now()-a.startTime-a.effect.getTiming().delay;window.v2Times.entry.done=true;}).catch(()=>{});
    });observer.observe(entry,{attributes:true,attributeFilter:['data-ds-entry-state']});
   });
-  await at('.method-steps li',ep-1);await page.waitForFunction(()=>window.v2Times.entry?.done);
+  await at('#studio [data-ds-entry]',ep-1);await page.waitForFunction(()=>window.v2Times.entry?.done);
   const entry=await page.evaluate(()=>window.v2Times.entry);report.timings.push({variant,width,kind:'entry',...entry});
   await check(`Entrée ${variant} ${width}px : seuil/délai/durée réels`,Math.abs(entry.top-ep)<=2&&entry.timing.delay===(variant==='initial'?0:100)&&entry.timing.duration===(variant==='initial'?600:720)&&Math.abs(entry.elapsed-entry.timing.duration)<80,entry);
-  await at('.method-steps li',ep+40);await at('.method-steps li',ep-5);
-  await check(`Entrée ${variant} ${width}px : aucun rejeu au retour`,await page.locator('.method-steps li').first().evaluate(e=>e.dataset.dsEntryState==='done'&&e.querySelector('[data-ds-entry-content]').getAnimations().length===0));
+  await at('#studio [data-ds-entry]',ep+40);await at('#studio [data-ds-entry]',ep-5);
+  await check(`Entrée ${variant} ${width}px : aucun rejeu au retour`,await page.locator('#studio [data-ds-entry]').first().evaluate(e=>e.dataset.dsEntryState==='done'&&e.querySelector('[data-ds-entry-content]').getAnimations().length===0));
   await open(width,800,`?rythme=${variant}`);await at('#projects-title',lp+4,true);
   await check(`Trait ${variant} ${width}px : indépendant, attend le centre`,await page.locator('#projects-title').getAttribute('data-ds-line-state')==='pending');
   await page.evaluate(()=>{
@@ -163,7 +166,7 @@ try{
  await check('Mouvement réduit : tous les contenus et traits complets',await page.evaluate(()=>[...document.querySelectorAll('[data-ds-entry],[data-ds-line]')].every(e=>e.dataset.dsEntryState==='done'||e.dataset.dsLineState==='done')&&[...document.querySelectorAll('video')].every(v=>v.paused)));
  await page.emulateMedia({reducedMotion:'no-preference'});
  const noJs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}}),staticPage=await noJs.newPage();await staticPage.goto(origin);
- await check('Sans JavaScript : textes, étapes et traits visibles',await staticPage.evaluate(()=>[...document.querySelectorAll('[data-ds-entry-content]')].every(e=>getComputedStyle(e).opacity==='1')&&[...document.querySelectorAll('.ds-title-line path')].every(e=>getComputedStyle(e).strokeDashoffset==='0px')));await noJs.close();
+ await check('Sans JavaScript : textes, chapitres et traits visibles',await staticPage.evaluate(()=>document.querySelectorAll('#stephane .ds-bio__chapter').length===3&&[...document.querySelectorAll('[data-ds-entry-content],.ds-bio__chapter p,[data-project=portfolio] .project-copy > :is(h3,p)')].every(e=>getComputedStyle(e).opacity==='1')&&[...document.querySelectorAll('.ds-title-line path')].every(e=>getComputedStyle(e).strokeDashoffset==='0px')));await noJs.close();
  await open(1440,900);await still(0);
  const clips=await page.locator('.ds-hero video').evaluateAll(v=>v.map(e=>({duration:e.duration,rate:e.playbackRate,src:e.currentSrc})));report.clips=clips;
  const buffers=[];

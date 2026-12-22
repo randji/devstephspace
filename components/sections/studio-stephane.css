@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "DS Bio Caveat";
+  src: url("/ds-stephane/caveat.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+.ds-bio {
+  --ink: #242220;
+  --copper: #9c4a21;
+  --gap: clamp(1.5rem, 2.45vw, 2.4rem);
+  --margin: clamp(1.25rem, 6vw, 6rem);
+  color: var(--ink);
+  background: radial-gradient(ellipse at 50% 70%, #fffdf9, transparent 76%), #faf9f7;
+  padding: clamp(3.2rem, 5vw, 5.4rem) var(--margin);
+  overflow: clip;
+  scroll-margin-top: 5rem;
+  font-family: inherit;
+  text-align: left;
+}
+.ds-bio *, .ds-bio *::before, .ds-bio *::after { box-sizing: border-box; }
+.ds-bio h2, .ds-bio h3, .ds-bio p { margin: 0; padding: 0; max-width: none; }
+.ds-bio .ds-bio__inner { max-width: 77rem; margin-inline: auto; }
+.ds-bio h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: clamp(2.2rem, 3.65vw, 3.5rem);
+  line-height: 1.13;
+  letter-spacing: -.04em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.ds-bio h2 span { white-space: nowrap; }
+.ds-bio h2 em, .ds-bio .ds-bio__motto {
+  font: 400 1.4em/.95 "DS Bio Caveat", cursive;
+  color: var(--copper);
+  letter-spacing: -.035em;
+}
+.ds-bio h2 em {
+  position: relative;
+  display: inline-block;
+  transform: rotate(-3deg);
+  margin-left: .03em;
+}
+.ds-bio h2 svg { position: absolute; width: 103%; bottom: -.18em; left: 3%; }
+.ds-bio .ds-bio__intro {
+  max-width: 35em;
+  margin: 1.65rem auto clamp(2.1rem, 3.2vw, 3.3rem);
+  text-align: center;
+  font-size: clamp(1.12rem, 1.5vw, 1.36rem);
+  line-height: 1.5;
+  color: #514d48;
+  text-wrap: balance;
+}
+.ds-bio__chapters {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--gap);
+}
+.ds-bio__photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.22;
+  border-radius: 1.125rem;
+  overflow: hidden;
+  background-color: #e5d7c8;
+}
+.ds-bio__photo::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  background: url("/ds-stephane/parcours.webp") no-repeat 0% 26% / 300% auto;
+}
+.ds-bio__scene .ds-bio__photo::before { background: url("/ds-stephane/hip-hop.webp") center / cover no-repeat; }
+.ds-bio__atelier .ds-bio__photo::before { background-position: 50% 50%; }
+.ds-bio__studio .ds-bio__photo::before { background-position: 100% 58%; }
+.ds-bio__line {
+  color: #ffe1ab;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: -4%;
+  width: 108%;
+  height: auto;
+  aspect-ratio: 1200/260;
+  transform: translateY(30%);
+  mask-image: linear-gradient(90deg, transparent, #000 9% 91%,transparent);
+  opacity: .89;
+}
+.ds-bio h3 {
+  color: var(--ink);
+  font-size: clamp(1.28rem, 1.77vw, 1.63rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -.027em;
+  text-wrap: balance;
+  margin: 1.45rem 0 1rem;
+}
+.ds-bio h3::after {
+  content: "";
+  display: block;
+  width: 3.2rem;
+  height: 2px;
+  background: #bb592d;
+  border-radius: 1rem;
+  margin-top: .75rem;
+  transform-origin: left;
+}
+.ds-bio__chapter p {
+  color: #484540;
+  font-size: clamp(1.0625rem,1.28vw,1.16rem);
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+.ds-bio__outro {
+  text-align: center;
+  margin: clamp(3rem, 5vw, 5.5rem) auto 0;
+  font-size: clamp(1.13rem, 1.55vw, 1.4rem);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.ds-bio .ds-bio__motto {
+  margin: .65rem auto 1.6rem;
+  font-size: clamp(2.5rem, 4.3vw, 4rem);
+  transform: rotate(-2deg);
+  line-height: 1.08;
+}
+.ds-bio .ds-bio__credit {
+  font-size: 1rem;
+  color: #645348;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+.ds-bio__credit::before, .ds-bio__credit::after {
+  content: "";
+  width: min(4vw,3rem);
+  height: 1px;
+  background: #c9a98c;
+}
+@media (min-width: 56rem) and (max-width: 76rem) {
+  .ds-bio { --margin: 4vw; --gap: 2vw; }
+  .ds-bio h3 { font-size: 1.8vw; }
+}
+@media (max-width: 55.999rem) {
+  .ds-bio { --margin: clamp(1.25rem,5.6vw,3rem); }
+  .ds-bio .ds-bio__inner { max-width: 39rem; }
+  .ds-bio h2 { font-size: clamp(1.85rem, 8.3vw, 3rem); }
+  .ds-bio h2 span { display: block; margin-top: .14em; white-space: normal; }
+  .ds-bio__line { display: none; }
+  .ds-bio__chapters { grid-template-columns: minmax(0,1fr); gap: 2.6rem; }
+  .ds-bio__photo { border-radius: 1rem; }
+  .ds-bio__chapter:not(:first-child) .ds-bio__photo { aspect-ratio: 1.52; }
+  .ds-bio h3 { margin-top: 1.25rem; font-size: clamp(1.23rem, 5.36vw,1.55rem); }
+  .ds-bio__outro br { display: none; }
+  .ds-bio .ds-bio__credit { gap: .55rem; font-size: .94rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ds-bio-trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes ds-bio-show { from { opacity: .15; transform: translateY(1.25rem); } to { opacity: 1; transform: none; } }
+  @keyframes ds-bio-mark { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @supports (animation-timeline: view()) {
+    .ds-bio h2 path, .ds-bio__line path {
+      stroke-dasharray: 1;
+      animation: ds-bio-trace linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+    }
+    .ds-bio__photo, .ds-bio__outro {
+      animation: ds-bio-show linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    .ds-bio h3::after {
+      animation: ds-bio-mark linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 16%;
+    }
+  }
+}

@@ -4,7 +4,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 import { execFileSync } from 'node:child_process';
-const origin=process.env.STUDIO_URL||'http://localhost:3110',out='docs/ds-studio-v2-20261215';
+const origin=process.env.STUDIO_URL||'http://localhost:3110',out=process.env.STUDIO_QA_DIR||'.tools/studio-qa';
+await fs.mkdir(out,{recursive:true});
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 const records=[];
 try{

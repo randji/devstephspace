@@ -9,6 +9,7 @@ import { ProfileLink } from "./profile-link";
 import { DevicePreview } from "./device-preview";
 import { DemoButton, TaxiDemoProvider } from "@/components/relation/taxi-demo";
 import { RelationImage, StartingPrice } from "@/components/relation/presentation";
+import StudioStephane from "./studio-stephane";
 import { StudioRhythm } from "./studio-rhythm";
 import { StudioHeadingMark } from "./studio-heading-mark";
 
@@ -65,7 +66,7 @@ export function StudioPage() {
         <p className="eyebrow projects-eyebrow">Les réalisations</p>
         <h2 id="projects-title" data-ds-line>{studio.projects.title.endsWith("à découvrir.") ? <>{studio.projects.title.slice(0, -12)}<span className="ds-title-accent">à découvrir.</span></> : studio.projects.title}<StudioHeadingMark /></h2>
         <div className="project-grid">
-          <article className="project-card">
+          <article className="project-card" data-project="portfolio">
             <figure className="project-visual portfolio-visual">
               <DevicePreview />
               <figcaption>Prototype — aperçus réels de la démo danse</figcaption>
@@ -162,40 +163,7 @@ export function StudioPage() {
         <p className="section-intro">{studio.services.description}</p>
         <div data-ds-entry><div data-ds-entry-content><ServicesCarousel /></div></div>
       </section>
-      <section
-        className="ds-container ds-section ds-reference-section method-grid"
-        id="stephane"
-        tabIndex={-1}
-        aria-labelledby="method-title"
-      >
-        <figure className="method-image">
-          <Image
-            src={studio.method.image}
-            alt="Illustration d’atelier, et non portrait de Stéphane"
-            width={1448}
-            height={1086}
-            sizes="(max-width:767px) 90vw, 400px"
-          />
-          <figcaption>Illustration de conception</figcaption>
-        </figure>
-        <div className="method-copy">
-          <h2 id="method-title" data-ds-line>{studio.method.title}<StudioHeadingMark /></h2>
-          <p className="section-intro">{studio.method.description}</p>
-          <ol className="method-steps">
-            {studio.method.steps.map((step, index) => (
-              <li key={step.title} data-ds-entry data-ds-stagger={index}><div data-ds-entry-content className="ds-step-content">
-                <span className="step-number" aria-hidden="true">
-                  {step.number}
-                </span>
-                <div>
-                  <h3>{step.title}</h3>
-                  <p>{step.description}</p>
-                </div>
-              </div></li>
-            ))}
-          </ol>
-        </div>
-      </section>
+      <StudioStephane />
       <section className="ds-container ds-section studio-faq" aria-labelledby="questions-title">
         <h2 id="questions-title">Quelques questions pour commencer.</h2>
         <details>
