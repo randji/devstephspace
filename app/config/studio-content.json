@@ -85,11 +85,6 @@
         "title": "Application de mise en relation",
         "question": "Vous proposez un service de transport, de garde d’enfants ou de ménage ?",
         "description": "Je crée votre application pour recevoir les demandes, trouver un prestataire disponible et faciliter les échanges avec vos clients."
-      },
-      {
-        "id": "conception",
-        "title": "Illustration / conception",
-        "description": "Du premier croquis à l’interface, visualisez votre projet avant le développement."
       }
     ]
   },

@@ -188,9 +188,6 @@ button { cursor: pointer; }
 .device-preview :is(img,video) { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .taxi-preview { aspect-ratio: 16/9; position: relative; }
 .taxi-preview :is(img,video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-.conception-board { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); overflow-wrap: anywhere; align-items: center; gap: 8px; text-align: center; font-weight: 700; }
-.conception-board img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: cover; border-radius: 12px; margin-bottom: 10px; }
-.conception-arrow { font-size: 1.5rem; }
 .studio-faq { max-width: 760px; }
 .studio-faq details { border-bottom: 1px solid #ccc5bf; }
 .studio-faq h2 { margin-bottom: 20px !important; }

@@ -3,7 +3,6 @@
   --ds-bord: clamp(20px, 6.15vw, 32px);
   --ds-entre: clamp(40px, 12.31vw, 56px);
   --ds-projets: clamp(84px, 24.62vw, 112px);
-  --ds-vignettes: clamp(10px, 3.08vw, 16px);
   --ds-titre: 28px;
   --ds-intro: clamp(48px, 14.36vw, 64px);
   --ds-cuivre: #ac4c28;
@@ -38,10 +37,6 @@
 [data-studio] .project-prices { margin: 24px 0 0; border-top: 1px solid #ded5ce; }
 [data-studio] .project-prices > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding-block: 11px; border-bottom: 1px solid #ded5ce; color: var(--ds-muted); }
 [data-studio] .project-prices dd { margin: 0; color: var(--ds-brown); font-weight: 700; }
-[data-studio] .conception-board { grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--ds-vignettes); align-items: start; text-align: left; color: var(--ds-brown); }
-[data-studio] .conception-arrow { display: none; }
-[data-studio] .conception-board img { border-radius: 14px; margin-bottom: 13px; }
-[data-studio] .conception-board span { font-size: .9375rem; }
 [data-studio] .project-bridge { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: var(--ds-projets); border-block: 1px solid #ded5ce; padding-block: 46px; }
 [data-studio] .project-bridge p { max-width: 49ch; line-height: 1.7; color: var(--ds-muted); font-size: 1.0625rem; }
 [data-studio] .project-bridge .project-actions { margin: 0; }
@@ -62,7 +57,7 @@
   [data-studio] .services-section .ds-title-line { left: 0; transform: none; }
 }
 @media (min-width: 901px) {
-  [data-studio] { --ds-bord: 4.65vw; --ds-entre: clamp(48px,5.2vw,80px); --ds-projets: clamp(112px,11vw,168px); --ds-vignettes: clamp(14px,1.4vw,22px); --ds-titre: 32px; --ds-intro: clamp(72px,6.25vw,96px); }
+  [data-studio] { --ds-bord: 4.65vw; --ds-entre: clamp(48px,5.2vw,80px); --ds-projets: clamp(112px,11vw,168px); --ds-titre: 32px; --ds-intro: clamp(72px,6.25vw,96px); }
   [data-studio] .ds-reference-section { width: min(calc(100% - 2 * var(--ds-bord)),1320px); }
   [data-studio] .project-card { grid-template-columns: minmax(0,54fr) minmax(0,40fr); }
   [data-studio] .project-card--reverse { grid-template-columns: minmax(0,40fr) minmax(0,54fr); }

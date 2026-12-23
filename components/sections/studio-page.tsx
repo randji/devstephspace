@@ -103,45 +103,6 @@ export function StudioPage() {
               </div>
             </div>
           </article>
-          <article className="project-card">
-            <figure className="project-visual conception-visual">
-              <div className="conception-board">
-                <div>
-                  <Image
-                    src={studio.method.image}
-                    width={1448}
-                    height={1086}
-                    alt="Croquis illustratif d’une interface dans un carnet"
-                    sizes="(max-width:767px) 40vw, 260px"
-                  />
-                  <span>Le croquis</span>
-                </div>
-                <span className="conception-arrow" aria-hidden="true">
-                  →
-                </span>
-                <div>
-                  <Image
-                    src={studio.portfolio.image}
-                    width={1440}
-                    height={900}
-                    alt="Interface réelle du prototype Portfolio artiste"
-                    sizes="(max-width:767px) 40vw, 260px"
-                  />
-                  <span>L’interface</span>
-                </div>
-              </div>
-              <figcaption>Planche de conception — illustration et capture réelle</figcaption>
-            </figure>
-            <div className="project-copy">
-              <h3 data-ds-line>{studio.projects.items[2].title}<StudioHeadingMark /></h3>
-              <p>{studio.projects.items[2].description}</p>
-              <div className="project-actions">
-                <ContactLink need="ensemble" className="project-button">
-                  Parlons de votre projet
-                </ContactLink>
-              </div>
-            </div>
-          </article>
         </div>
         <div className="project-bridge"><p className="solutions-context" id="exemples-solutions">
           Ces prototypes illustrent des outils à adapter à votre activité, y compris pour une association.

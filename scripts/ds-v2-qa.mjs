@@ -52,7 +52,7 @@ async function layout(){return page.evaluate(()=>{
  border:document.querySelector('#projets').getBoundingClientRect().left,
  gaps:cards.map(card=>getComputedStyle(card).columnGap),
  separation:cards.slice(1).map((e,i)=>e.getBoundingClientRect().top-cards[i].getBoundingClientRect().bottom),
- imageGap:getComputedStyle(document.querySelector('.conception-board')).columnGap,
+ projects:cards.map(card=>card.querySelector('h3').textContent.trim()),
  titleMargin:getComputedStyle(document.querySelector('.project-copy > p')).marginTop,
  lineHeight:getComputedStyle(document.querySelector('.project-copy > p')).lineHeight,
  mediaAbove:cards.every(e=>{const f=e.querySelector('figure').getBoundingClientRect(),c=e.querySelector('.project-copy').getBoundingClientRect();return c.top>=f.bottom;}),
@@ -120,7 +120,7 @@ try{
    await page.waitForSelector('.service-carousel[data-enhanced]');
    const m=await layout();variants.push(m);
    report.spacing.push({variant,...m});
-   await check(`Référence ${width}px ${variant}, une colonne jusqu’à 900`,m.overflow===0&&(width<=900?m.mediaAbove:m.alternating.join()==='left,right,left'));
+   await check(`Référence ${width}px ${variant}, deux projets et une colonne jusqu’à 900`,m.overflow===0&&m.projects.join('|')==='Portfolio artiste|Application de mise en relation'&&(width<=900?m.mediaAbove:m.alternating.join()==='left,right'));
    if([390,1440].includes(width)){
     await open(width,900,`?rythme=${variant}#projets`);
     await page.locator('#projets img').evaluateAll(async images=>{for(const i of images)i.loading='eager';await Promise.all(images.map(i=>i.decode()));});
