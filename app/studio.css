@@ -287,14 +287,19 @@ button { cursor: pointer; }
 }
 @media (max-width: 767px) {
   .ds-relief-background::before, .ds-relief-background::after { aspect-ratio: 941 / 1672; background-image: url('/studio/backgrounds/ds-relief-mobile.webp'); }
-  .service-carousel { --service-card-width: clamp(224px,67vw,265px); }
-  .service-scene { --side-x: calc(var(--service-card-width) * .48); --side-z: -82px; --side-angle: 25deg; }
+  /* Laisser les bords extérieurs des deux cartes en retrait dans la fenêtre. */
+  .service-carousel { --service-card-width: min(48vw, 265px); }
+  .service-scene { --side-x: calc(var(--service-card-width) * .59); --side-z: -82px; --side-angle: 25deg; }
   .service-viewport { margin-inline: calc(-1 * min(24px, var(--ds-bord))); }
-  .ds-service-visual { height: 170px; }
-  .ds-service-icon { width: 185px; }
-  .ds-service-body { padding: 12px 20px 24px; gap: 14px; }
-  [data-studio] .ds-service-body h3 { font-size: 1.25rem; }
-  .ds-service-body p { min-height: 4.5em; }
+  .ds-service-visual { height: min(30vw, 170px); }
+  .ds-service-icon { width: min(34vw, 185px); }
+  .ds-service-card { border-radius: min(5vw, 26px); }
+  .ds-service-body { padding: 10px clamp(10px, 3vw, 20px) 16px; gap: 10px; }
+  [data-studio] .ds-service-body h3 { font-size: clamp(1rem, 4.5vw, 1.25rem); }
+  .ds-service-body p { font-size: clamp(.875rem, 3.65vw, 1rem); line-height: 1.4; min-height: 4.2em; text-wrap: balance; }
+  .ds-service-cta { grid-template-columns: minmax(0,1fr) 26%; min-height: 44px; }
+  .ds-service-cta::before { width: 29%; }
+  .ds-service-cta-label { font-size: clamp(.875rem, 3.5vw, .9375rem); padding: 6px 6px 6px 8px; }
   .form-grid { gap: 22px; }
   .studio-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
 }
