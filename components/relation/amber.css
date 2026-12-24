@@ -103,6 +103,9 @@
   font-size: 1rem;
 }
 .relation-image {
+  display: block;
+  max-height: 480px;
+  mix-blend-mode: multiply;
   width: 100%;
   height: auto;
   object-fit: contain;
@@ -111,5 +114,16 @@
   .ds-amber:hover,
   .ds-amber:hover::after {
     transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .project-card--reverse .relation-image {
+    max-height: min(80vw, 350px);
+  }
+  .project-card--reverse .project-actions .ds-amber {
+    flex: 1 1 auto;
+    font-size: 0.94rem;
+    padding-inline: 12px;
   }
 }

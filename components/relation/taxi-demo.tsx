@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowRight, CalendarDays, CarFront, ChevronDown, Flag, MapPin, X } from "lucide-react";
 import Image from "next/image";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
@@ -22,9 +23,9 @@ const titles = {
   chat: "Samir · Votre chauffeur",
 };
 const fields = [
-  { key: "from", label: "Départ", options: ["Gare du Nord", "Place de la République", "Bastille"] },
-  { key: "to", label: "Arrivée", options: ["Aéroport de Roissy", "Gare de Lyon", "Aéroport d’Orly"] },
-  { key: "when", label: "Heure de départ", options: ["Dès maintenant", "Demain à 7 h", "Demain à 18 h"] },
+  { key: "from", Icon: MapPin, label: "Départ", options: ["Gare du Nord", "Place de la République", "Bastille"] },
+  { key: "to", Icon: Flag, label: "Arrivée", options: ["Aéroport de Roissy", "Gare de Lyon", "Aéroport d’Orly"] },
+  { key: "when", Icon: CalendarDays, label: "Heure de départ", options: ["Dès maintenant", "Demain à 7 h", "Demain à 18 h"] },
 ] as const;
 const initialTrip = (car: Car): Trip => ({
   from: fields[0].options[0],
@@ -159,24 +160,27 @@ function DemoDialog({ trigger, close }: { trigger: HTMLButtonElement; close: () 
       <div className="bar">
         <b>Taxi Entre Nous · Démo</b>
         <button type="button" aria-label="Fermer la démonstration" onClick={close}>
-          ×
+          <X size={24} aria-hidden="true" />
         </button>
       </div>
       <div ref={screen} id="screen">
+        {step === "edit" && (
+          <Image
+            className="taxi-art"
+            src="/ds-relation/taxi-bleu.webp"
+            alt=""
+            unoptimized
+            loading="eager"
+            width={1536}
+            height={855}
+          />
+        )}
         <h2 tabIndex={-1} ref={heading} id="titreDemo" aria-live="polite">
           {titles[step]}
         </h2>
         {step === "edit" && (
           <>
-            <div className="taxi-art">
-              <Image
-                src="/ds-relation/taxi.webp"
-                alt="Taxi Entre Nous"
-                unoptimized
-                width={864}
-                height={1536}
-              />
-            </div>
+            <p className="intro-trip">Simulez une réservation en quelques secondes.</p>
             <form
               onSubmit={(event) => {
                 event.preventDefault();
@@ -184,33 +188,43 @@ function DemoDialog({ trigger, close }: { trigger: HTMLButtonElement; close: () 
                 setStep("review");
               }}
             >
-              {fields.map(({ key, label, options }) => (
+              {fields.map(({ key, label, options, Icon }) => (
                 <label key={key}>
                   {label}
-                  <select
-                    name={key}
-                    value={trip[key]}
-                    onChange={(event) => setTrip({ ...trip, [key]: event.target.value })}
-                  >
-                    {options.map((value) => (
-                      <option key={value}>{value}</option>
-                    ))}
-                  </select>
+                  <span className="trip-field">
+                    <Icon size={20} aria-hidden="true" />
+                    <select
+                      name={key}
+                      value={trip[key]}
+                      onChange={(event) => setTrip({ ...trip, [key]: event.target.value })}
+                    >
+                      {options.map((value) => (
+                        <option key={value}>{value}</option>
+                      ))}
+                    </select>
+                    <ChevronDown size={18} aria-hidden="true" />
+                  </span>
                 </label>
               ))}
               <label>
                 Véhicule
-                <select
-                  name="car"
-                  value={trip.car.label}
-                  onChange={(event) => setTrip({ ...trip, car: cars[event.target.selectedIndex] })}
-                >
-                  {cars.map((item) => (
-                    <option key={item.id}>{item.label}</option>
-                  ))}
-                </select>
+                <span className="trip-field">
+                  <CarFront size={20} aria-hidden="true" />
+                  <select
+                    name="car"
+                    value={trip.car.label}
+                    onChange={(event) => setTrip({ ...trip, car: cars[event.target.selectedIndex] })}
+                  >
+                    {cars.map((item) => (
+                      <option key={item.id}>{item.label}</option>
+                    ))}
+                  </select>
+                  <ChevronDown size={18} aria-hidden="true" />
+                </span>
               </label>
-              <button className="ds-amber">Voir le récapitulatif</button>
+              <button className="trip-action">
+                Voir le récapitulatif <ArrowRight size={20} aria-hidden="true" />
+              </button>
             </form>
           </>
         )}
@@ -232,23 +246,23 @@ function DemoDialog({ trigger, close }: { trigger: HTMLButtonElement; close: () 
         )}
         {step === "review" && (
           <>
-            <button className="ds-amber" onClick={() => setStep("search")}>
+            <button className="trip-action" onClick={() => setStep("search")}>
               Confirmer ma demande
             </button>
-            <button className="ds-amber" onClick={() => setStep("edit")}>
+            <button className="trip-action secondary" onClick={() => setStep("edit")}>
               Modifier
             </button>
           </>
         )}
         {step === "accepted" && (
-          <button className="ds-amber" onClick={() => setStep("chat")}>
+          <button className="trip-action" onClick={() => setStep("chat")}>
             Contacter le chauffeur
           </button>
         )}
         {step === "chat" && <Chat />}
         {(step === "accepted" || step === "chat") && (
           <button
-            className="ds-amber"
+            className="trip-action secondary"
             onClick={() => {
               setTrip(initialTrip(car));
               setStep("edit");
@@ -306,7 +320,7 @@ function Chat() {
             defaultValue="Je vous attends devant l’entrée principale."
           />
         </label>
-        <button className="ds-amber">Envoyer</button>
+        <button className="trip-action">Envoyer</button>
       </form>
     </>
   );

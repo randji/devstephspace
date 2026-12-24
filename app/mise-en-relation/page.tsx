@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/ds-relation/relation.webp",
-        width: 1402,
-        height: 1122,
+        url: "/ds-relation/connexion.webp",
+        width: 1199,
+        height: 1312,
         alt: "Application de mise en relation DS Studio",
       },
     ],

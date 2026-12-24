@@ -1,4 +1,5 @@
 "use client";
+import { Baby, Brush, CarFront, GraduationCap, Package, Wrench } from "lucide-react";
 import Image from "next/image";
 import { useState, type CSSProperties } from "react";
 
@@ -11,6 +12,7 @@ const stages = [
 const jobs = [
   {
     id: "transport",
+    Icon: CarFront,
     label: "Transport",
     tone: "#2371bb",
     pale: "#e7f3ff",
@@ -25,6 +27,7 @@ const jobs = [
   },
   {
     id: "garde",
+    Icon: Baby,
     label: "Garde d’enfants",
     tone: "#b45142",
     pale: "#ffebe5",
@@ -39,6 +42,7 @@ const jobs = [
   },
   {
     id: "menage",
+    Icon: Brush,
     label: "Ménage",
     tone: "#21796e",
     pale: "#dff5f1",
@@ -53,8 +57,9 @@ const jobs = [
   },
   {
     id: "depannage",
+    Icon: Wrench,
     label: "Dépannage",
-    tone: "#ac6915",
+    tone: "#945209",
     pale: "#fff1d9",
     request: "« Mon évier fuit. Qui peut passer cet après-midi ? »",
     form: "Le formulaire identifie le problème, le secteur et le degré d’urgence.",
@@ -67,6 +72,7 @@ const jobs = [
   },
   {
     id: "livraison",
+    Icon: Package,
     label: "Livraison",
     tone: "#7856a3",
     pale: "#f1eafb",
@@ -81,6 +87,7 @@ const jobs = [
   },
   {
     id: "cours",
+    Icon: GraduationCap,
     label: "Cours particuliers",
     tone: "#316882",
     pale: "#e4f2f8",
@@ -109,13 +116,16 @@ export function Metiers() {
             onClick={() => setJob(item)}
           >
             <Image
-              src={"/ds-relation/metiers/" + item.id + ".webp"}
-              width={280}
-              height={280}
+              src={"/ds-relation/metiers/" + item.id + "-photo.webp"}
+              width={300}
+              height={220}
               unoptimized
               alt=""
             />
-            {item.label}
+            <span>
+              <item.Icon aria-hidden="true" size={22} />
+              {item.label}
+            </span>
           </button>
         ))}
       </div>
@@ -126,8 +136,19 @@ export function Metiers() {
         style={{ "--wash": job.pale, "--mark": job.tone } as CSSProperties}
       >
         <div className="example">
+          <Image
+            className="scene"
+            src={job.id === "transport" ? "/ds-relation/roissy.webp" : "/ds-relation/metiers/" + job.id + "-photo.webp"}
+            alt=""
+            width={455}
+            height={375}
+            unoptimized
+          />
           <div>
-            <p className="label">{job.label}</p>
+            <p className="label">
+              <job.Icon aria-hidden="true" size={22} />
+              {job.label}
+            </p>
             <h3>{job.request}</h3>
           </div>
           <p>{job.form}</p>
