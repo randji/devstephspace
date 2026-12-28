@@ -161,7 +161,26 @@
 #stephane.ds-bio .veil {
   z-index: 3;
   pointer-events: none;
+  overflow: hidden;
   opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #stephane.ds-bio [data-near][data-mode="rest"]:not(.moving) .veil::after {
+    content: "";
+    position: absolute;
+    inset: 0 36%;
+    background: linear-gradient(90deg, transparent, #fff8eb4d 70%, #fff8eb2e);
+    animation: ds-bio-shine 3.6s linear 0.3s infinite both;
+  }
+}
+@keyframes ds-bio-shine {
+  from {
+    transform: translateX(-250%) skewX(-18deg);
+  }
+  28%,
+  to {
+    transform: translateX(250%) skewX(-18deg);
+  }
 }
 #stephane.ds-bio [data-mode="rest"] .seal {
   transform: translate3d(-50%, -50%, 0) scale(1);
