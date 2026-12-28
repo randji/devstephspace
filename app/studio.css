@@ -60,13 +60,109 @@ button { cursor: pointer; }
 .ds-hero__cta:hover { box-shadow: inset 0 1px 3px #ffffff80, 0 6px 20px #1b120c40; }
 .ds-hero__scroll { position: absolute; bottom: max(18px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(135deg, #a97c53b3, #64452cad); z-index: 2; }
 .ds-hero :is(a,button):focus-visible { outline: 3px solid white; outline-offset: 4px; box-shadow: 0 0 0 7px #34261d; }
-.ds-hero__dialog { position: fixed; inset: 0; margin: auto; width: min(90vw, 440px); max-height: 90svh; padding: 24px; border: 1px solid #ffffff80; border-radius: 24px; color: #fffaf6; background: #2f231bf5; backdrop-filter: blur(20px); }
-.ds-hero__dialog::backdrop { background: #19130f8c; backdrop-filter: blur(5px); }
-.ds-hero__dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 20px; font-size: 1.125rem; }
-.ds-hero__dialog-close { width: 44px; height: 44px; border: 1px solid #ffffff70; border-radius: 50%; background: #ffffff18; display: grid; place-items: center; }
-.ds-hero__dialog nav { display: grid; gap: 10px; }
-.ds-hero__dialog nav a { display: flex; align-items: center; min-height: 48px; padding: 12px 14px; border: 1px solid #ffffff40; border-radius: 12px; color: inherit; text-decoration: none; }
-.ds-hero__dialog :is(a,button):focus-visible { outline: 3px solid white; outline-offset: 3px; }
+
+/* Menus mobiles du studio, du portfolio et de la mise en relation. */
+dialog:is(#ds-hero-menu, #pf-menu) {
+  --rim: #f1d1abcc;
+  --glint: inset 0 1px 1.5px #ffe6c773;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(440px, 90vw);
+  max-width: none;
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(18px, 5.6vw, 26px);
+  border-radius: 28px;
+  border: 1px solid var(--rim);
+  background: linear-gradient(140deg, #6c4a34, #352318);
+  box-shadow: var(--glint), inset 0 -1px 1px #ffcf9629, 0 16px 50px #21130840;
+  color: #fffaf5;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+dialog:is(#ds-hero-menu, #pf-menu)::backdrop {
+  background: #23170f54;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  dialog:is(#ds-hero-menu, #pf-menu) {
+    background:
+      radial-gradient(ellipse at 0% 0%, #ffdfb71f, transparent 56%),
+      linear-gradient(135deg, #5d3c24ad, #311d11bc);
+    -webkit-backdrop-filter: blur(20px) saturate(135%);
+    backdrop-filter: blur(20px) saturate(135%);
+  }
+}
+dialog:is(#ds-hero-menu, #pf-menu) > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 18px;
+  font-size: 1.15rem;
+  line-height: 1.22;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+dialog:is(#ds-hero-menu, #pf-menu) nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  gap: 10px;
+}
+dialog:is(#ds-hero-menu, #pf-menu) :is(nav a, button) {
+  border-radius: 999px;
+  border: 1px solid var(--rim);
+  background: linear-gradient(120deg, #a56c4440, #4d2f1e4d);
+  box-shadow: var(--glint), 0 4px 10px #25170e1c;
+  text-decoration: none;
+  color: #fff;
+}
+dialog:is(#ds-hero-menu, #pf-menu) nav a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 11px 19px;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+dialog:is(#ds-hero-menu, #pf-menu) button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  min-block-size: 44px;
+  padding: 0;
+}
+dialog:is(#ds-hero-menu, #pf-menu) button svg {
+  width: 20px;
+  height: 20px;
+  transform: none;
+}
+dialog:is(#ds-hero-menu, #pf-menu) :is(nav a, button):is(:hover, :focus-visible, :active) {
+  border-color: #ffe4c5;
+  background-color: #fff3e21f;
+  box-shadow: inset 0 1px 2px #fff3df99, 0 4px 12px #25170e26;
+}
+dialog:is(#ds-hero-menu, #pf-menu) :is(a, button):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+@media (max-height: 550px) {
+  dialog:is(#ds-hero-menu, #pf-menu) {
+    padding-block: 14px;
+  }
+  dialog:is(#ds-hero-menu, #pf-menu) > div { margin-bottom: 10px; }
+  dialog:is(#ds-hero-menu, #pf-menu) nav { gap: 6px; }
+  dialog:is(#ds-hero-menu, #pf-menu) nav a { min-height: 44px; padding-block: 8px; }
+}
+
 
 
 .ds-hero__desktop-nav, .hero-intro-short { display: none; }

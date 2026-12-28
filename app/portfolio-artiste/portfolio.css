@@ -76,12 +76,6 @@
 .portfolio-page .pf-desktop-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .portfolio-page .pf-header-contact { font-size: .9375rem; }
 .portfolio-page .pf-menu-toggle { display: none; }
-.portfolio-page .pf-menu { position: fixed; inset: 0; margin: auto; width: min(440px,calc(100% - 40px)); max-height: 90svh; border: 1px solid #e4dcd5; border-radius: 24px; padding: 24px; background: var(--pf-bg); color: var(--pf-text); }
-.portfolio-page .pf-menu::backdrop { background: #211d1a59; backdrop-filter: blur(5px); }
-.portfolio-page .pf-menu-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
-.portfolio-page .pf-menu-heading button { padding: 12px; flex: none; }
-.portfolio-page .pf-menu nav { display: grid; gap: 8px; }
-.portfolio-page .pf-menu nav a { display: flex; align-items: center; min-height: 48px; border-bottom: 1px solid #e4dcd5; padding-block: 12px; text-decoration: none; }
 .portfolio-page .pf-hero { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0,1.05fr); align-items: center; gap: 24px; padding-block: clamp(48px,6vw,88px) 48px; }
 .portfolio-page .pf-hero-copy { min-width: 0; }
 .portfolio-page .pf-hero .pf-lead { max-width: 43ch; }

@@ -984,42 +984,6 @@
   align-items: center;
   justify-content: center;
 }
-.ds-relation .pf-menu {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  background: var(--paper);
-  color: var(--ink);
-  width: min(440px, 92vw);
-  max-height: 90dvh;
-  border-radius: 22px;
-  padding: 20px;
-}
-.ds-relation .pf-menu::backdrop {
-  background: #211d1a59;
-  backdrop-filter: blur(5px);
-}
-.ds-relation .pf-menu-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-.ds-relation .pf-menu-heading button {
-  display: grid;
-  place-items: center;
-  min-width: 44px;
-  height: 44px;
-}
-.ds-relation .pf-menu nav {
-  display: grid;
-  gap: 0;
-  margin-top: 12px;
-}
-.ds-relation .pf-menu nav a {
-  min-height: 48px;
-  border-bottom: 1px solid var(--line);
-}
 .ds-relation .switch button {
   min-width: 44px;
 }
