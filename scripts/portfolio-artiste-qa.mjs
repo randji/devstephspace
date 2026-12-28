@@ -75,7 +75,7 @@ try {
     if (width === 320) await page.screenshot({ path: `${output}/texte-200-320.png`, fullPage: true });
     await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
   }
-  await check('H1 unique, métadonnées et français', await page.evaluate(() => document.querySelectorAll('h1').length === 1 && document.documentElement.lang === 'fr' && document.title === 'Portfolio artiste : votre site sur mesure | DS Studio' && document.querySelector('meta[name="description"]').content.includes('790 €')));
+  await check('H1 unique, métadonnées et français', await page.evaluate(() => document.querySelectorAll('h1').length === 1 && document.documentElement.lang === 'fr' && document.title === 'Portfolio artiste : votre site sur mesure | DS Studio Web' && document.querySelector('meta[name="description"]').content.includes('790 €')));
   await check('Toutes les ancres locales existent', await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].every(a => document.getElementById(a.hash.slice(1)))));
   await check('Image de démo liée, aucun faux lecteur', await page.evaluate(() => !!document.querySelector('.pf-demo-visual[href="https://portfolioartist-eosin.vercel.app/"]') && !document.querySelector('video,iframe,[aria-label*="lecture"]')));
   await check('Tous les CTA démo utilisent la destination vérifiée', await page.locator('a[href="https://portfolioartist-eosin.vercel.app/"]').count() === 3);

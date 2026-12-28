@@ -12,12 +12,14 @@ import { Footer } from "@/components/layout/footer";
 import "./portfolio.css";
 
 const canonical = "/portfolio-artiste";
+const title = `${content.seo.title} | ${studio.brand.name}`;
 export const metadata: Metadata = {
-  title: content.seo.title,
+  title,
   description: content.seo.description,
   alternates: { canonical },
   openGraph: {
-    title: content.seo.title,
+    siteName: studio.brand.name,
+    title,
     description: content.seo.description,
     type: "website",
     locale: "fr_FR",

@@ -3,10 +3,12 @@ import Link from "next/link";
 import { studio } from "@/app/config/studio";
 import { publicContactConfiguration } from "@/lib/contact/server.mjs";
 import { publicConfig } from "@/app/config/public";
+const title = `Mentions légales — ${publicConfig.brand}`;
 export const metadata: Metadata = {
-  title: "Mentions légales — DS Studio",
+  title,
   openGraph: {
-    title: "Mentions légales — DS Studio",
+    siteName: publicConfig.brand,
+    title,
     url: "/mentions-legales",
     images: ["/studio/demo/desktop.webp"],
   },

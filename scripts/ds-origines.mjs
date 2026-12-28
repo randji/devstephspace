@@ -28,7 +28,7 @@ try {
         new URL(meta.canonical).href === origin + path &&
           new URL(meta.og).href === origin + path &&
           meta.img.startsWith(origin + "/") &&
-          meta.title.includes("DS Studio") &&
+          meta.title.includes("DS Studio Web") &&
           !meta.unconfirmed &&
           !!meta.header === preview &&
           !!meta.robots === preview,

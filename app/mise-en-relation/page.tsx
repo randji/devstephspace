@@ -12,9 +12,9 @@ import { ContactAddress } from "./contact-address";
 import "../studio-rhythm.css";
 import "./offre.css";
 
-const title = "Application de mise en relation personnalisée | DS Studio";
+const title = `Application de mise en relation personnalisée | ${publicConfig.brand}`;
 const description =
-  "Centralisez les demandes, attribuez les prestations et facilitez les échanges avec votre réseau. Testez la démo Taxi Entre Nous et découvrez les tarifs DS Studio.";
+  `Centralisez les demandes, attribuez les prestations et facilitez les échanges avec votre réseau. Testez la démo Taxi Entre Nous et découvrez les tarifs ${publicConfig.brand}.`;
 const url = publicConfig.studioOrigin + "/mise-en-relation";
 export const metadata: Metadata = {
   title,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
         url: "/ds-relation/connexion.webp",
         width: 1199,
         height: 1312,
-        alt: "Application de mise en relation DS Studio",
+        alt: `Application de mise en relation ${publicConfig.brand}`,
       },
     ],
   },

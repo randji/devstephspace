@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import { BRAND } from "@/lib/parcours.mjs";
 import { mountParcours } from "./studio-parcours.js";
 import "./studio-stephane.css";
 
@@ -41,7 +42,7 @@ export default function StudioStephane() {
     <section ref={root} className="ds-bio" id="stephane" tabIndex={-1} aria-labelledby="ds-bio-title">
       <header>
         <h2 id="ds-bio-title">
-          Derrière DS Studio,{" "}
+          Derrière {BRAND},{" "}
           <span>
             il y a{" "}
             <em>
@@ -119,7 +120,7 @@ export default function StudioStephane() {
           <br /> un même fil conducteur m’anime depuis toujours.
         </p>
         <p className="motto">Donner vie aux idées.</p>
-        <p className="byline">Stéphane, fondateur de DS Studio</p>
+        <p className="byline">Stéphane, fondateur de {BRAND}</p>
       </footer>
     </section>
   );

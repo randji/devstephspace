@@ -49,7 +49,7 @@ test("Le besoin de mise en relation est validé et conservé dans le brouillon",
   const request = { ...raw, context: "home", choice: needFromQuery("?besoin=relation") };
   assert.deepEqual(validateContact(request).errors, {});
   const draft = new URL(prepareMailto("contact@dsstudioweb.fr", request));
-  assert.equal(draft.searchParams.get("subject"), "DS Studio — Application de mise en relation");
+  assert.equal(draft.searchParams.get("subject"), "DS Studio Web — Application de mise en relation");
   assert.match(draft.searchParams.get("body"), /Besoin : Application de mise en relation/);
 });
 test("Catalogue et anciens paramètres", () => {
@@ -148,6 +148,8 @@ test("Adaptateur avec fetch injecté sans réseau, tarif du serveur, réponse et
     assert.deepEqual(body.to, [server.to]);
     assert.equal(body.from, server.from);
     assert.equal(body.reply_to, raw.email);
+    assert.match(body.subject, /^DS Studio Web — /);
+    assert.match(body.text, /^DS Studio Web — Demande de projet/);
     assert.match(body.text, /300 €/);
     assert.equal(params.headers["Idempotency-Key"], "ds-studio/" + raw.requestId);
     return Response.json({ id: "simulé" });

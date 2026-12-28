@@ -8,7 +8,7 @@ export const metadata = {
   alternates: { canonical: publicConfig.studioOrigin + "/" },
   openGraph: {
     siteName: publicConfig.brand,
-    title: "DS Studio — Sites et applications sur mesure",
+    title: `${publicConfig.brand} — Sites et applications sur mesure`,
     images: ["/studio/demo/desktop.webp"],
     url: publicConfig.studioOrigin + "/",
   },

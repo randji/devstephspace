@@ -49,7 +49,7 @@
   outline-offset: 3px;
 }
 #stephane.ds-bio h2 {
-  font-size: clamp(1.82rem, 7.98vw, 3.35rem);
+  font-size: clamp(1.55rem, 7.98vw, 3.35rem);
   line-height: 1.13;
   letter-spacing: -0.04em;
 }
@@ -501,6 +501,8 @@
   }
 }
 @media (max-width: 355px) {
+  #stephane.ds-bio .byline:before,
+  #stephane.ds-bio .byline:after,
   #stephane.ds-bio .break {
     display: none;
   }

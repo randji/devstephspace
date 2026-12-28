@@ -126,7 +126,7 @@ async function run(width, height) {
     await p.waitForURL(base + "/mise-en-relation");
     await loc(".heroimg").evaluate((img) => img.decode());
     await p.evaluate(() => document.fonts.ready);
-    assert.equal(await p.title(), "Application de mise en relation personnalisée | DS Studio");
+    assert.equal(await p.title(), "Application de mise en relation personnalisée | DS Studio Web");
     assert.equal(await loc("h1").count(), 1);
     assert.equal(await loc('meta[property="og:title"]').getAttribute("content"), await p.title());
     await checkLayout(p, ".ds-relation");

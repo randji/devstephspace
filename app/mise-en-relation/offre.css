@@ -750,7 +750,8 @@
     flex: none;
   }
   .ds-relation .brand {
-    font-size: 1.17rem;
+    flex: none;
+    font-size: clamp(0.875rem, 8vw - 0.75rem, 1.17rem);
     gap: 6px;
     white-space: nowrap;
   }
@@ -842,9 +843,6 @@
   .ds-relation .hint span {
     display: block;
   }
-  .ds-relation .brand {
-    font-size: 1rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -904,7 +902,7 @@
   }
 }
 
-@media (max-width: 449px) {
+@media (max-width: 485px) {
   .ds-relation .small span:first-child {
     display: none;
   }
@@ -1046,13 +1044,16 @@
     gap: 6px;
   }
   .ds-relation .pf-menu-toggle {
+    flex: none;
     margin-right: -6px;
   }
 }
-@media (max-width: 355px) {
+@media (max-width: 375px) {
   .ds-relation .top .ds-amber {
     padding-inline: 10px;
   }
+}
+@media (max-width: 355px) {
   .ds-relation .story .ds-amber {
     padding-inline: 15px;
   }
