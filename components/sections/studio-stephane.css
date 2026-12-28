@@ -135,12 +135,17 @@
   display: grid;
   place-items: center;
   z-index: 1;
-  border: 1.5px solid #fffdf9;
-  background: linear-gradient(140deg, rgba(255, 253, 249, 0.98), rgba(243, 236, 227, 0.94));
+  border: 1.5px solid #fff1dfb3;
+  background: var(--ds-brown);
+  background:
+    linear-gradient(145deg, #fff4e647, transparent 46%, #2c130733),
+    color-mix(in srgb, var(--ds-brown) 82%, transparent);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   box-shadow:
-    inset 0 2px 3px #ffffffed,
-    inset 0 -3px 12px #7345220b,
-    0 6px 21px #40231321;
+    inset 0 2px 3px #ffffff80,
+    inset 0 -3px 12px #37190340,
+    0 6px 21px #40231330;
 }
 #stephane.ds-bio .seal img {
   display: block;
@@ -148,6 +153,7 @@
   width: 60%;
   height: 60%;
   object-fit: contain;
+  filter: brightness(0) invert(1);
   pointer-events: none;
   user-select: none;
   transform: translateY(-5%) scale(0.78);
