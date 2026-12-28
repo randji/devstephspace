@@ -165,21 +165,43 @@
   opacity: 0;
 }
 @media (prefers-reduced-motion: no-preference) {
+  #stephane.ds-bio [data-near][data-mode="rest"]:not(.moving) .veil::before,
   #stephane.ds-bio [data-near][data-mode="rest"]:not(.moving) .veil::after {
     content: "";
     position: absolute;
-    inset: 0 43%;
-    background: linear-gradient(90deg, transparent, #fff8eb4d 70%, #fff8eb2e);
-    animation: ds-bio-shine 3.6s linear 0.3s infinite both;
+    inset: 0;
+    border-radius: 50%;
+    animation: ds-bio-gold-ring 3.6s linear 0.3s infinite both;
+  }
+  #stephane.ds-bio .veil::before {
+    background: radial-gradient(ellipse 14% 7% at 50% 1%, #fffee8e6, #ffce7540 42%, transparent);
+  }
+  #stephane.ds-bio .veil::after {
+    background: conic-gradient(
+      transparent 241deg,
+      #ffb84f2e 268deg,
+      #ffcd77b8 306deg,
+      #fff1bc 332deg,
+      #fff 343deg,
+      #ffce8066 351deg,
+      transparent
+    );
+    mask-image: radial-gradient(closest-side, transparent 85%, #0002 91%, #0007 95%, black 98%);
   }
 }
-@keyframes ds-bio-shine {
+@keyframes ds-bio-gold-ring {
   from {
-    transform: translateX(-500%) skewX(-18deg);
+    opacity: 0;
+    transform: rotate(-60deg);
   }
-  28%,
+  5%,
+  35% {
+    opacity: 1;
+  }
+  40%,
   to {
-    transform: translateX(500%) skewX(-18deg);
+    opacity: 0;
+    transform: rotate(300deg);
   }
 }
 #stephane.ds-bio [data-mode="rest"] .seal {
