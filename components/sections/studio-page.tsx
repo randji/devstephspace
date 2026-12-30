@@ -6,6 +6,7 @@ import { ContactFormSection } from "@/components/forms/contact-form-section";
 import { ContactLink } from "@/components/contact/contact-link";
 import { ServicesCarousel } from "./services-carousel";
 import { ProfileLink } from "./profile-link";
+import { LoiziirProject } from "./loiziir-project";
 import { DevicePreview } from "./device-preview";
 import { DemoButton, TaxiDemoProvider } from "@/components/relation/taxi-demo";
 import { RelationImage, StartingPrice } from "@/components/relation/presentation";
@@ -103,6 +104,7 @@ export function StudioPage() {
               </div>
             </div>
           </article>
+          <LoiziirProject project={studio.projects.items[2]} />
         </div>
         <div className="project-bridge"><p className="solutions-context" id="exemples-solutions">
           Ces prototypes illustrent des outils à adapter à votre activité, y compris pour une association.

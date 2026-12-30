@@ -1,0 +1,72 @@
+#loiziir h3, #loiziir .project-copy > p:first-of-type { text-wrap: balance; }
+
+.loiziir-phones {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+  padding: 5% 0 7%;
+  background: radial-gradient(ellipse, #bce6ed 0%, transparent 70%);
+}
+
+.loiziir-phones button {
+  width: 40%;
+  max-width: 250px;
+  overflow: hidden;
+  border: clamp(4px, .55vw, 8px) solid #242220;
+  border-radius: 14% / 7%;
+  box-shadow: 0 12px 24px #192c3826;
+  transform: rotate(-4deg) translateY(-2%);
+  cursor: zoom-in;
+}
+
+.loiziir-phones button + button {
+  transform: rotate(4deg) translateY(2%);
+}
+
+html:has(.loiziir-gallery[open]) { overflow: hidden; }
+
+[data-studio] .project-card > dialog.loiziir-gallery {
+  margin: auto;
+  width: min(94vw, 390px);
+  max-width: none;
+  max-height: 96dvh;
+  overscroll-behavior: contain;
+  border: 0;
+  padding: 0;
+  border-radius: 20px;
+  background: white;
+  color: var(--ds-brown);
+}
+
+.loiziir-gallery::backdrop { background: #152637bf; }
+
+.loiziir-gallery img {
+  width: 100%;
+  max-height: max(360px, calc(96dvh - 60px));
+  object-fit: contain;
+}
+
+.loiziir-controls {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  background: var(--ds-page-bg);
+}
+
+.loiziir-controls button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  border-radius: 22px;
+  padding: 4px 10px;
+  font-weight: 700;
+}
+
+.loiziir-controls button[aria-pressed="true"] { background: var(--ds-brown); color: white; }
+.loiziir-controls button:focus-visible { outline-offset: 1px; }
