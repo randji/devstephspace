@@ -12,6 +12,7 @@ import {
 } from "../lib/parcours.mjs";
 import {
   contactConfiguration,
+  publicContactConfiguration,
   validateContact,
   createContactService,
   resendTransport,
@@ -167,4 +168,20 @@ test("Brouillon réservé à une boîte explicitement configurée, sans appel ex
   assert.equal(mailto.pathname, "test@studio.example");
   assert.equal(mailto.searchParams.get("body"), draftMessage(raw));
   assert.ok(mailto.searchParams.get("subject").includes("300 €"));
+});
+
+test("Le rendu Docker se compile sans secret, le serveur live les exige", () => {
+  const env = {
+    NODE_ENV: "production",
+    DS_DEPLOYMENT: "production",
+    NEXT_PUBLIC_STUDIO_ORIGIN: origin,
+    CONTACT_MODE: "live",
+  };
+  assert.deepEqual(publicContactConfiguration(env), { mode: "live", email: "" });
+  assert.throws(() => contactConfiguration(env), /CONTACT_PROVIDER_KEY/);
+  const credentials = { CONTACT_FROM: "from@example.org", CONTACT_TO: "to@example.org", CONTACT_PROVIDER_KEY: "test" };
+  assert.equal(contactConfiguration({ ...env, ...credentials }).origin, origin);
+  assert.throws(() => publicContactConfiguration({ ...env, DS_DEPLOYMENT: "preview" }));
+  assert.throws(() => contactConfiguration({ ...env, ...credentials, DS_DEPLOYMENT: "preview" }));
+  assert.throws(() => publicContactConfiguration({ ...env, DS_DEPLOYMENT: undefined }));
 });

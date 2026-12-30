@@ -40,7 +40,11 @@ export default function LegalPage() {
       )}
       <h2>Hébergement</h2>
       <p>
-        Vercel, Inc. — <a href="https://vercel.com">vercel.com</a>.
+        {process.env.DS_DEPLOYMENT ? (
+          process.env.DS_HOSTING_LABEL || "Environnement de préproduction de DS Studio Web."
+        ) : (
+          <>Vercel, Inc. — <a href="https://vercel.com">vercel.com</a>.</>
+        )}
       </p>
       <h2 id="donnees">Contact et données</h2>
       {config.mode === "live" ? (

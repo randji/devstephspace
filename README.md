@@ -2,6 +2,7 @@
 
 Le studio utilise Next.js 15, React 19, TypeScript, Tailwind 4 et les polices Lato locales. L’accueil, l’offre artiste et les mentions sont rendus à la compilation. Le contact utilise une route Node distincte. Garder un hébergement compatible avec cette route.
 
+- [Préparation du VPS, configuration Coolify et tests](docs/DEPLOIEMENT_COOLIFY.md)
 - [Hero ordinateur et rythme Référence — recette du 15 décembre 2026](docs/ds-studio-v2-20261215/BILAN.md)
 - [Galerie de contrôle et vidéos comparatives](docs/ds-studio-v2-20261215/GALERIE.html)
 - [Bilan et limites de la recette précédente, du 13 décembre 2026](docs/ds-studio-20261213/BILAN.md)

@@ -52,3 +52,6 @@ next-env.d.ts
 /DS_Studio_Mise_en_relation_NextJS*/
 /DS_Studio_Mise_en_relation_NextJS*.zip
 NOTE_TARIFAIRE_PRIVEE.md
+
+# Réglages publics générés à la compilation Docker
+/studio-build.json
