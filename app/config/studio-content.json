@@ -9,25 +9,25 @@
     {
       "id": "artiste",
       "title": "Artiste",
-      "description": "Présentez vos créations et votre univers.",
+      "description": "Partager mon portfolio",
       "image": "/studio/images/public-artiste.webp",
-      "imagePosition": "50% 12%",
+      "imagePosition": "50% 1%",
       "interactive": true
     },
     {
       "id": "association",
       "title": "Association",
-      "description": "Faites connaître vos actions et rassemblez.",
+      "description": "Faciliter les inscriptions",
       "image": "/studio/images/public-association.webp",
-      "imagePosition": "50% 20%",
+      "imagePosition": "50% 9%",
       "interactive": true
     },
     {
       "id": "independant",
       "title": "Indépendant",
-      "description": "Valorisez votre activité et votre savoir-faire.",
+      "description": "Recevoir des demandes de devis",
       "image": "/studio/images/public-independant.webp",
-      "imagePosition": "50% 12%",
+      "imagePosition": "50% 1%",
       "interactive": true
     }
   ],
@@ -38,59 +38,58 @@
     "items": [
       {
         "id": "site",
-        "title": "Votre site internet",
-        "description": "Attirez de nouveaux clients avec un site qui présente votre savoir-faire.",
+        "title": "Site internet",
+        "description": "Montrez vos réalisations et recevez des demandes de devis.",
         "icon": "/studio/services-bvo-v3/icon-site-bleu.webp",
         "iconVariant320": "/studio/services-bvo-v3/icon-site-bleu-320.webp",
         "iconVariant640": "/studio/services-bvo-v3/icon-site-bleu-640.webp",
         "href": "#contact-form",
         "contactNeed": "Site internet",
-        "cta": "Créer mon site"
+        "cta": "Parler de mon site"
       },
       {
         "id": "application",
-        "title": "Votre application sur mesure",
-        "description": "Simplifiez vos réservations, vos échanges et votre gestion quotidienne.",
+        "title": "Application sur mesure",
+        "description": "Gérez vos réservations ou les inscriptions à vos ateliers.",
         "icon": "/studio/services-bvo-v3/icon-application-violet.webp",
         "iconVariant320": "/studio/services-bvo-v3/icon-application-violet-320.webp",
         "iconVariant640": "/studio/services-bvo-v3/icon-application-violet-640.webp",
         "href": "#contact-form",
         "contactNeed": "Application sur mesure",
-        "cta": "Créer mon application"
+        "cta": "Parler de mon application"
       },
       {
         "id": "solutions",
-        "title": "Les solutions du studio",
-        "description": "Découvrez des outils à personnaliser pour votre activité.",
+        "title": "Mise en relation",
+        "description": "Transmettez les demandes de vos clients aux prestataires disponibles.",
         "icon": "/studio/services-bvo-v3/icon-solutions-orange.webp",
         "iconVariant320": "/studio/services-bvo-v3/icon-solutions-orange-320.webp",
         "iconVariant640": "/studio/services-bvo-v3/icon-solutions-orange-640.webp",
-        "href": "#projets",
-        "contactNeed": "Solution du studio",
-        "cta": "Découvrir les solutions"
+        "href": "/mise-en-relation",
+        "contactNeed": "Application de mise en relation",
+        "cta": "Découvrir l’offre"
       }
     ]
   },
   "projects": {
-    "title": "Du concret, à découvrir.",
+    "title": "Trois projets à explorer",
     "showAllLink": false,
     "items": [
       {
         "id": "portfolio-artiste",
         "title": "Portfolio artiste",
-        "description": "Réunissez vos vidéos, vos créations et vos coordonnées professionnelles dans un site à votre image."
+        "description": "Un seul lien pour envoyer vos vidéos, vos projets et vos coordonnées à un programmateur."
       },
       {
         "id": "mise-en-relation",
-        "title": "Application de mise en relation",
-        "question": "Vous proposez un service de transport, de garde d’enfants ou de ménage ?",
-        "description": "Je crée votre application pour recevoir les demandes, trouver un prestataire disponible et faciliter les échanges avec vos clients."
+        "title": "Mise en relation",
+        "description": "Un client envoie une demande. Un prestataire accepte et la discussion commence. Essayez le parcours avec une course en taxi."
       },
       {
         "id": "loiziir",
-        "title": "Loiziir, les sorties en famille à Paris",
+        "title": "Loiziir",
         "question": "« Que faire ce week-end à Paris avec des enfants de 6 et 9 ans ? »",
-        "description": "J’ai conçu Loiziir pour que les parents puissent chercher une sortie avec leurs propres mots. Ils peuvent ensuite choisir un arrondissement, afficher uniquement les activités gratuites et enregistrer leurs coups de cœur."
+        "description": "À Paris, les parents peuvent décrire leur sortie idéale, filtrer les activités gratuites par arrondissement et garder leurs coups de cœur."
       }
     ]
   },

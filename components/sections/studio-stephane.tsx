@@ -60,15 +60,15 @@ export default function StudioStephane() {
           </span>
         </h2>
         <p>
-          Je crée des sites et des applications.
-          <br /> Ma façon de les concevoir, je la
-          <br className="break" /> dois autant à la scène qu’à l’atelier.
+          J’ai été danseur professionnel de hip-hop, puis menuisier agenceur.
+          Aujourd’hui, je crée des sites et des applications.
         </p>
       </header>
       <section className="journey" aria-label="Mon parcours">
         <div className="stage" data-mode="rest">
           <button
             className="seal"
+            id="ds-bio-toggle"
             type="button"
             aria-label="Découvrir mon parcours"
             aria-expanded="false"
@@ -76,6 +76,7 @@ export default function StudioStephane() {
           >
             <Image src="/logoDSteph.png" width={337} height={353} alt="" draggable={false} unoptimized />
           </button>
+          <label className="journey-hint" htmlFor="ds-bio-toggle">Découvrir mon parcours</label>
           <div className="seal veil" aria-hidden="true">
             <Image src="/logoDSteph.png" width={337} height={353} alt="" draggable={false} unoptimized />
           </div>

@@ -4,7 +4,6 @@ import { ArrowRight, CalendarDays, CarFront, ChevronDown, Flag, MapPin, X } from
 import Image from "next/image";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import "./amber.css";
 import "./taxi-demo.css";
 
 const cars = [
@@ -55,16 +54,16 @@ export function TaxiDemoProvider({ children }: { children: ReactNode }) {
   );
 }
 
-export function DemoButton({ children = "Tester la démo" }: { children?: ReactNode }) {
+export function DemoButton() {
   const { open } = useDemo();
   return (
     <button
       type="button"
-      className="ds-amber"
+      className="ds-action"
       aria-haspopup="dialog"
       onClick={(event) => open(event.currentTarget)}
     >
-      {children}
+      Tester la démo taxi
     </button>
   );
 }

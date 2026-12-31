@@ -2,13 +2,25 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import Image from "next/image";
-import { Pause, Play } from "lucide-react";
+import Link from "next/link";
 import { studio } from "@/app/config/studio";
 import { ContactLink } from "@/components/contact/contact-link";
-import {SERVICE_REST_MS,SERVICE_TRANSITION_MS} from '@/app/config/motion';
+import { SERVICE_TRANSITION_MS } from "@/app/config/motion";
 
 const services = studio.services.items;
-const labels = ["Site internet", "Application", "Solutions"];
+const labels = ["Site", "Application", "Mise en relation"];
+const profiles = {
+  association: {
+    index: 1, title: "Inscrire un adhérent à un atelier",
+    example: "Un parent choisit l’atelier de danse du mercredi et laisse ses coordonnées. Votre équipe retrouve la liste des inscrits et les places restantes.",
+    cta: "Parler de mes inscriptions",
+  },
+  independant: {
+    index: 0, title: "Recevoir une demande de devis",
+    example: "Un client découvre vos bibliothèques sur mesure. Il vous indique les dimensions de son salon et la finition souhaitée pour obtenir un devis.",
+    cta: "Parler de mon site",
+  },
+} as const;
 const cycle = (index: number) => (index + services.length) % services.length;
 type Direction = 1 | -1;
 const position = (index: number, active: number) => index === active ? 0 : cycle(index - active) === 1 ? 1 : -1;
@@ -40,7 +52,6 @@ function exchangeFrames(from: number, to: number) {
 }
 
 export function ServicesCarousel() {
-  const root = useRef<HTMLDivElement>(null);
   const cards = useRef<(HTMLElement | null)[]>([]);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const pointer = useRef<{ id: number; x: number; y: number; horizontal: boolean } | null>(null);
@@ -56,14 +67,9 @@ export function ServicesCarousel() {
   const [enhanced, setEnhanced] = useState(false);
   const [height, setHeight] = useState(460);
   const [reduced, setReduced] = useState(true);
-  const [visible, setVisible] = useState(false);
-  const [hidden, setHidden] = useState(false);
-  const [hovered, setHovered] = useState(false);
-  const [focused, setFocused] = useState(false);
-  const [manipulating, setManipulating] = useState(false);
-  const [paused, setPaused] = useState(false);
   const [interaction, setInteraction] = useState(0);
-  const [profile,setProfile]=useState('');
+  const [profile, setProfile] = useState<keyof typeof profiles | null>(null);
+  const scenario = profile && profiles[profile];
 
   const step = useCallback((direction: Direction) => {
     queue.current.push(direction);
@@ -72,7 +78,7 @@ export function ServicesCarousel() {
   }, []);
 
   const select = useCallback((index: number, focus = false) => {
-    setPaused(true);
+
     const next = cycle(index);
     const distance = cycle(next - destination.current);
     if (distance) step(distance === 1 ? 1 : -1);
@@ -80,23 +86,40 @@ export function ServicesCarousel() {
     if (focus) tabs.current[next]?.focus({ preventScroll: true });
   }, [step]);
 
-  useEffect(()=>{
-    const sync=()=>{const values=new URLSearchParams(location.search).getAll('profil');const value=values.length===1&&['association','independant'].includes(values[0])?values[0]:'';setProfile(value);if(value)select(value==='association'?2:0);};
-    sync();addEventListener('studio-profile',sync);addEventListener('popstate',sync);
-    return()=>{removeEventListener('studio-profile',sync);removeEventListener('popstate',sync);};
-  },[select]);
+  useEffect(() => {
+    const sync = () => {
+      const values = new URLSearchParams(location.search).getAll("profil");
+      const value = values.length === 1 ? values[0] : null;
+      const selected = value === "association" || value === "independant" ? value : null;
+      setProfile(selected);
+      if (selected) select(profiles[selected].index);
+    };
+    sync();
+    window.addEventListener("studio-profile", sync);
+    window.addEventListener("popstate", sync);
+    return () => {
+      window.removeEventListener("studio-profile", sync);
+      window.removeEventListener("popstate", sync);
+    };
+  }, [select]);
 
   useEffect(() => {
-    const element = root.current!;
+    const narrow = window.matchMedia("(max-width: 900px)");
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const onMotion = () => setReduced(motion.matches);
-    const onVisibility = () => setHidden(document.hidden);
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry.intersectionRatio >= .25), { threshold: 0.25 });
-    onMotion(); onVisibility(); setEnhanced(true);
-    observer.observe(element);
-    motion.addEventListener("change", onMotion);
-    document.addEventListener("visibilitychange", onVisibility);
-    return () => { observer.disconnect(); motion.removeEventListener("change", onMotion); document.removeEventListener("visibilitychange", onVisibility); };
+    const sync = () => {
+      setReduced(motion.matches);
+      setEnhanced(narrow.matches);
+      if (!narrow.matches || motion.matches) {
+        animations.current.forEach(animation => animation.finish());
+      }
+    };
+    sync();
+    narrow.addEventListener("change", sync);
+    motion.addEventListener("change", sync);
+    return () => {
+      narrow.removeEventListener("change", sync);
+      motion.removeEventListener("change", sync);
+    };
   }, []);
 
   useLayoutEffect(() => {
@@ -115,7 +138,12 @@ export function ServicesCarousel() {
       animations.current = [];
       completed.current = false;
     }
-    if (!enhanced || running.current || !queue.current.length) return;
+    if (running.current || !queue.current.length) return;
+    if (!enhanced) {
+      queue.current = [];
+      setActive(destination.current);
+      return;
+    }
     const direction = queue.current.shift()!;
     const next = cycle(active + direction);
     if (reduced) { setActive(next); return; }
@@ -143,18 +171,7 @@ export function ServicesCarousel() {
     }).catch(() => { /* Annulation uniquement au démontage. */ });
   }, [active, enhanced, interaction, reduced]);
 
-  useEffect(() => {
-    if (reduced) animations.current.forEach((animation) => { if (animation.playState !== "finished") animation.finish(); });
-  }, [reduced]);
-
   useEffect(() => () => { animations.current.forEach((animation) => animation.cancel()); }, []);
-
-  useEffect(() => {
-    if (!enhanced || reduced || moving || !visible || hidden || hovered || focused || manipulating || paused) return;
-    // Un seul délai, nettoyé à chaque pause, interaction ou changement de carte.
-    const timer = window.setTimeout(() => step(1), SERVICE_REST_MS);
-    return () => window.clearTimeout(timer);
-  }, [active, enhanced, reduced, moving, visible, hidden, hovered, focused, manipulating, paused, interaction, step]);
 
   function keyboard(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     const next = event.key === "ArrowRight" ? index + 1 : event.key === "ArrowLeft" ? index - 1 : event.key === "Home" ? 0 : event.key === "End" ? services.length - 1 : null;
@@ -167,29 +184,32 @@ export function ServicesCarousel() {
     const dx = event.clientX - start.x, dy = event.clientY - start.y;
     if (!cancelled && start.horizontal && Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
       suppressClickUntil.current = performance.now() + 450;
-      setPaused(true);
       step(dx < 0 ? 1 : -1);
     }
     pointer.current = null;
-    setManipulating(false);
-    setInteraction((value) => value + 1);
   }
 
-  return <div ref={root} className="service-carousel" data-enhanced={enhanced || undefined} data-active={services[active].id}
-    data-moving={moving || undefined}
-    data-rotating={enhanced && !reduced && visible && !hidden && !hovered && !focused && !manipulating && !paused}
-    role="region" aria-roledescription="carrousel" aria-label="Les services du studio"
-    onPointerEnter={(event) => { if (event.pointerType === "mouse") setHovered(true); }}
-    onPointerLeave={(event) => { if (event.pointerType === "mouse") setHovered(false); }}
-    onFocusCapture={(event) => {
-      const playback = event.target.classList.contains("service-playback");
-      setFocused(!playback);
-      if (!playback) setPaused(true);
-    }}
-    onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) { setFocused(false); setInteraction((value) => value + 1); } }}>
-    {profile&&<p className="service-profile" role="status">{profile==='association'?'Pour votre association : présentez vos actions et facilitez les inscriptions.':'Pour votre activité indépendante : montrez vos réalisations et recevez des demandes de devis.'}</p>}
+  return <div className="service-carousel" data-enhanced={enhanced || undefined} data-active={services[active].id}
+    data-moving={moving || undefined} role="region" aria-roledescription={enhanced ? "carrousel" : undefined}
+    aria-label="Les services du studio">
+    {scenario && <aside className="service-profile" aria-labelledby="scenario-title">
+      <div>
+        <span className="project-type">Exemple pour votre {profile === "association" ? "association" : "activité"}</span>
+        <h3 id="scenario-title">{scenario.title}</h3>
+        <p>{scenario.example}</p>
+      </div>
+      <ContactLink className="ds-action" need={services[scenario.index].contactNeed}>{scenario.cta}</ContactLink>
+    </aside>}
+    {enhanced && <div className="service-controls">
+      <div className="service-tabs" role="tablist" aria-label="Choisir un service">
+        {services.map((service, index) => <button key={service.id} ref={(element) => { tabs.current[index] = element; }}
+          id={`service-tab-${service.id}`} type="button" role="tab" aria-selected={active === index} aria-label={service.title}
+          aria-controls={`service-panel-${service.id}`} tabIndex={active === index ? 0 : -1}
+          onClick={() => select(index)} onKeyDown={(event) => keyboard(event, index)}>{labels[index]}</button>)}
+      </div>
+    </div>}
     <div className="service-viewport" onDragStart={(event) => event.preventDefault()}
-      onPointerDown={(event) => { if (event.button !== 0) return; pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY, horizontal: false }; setManipulating(true); }}
+      onPointerDown={(event) => { if (!enhanced || event.button !== 0) return; pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY, horizontal: false }; }}
       onPointerMove={(event) => { const start = pointer.current; if (!start || start.id !== event.pointerId) return;
         if (Math.abs(event.clientX - start.x) > 14 && Math.abs(event.clientX - start.x) > Math.abs(event.clientY - start.y) * 1.2) {
           start.horizontal = true; event.currentTarget.setPointerCapture(event.pointerId);
@@ -213,31 +233,14 @@ export function ServicesCarousel() {
               </picture>
             </div>
             <div className="ds-service-body"><h3 id={`service-title-${service.id}`}>{service.title}</h3><p>{service.description}</p>
-              {service.id==='solutions'?<a href={service.href} className="ds-service-cta"><span className="ds-service-cta-label">{service.cta}</span><span className="ds-service-cta-arrow" aria-hidden="true"><Image src="/studio/services-bvo-v3/button-triangle.svg" width={13} height={16} alt="" unoptimized/></span></a>:
-              <ContactLink need={service.contactNeed} className="ds-service-cta"><span className="ds-service-cta-label">{service.cta}</span>
-                <span className="ds-service-cta-arrow" aria-hidden="true"><Image src="/studio/services-bvo-v3/button-triangle.svg" width={13} height={16} alt="" unoptimized /></span>
-              </ContactLink>}
+              {service.id === "solutions"
+                ? <Link className="ds-action" href={service.href}>{service.cta}</Link>
+                : <ContactLink need={service.contactNeed} className="ds-action">{service.cta}</ContactLink>}
             </div>
           </div>
           {enhanced && !isActive && <button className="service-select" type="button" tabIndex={-1} onClick={() => select(index)} aria-label={`Afficher ${service.title}`} />}
         </article>;
       })}
     </div></div>
-    {enhanced && <div className="service-controls">
-      <div className="service-tabs" role="tablist" aria-label="Choisir un service">
-        {services.map((service, index) => <button key={service.id} ref={(element) => { tabs.current[index] = element; }}
-          id={`service-tab-${service.id}`} type="button" role="tab" aria-selected={active === index} aria-label={service.title}
-          aria-controls={`service-panel-${service.id}`} tabIndex={active === index ? 0 : -1}
-          onClick={() => select(index)} onKeyDown={(event) => keyboard(event, index)}>{labels[index]}</button>)}
-      </div>
-      {!reduced && <button type="button" className="service-playback"
-        aria-label={paused ? "Reprendre le défilement automatique" : "Mettre le défilement automatique en pause"}
-        onClick={() => {
-          if (paused) setHovered(false);
-          setPaused(!paused);
-        }}>
-        {paused ? <Play size={17} aria-hidden="true" /> : <Pause size={17} aria-hidden="true" />}
-      </button>}
-    </div>}
   </div>;
 }

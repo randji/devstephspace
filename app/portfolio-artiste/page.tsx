@@ -43,10 +43,10 @@ export default function PortfolioArtistePage() {
           <p className="pf-eyebrow">{content.hero.eyebrow}</p>
           <h1 id="pf-title">Votre talent mérite <span>{content.hero.accentText}</span></h1>
           <p className="pf-lead">{content.hero.description}</p>
-          <p className="pf-prices-intro">Présentation {offers.presentation.amount} € · Portfolio à partir de {offers.portfolio.amount} €</p>
+          <p className="pf-prices-intro">Présentation {offers.presentation.amount} € · Portfolio dès {offers.portfolio.amount} €</p>
           <div className="pf-actions">
-            <a className="pf-button" href={demoUrl}>{content.hero.primaryCta}<ArrowUpRight aria-hidden="true" /></a>
-            <a className="pf-button pf-button--secondary" href="#tarifs">{content.hero.secondaryCta}<ArrowUpRight aria-hidden="true" /></a>
+            <a className="ds-action" href={demoUrl} target="_blank" rel="noreferrer">{content.hero.primaryCta} <ArrowUpRight size={18} aria-hidden="true" /><span className="sr-only"> (nouvel onglet)</span></a>
+            <a className="ds-action ds-action--secondary" href="#tarifs">{content.hero.secondaryCta}</a>
           </div>
           <p className="pf-audience">Paiement unique pour la création. Hébergement et nom de domaine en supplément.</p>
         </div>
@@ -64,10 +64,10 @@ export default function PortfolioArtistePage() {
       </section>
       <section className="pf-container pf-section pf-demo" aria-labelledby="pf-demo-title">
         <figure>
-          <a className="pf-demo-visual" href={demoUrl} aria-label={content.demo.accessibleLinkName}>
+          <a className="pf-demo-visual" href={demoUrl} target="_blank" rel="noreferrer" aria-label={content.demo.accessibleLinkName}>
             <Image src={studio.portfolio.image} alt="Accueil du prototype de portfolio danse." width={1440} height={900}
               sizes="(max-width: 899px) calc(100vw - 40px), (max-width: 1299px) 50vw, 660px" />
-            <span className="pf-demo-label">Découvrir la démo <ArrowUpRight aria-hidden="true" /></span>
+            <span className="pf-demo-label">{content.demo.cta} <ArrowUpRight aria-hidden="true" /></span>
           </a>
           <figcaption>{content.hero.caption}</figcaption>
         </figure>
@@ -76,8 +76,8 @@ export default function PortfolioArtistePage() {
           <h2 id="pf-demo-title">{content.demo.title}</h2>
           <p className="pf-lead">{content.demo.description}</p>
           <p className="pf-scope">La démo montre plusieurs vidéos et des animations. La formule Présentation à {offers.presentation.amount} € inclut une vidéo. Le détail des galeries et animations de votre portfolio est précisé dans le devis.</p>
-          <div className="pf-actions"><a className="pf-button" href={demoUrl}>{content.demo.cta}<ArrowUpRight aria-hidden="true" /></a>
-          <a className="pf-button pf-button--secondary" href="#tarifs">Découvrir les tarifs</a></div>
+          <div className="pf-actions"><a className="ds-action" href={demoUrl} target="_blank" rel="noreferrer">{content.demo.cta} <ArrowUpRight size={18} aria-hidden="true" /><span className="sr-only"> (nouvel onglet)</span></a>
+          <a className="ds-action ds-action--secondary" href="#tarifs">{content.hero.secondaryCta}</a></div>
         </div>
       </section>
       <section id="votre-site" className="pf-container pf-section pf-method" tabIndex={-1} aria-labelledby="pf-method-title">
@@ -97,7 +97,7 @@ export default function PortfolioArtistePage() {
           <p className="pf-price">{offer.startingAt && <span className="pf-price-prefix">À partir de </span>}<strong>{offer.amount} €</strong></p>
           <p className="pf-payment">{offer.payment}</p>
           <ul>{offer.features.map(feature => <li key={feature}><Check aria-hidden="true" />{feature}</li>)}</ul>
-          <PortfolioOfferLink offer={offer.id}>{offer.cta}<ArrowUpRight aria-hidden="true" /></PortfolioOfferLink>
+          <PortfolioOfferLink offer={offer.id}>{offer.cta}</PortfolioOfferLink>
         </article>)}</div>
         <div className="pf-pricing-notes">{content.pricing.notes.map(note => <p key={note}>{note}</p>)}</div>
       </section>

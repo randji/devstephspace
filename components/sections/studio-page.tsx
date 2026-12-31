@@ -1,9 +1,9 @@
+import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { studio } from "@/app/config/studio";
 import { offers } from "@/lib/parcours.mjs";
 import { ContactFormSection } from "@/components/forms/contact-form-section";
-import { ContactLink } from "@/components/contact/contact-link";
 import { ServicesCarousel } from "./services-carousel";
 import { ProfileLink } from "./profile-link";
 import { LoiziirProject } from "./loiziir-project";
@@ -25,7 +25,7 @@ export function StudioPage() {
         aria-labelledby="audiences-title"
       >
         <h2 id="audiences-title" className="audience-heading">
-          Votre univers. Vos projets.
+          Que voulez-vous faire ?
         </h2>
         <div className="audience-grid">
           {audienceOrder.map((id) => {
@@ -37,11 +37,11 @@ export function StudioPage() {
                   alt=""
                   width={1122}
                   height={1402}
-                  sizes="(max-width:767px) 42vw, 350px"
+                  sizes="(max-width:767px) 105px, (max-width:1200px) 30vw, 370px"
                   style={{ objectPosition: audience.imagePosition }}
                 />
                 <div className="audience-copy">
-                  <h3>{audience.title}</h3>
+                  <h3>{audience.title}<ArrowRight size={20} aria-hidden="true" /></h3>
                   <p>{audience.description}</p>
                 </div>
               </>
@@ -57,6 +57,7 @@ export function StudioPage() {
             );
           })}
         </div>
+        <a className="audience-services" href="#studio">Voir tous les services <ArrowDown size={17} aria-hidden="true" /></a>
       </section>
       <section
         className="ds-container ds-section ds-reference-section projects-section"
@@ -65,26 +66,26 @@ export function StudioPage() {
         aria-labelledby="projects-title"
       >
         <p className="eyebrow projects-eyebrow">Les réalisations</p>
-        <h2 id="projects-title" data-ds-line>{studio.projects.title.endsWith("à découvrir.") ? <>{studio.projects.title.slice(0, -12)}<span className="ds-title-accent">à découvrir.</span></> : studio.projects.title}<StudioHeadingMark /></h2>
+        <h2 id="projects-title" data-ds-line>{studio.projects.title}<StudioHeadingMark /></h2>
         <div className="project-grid">
           <article className="project-card" data-project="portfolio">
             <figure className="project-visual portfolio-visual">
               <DevicePreview />
-              <figcaption>Prototype — aperçus réels de la démo danse</figcaption>
             </figure>
             <div className="project-copy">
-              <h3 data-ds-line>{studio.projects.items[0].title}<StudioHeadingMark /></h3>
+              <span className="project-type">Prototype en ligne</span>
+              <h3>{studio.projects.items[0].title}</h3>
               <p>{studio.projects.items[0].description}</p>
               <dl className="project-prices">
-                <div><dt>Page de présentation</dt><dd>dès {offers.presentation.amount} €</dd></div>
+                <div><dt>Page de présentation</dt><dd>{offers.presentation.amount} €</dd></div>
                 <div><dt>Portfolio</dt><dd>à partir de {offers.portfolio.amount} €</dd></div>
               </dl>
               <div className="project-actions">
-                <a className="project-button" href={studio.portfolio.url} target="_blank" rel="noreferrer">
-                  Voir le prototype<span className="sr-only"> (nouvel onglet)</span>
+                <a className="ds-action" href={studio.portfolio.url} target="_blank" rel="noreferrer">
+                  Voir le portfolio <ArrowUpRight aria-hidden="true" size={18} /><span className="sr-only"> (nouvel onglet)</span>
                 </a>
-                <Link className="project-button" href="/portfolio-artiste">
-                  Découvrir les formules Portfolio artiste
+                <Link className="ds-action ds-action--secondary" href="/portfolio-artiste#tarifs">
+                  Voir les tarifs
                 </Link>
               </div>
             </div>
@@ -94,26 +95,18 @@ export function StudioPage() {
               <RelationImage />
             </figure>
             <div className="project-copy">
-              <h3 data-ds-line>{studio.projects.items[1].title}<StudioHeadingMark /></h3>
-              <p>{studio.projects.items[1].question}</p>
+              <span className="project-type">Simulation interactive</span>
+              <h3>{studio.projects.items[1].title}</h3>
               <p>{studio.projects.items[1].description}</p>
               <div className="relation-price"><StartingPrice /></div>
               <div className="project-actions">
-                <Link className="ds-amber" href="/mise-en-relation">Découvrir la solution</Link>
                 <TaxiDemoProvider><DemoButton /></TaxiDemoProvider>
+                <Link className="ds-action ds-action--secondary" href="/mise-en-relation">Découvrir l’offre</Link>
               </div>
             </div>
           </article>
           <LoiziirProject project={studio.projects.items[2]} />
         </div>
-        <div className="project-bridge"><p className="solutions-context" id="exemples-solutions">
-          Ces prototypes illustrent des outils à adapter à votre activité, y compris pour une association.
-        </p>
-        <div className="project-actions">
-          <ContactLink need="solutions" className="project-button">
-            Parler d’une solution pour mon activité
-          </ContactLink>
-        </div></div>
       </section>
       <section
         className="ds-container ds-section ds-reference-section services-section"
@@ -123,8 +116,8 @@ export function StudioPage() {
       >
         <p className="eyebrow">{studio.services.eyebrow}</p>
         <h2 id="services-title" data-ds-line>{studio.services.title}<StudioHeadingMark /></h2>
-        <p className="section-intro">{studio.services.description}</p>
-        <div data-ds-entry><div data-ds-entry-content><ServicesCarousel /></div></div>
+        <p id="exemples-solutions" className="section-intro">{studio.services.description}</p>
+        <ServicesCarousel />
       </section>
       <StudioStephane />
       <section className="ds-container ds-section studio-faq" aria-labelledby="questions-title">

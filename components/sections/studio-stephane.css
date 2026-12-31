@@ -6,7 +6,7 @@
 }
 
 #stephane.ds-bio {
-  --accent: #9c4a21;
+  --accent: var(--ds-copper);
   --ease: cubic-bezier(0.22, 0.71, 0.24, 1);
   --paper: #fffdf9;
   scroll-margin-top: 5rem;
@@ -49,7 +49,7 @@
   outline-offset: 3px;
 }
 #stephane.ds-bio h2 {
-  font-size: clamp(1.55rem, 7.98vw, 3.35rem);
+  font-size: var(--ds-heading);
   line-height: 1.13;
   letter-spacing: -0.04em;
 }
@@ -147,6 +147,23 @@
     inset 0 -3px 12px #37190340,
     0 6px 21px #40231330;
 }
+#stephane.ds-bio .journey-hint {
+  position: absolute;
+  top: 100%;
+  inset-inline: 0;
+  width: fit-content;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--ds-brown);
+  font-weight: 700;
+}
+#stephane.ds-bio .stage:not([data-mode="rest"]) .journey-hint { display: none; }
+#stephane.ds-bio .journey:has([data-mode="rest"]) { margin-bottom: 4.5rem; }
 #stephane.ds-bio .seal img {
   display: block;
   max-width: none;

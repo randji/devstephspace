@@ -25,8 +25,8 @@
     "title": "Votre talent mérite une scène en ligne.",
     "accentText": "une scène en ligne.",
     "description": "Montrez vos vidéos et vos projets dans un portfolio à envoyer à un programmateur en un seul lien.",
-    "primaryCta": "Voir la démonstration",
-    "secondaryCta": "Découvrir les tarifs",
+    "primaryCta": "Voir le portfolio",
+    "secondaryCta": "Voir les tarifs",
     "audience": "Danseurs · Chorégraphes · Artistes",
     "caption": "Prototype de danse — aperçu réel de la démonstration"
   },
@@ -52,9 +52,9 @@
     "eyebrow": "DÉCOUVREZ L’EXPÉRIENCE",
     "title": "Un portfolio qui se regarde. Et qui se partage.",
     "description": "Pensé pour le téléphone comme pour l’ordinateur.",
-    "cta": "Explorer le portfolio démo",
+    "cta": "Voir le portfolio",
     "type": "still-image",
-    "accessibleLinkName": "Découvrir le portfolio de démonstration"
+    "accessibleLinkName": "Voir le portfolio de démonstration (nouvel onglet)"
   },
   "method": {
     "title": "De votre idée à votre site en ligne.",

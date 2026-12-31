@@ -1,10 +1,10 @@
 .ds-relation {
-  --ink: #221e1b;
-  --text: #514d49;
-  --accent: #934628;
-  --warm: #a74e2a;
+  --ink: var(--ds-text);
+  --text: var(--ds-muted);
+  --accent: var(--ds-brown);
+  --warm: var(--ds-copper);
   --line: #e6ded7;
-  --paper: #fcfaf7;
+  --paper: var(--ds-page-bg);
   scroll-behavior: smooth;
   scroll-padding-top: 20px;
 }
@@ -17,7 +17,7 @@
   font-size: 1.125rem;
   line-height: 1.58;
 }
-:where(.ds-relation) a:not(.ds-amber) {
+:where(.ds-relation) a:where(:not(.ds-action)) {
   color: inherit;
   text-decoration: none;
 }
@@ -26,7 +26,7 @@
 .ds-relation summary {
   cursor: pointer;
 }
-:where(.ds-relation) button:where(:not(.ds-amber)) {
+:where(.ds-relation) button:where(:not(.ds-action, .studio-menu)) {
   background: none;
   border: 0;
   padding: 0;
@@ -58,7 +58,7 @@
   letter-spacing: -0.043em;
 }
 .ds-relation h2 {
-  font-size: clamp(2rem, 3.55vw, 3.15rem);
+  font-size: var(--ds-heading);
   text-wrap: balance;
 }
 .ds-relation h3 {
@@ -78,7 +78,7 @@
   outline-offset: 4px;
 }
 .ds-relation .wrap {
-  width: min(88%, 1216px);
+  width: min(calc(100% - 64px), 1200px);
   margin-inline: auto;
 }
 .ds-relation .skip {
@@ -91,50 +91,12 @@
 .ds-relation .skip:focus {
   top: 0;
 }
-.ds-relation header {
-  position: relative;
-  background: var(--paper);
-  z-index: 2;
-  border-bottom: 1px solid #38251212;
-}
-.ds-relation .top,
-.ds-relation .brand,
-.ds-relation nav,
 .ds-relation .actions,
 .ds-relation .email,
 .ds-relation .switch {
   display: flex;
   align-items: center;
 }
-.ds-relation .top {
-  justify-content: space-between;
-}
-.ds-relation .brand {
-  font-size: 1.42rem;
-  letter-spacing: -0.045em;
-  font-weight: 700;
-  gap: 12px;
-}
-.ds-relation .brand img {
-  width: 53px;
-  margin-left: -7px;
-}
-.ds-relation .brand span {
-  border-left: 1px solid #aba199;
-  line-height: 1.25;
-  padding-left: 17px;
-}
-.ds-relation nav {
-  gap: clamp(20px, 3vw, 46px);
-  font-size: 1rem;
-  font-weight: 700;
-}
-.ds-relation nav a {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 10px 0;
-}
-.ds-relation nav a:hover,
 .ds-relation .hint:hover {
   color: var(--accent);
   text-decoration: underline;
@@ -182,10 +144,11 @@
   flex: none;
 }
 .ds-relation h1 {
-  font-size: clamp(3rem, 5.12vw, 4.5rem);
-  line-height: 1.035;
-  letter-spacing: -0.055em;
-  margin: 24px 0;
+  font-size: clamp(2.375rem, 4vw, 3.75rem);
+  letter-spacing: -0.03em;
+  line-height: 1.14;
+  text-wrap: balance;
+  margin: 22px 0;
 }
 .ds-relation .lead {
   max-width: 26em;
@@ -194,22 +157,24 @@
   padding-right: 2%;
 }
 .ds-relation .actions {
-  gap: 14px;
+  gap: 12px;
   flex-wrap: wrap;
-  margin: 32px 0 15px;
+  margin: 16px 0 0;
 }
 .ds-relation .hint {
-  font-size: 0.96rem;
-  color: var(--text);
+  font-size: 1.06rem;
+  color: var(--ds-brown);
+  margin-top: 12px;
   display: inline-block;
   min-height: 44px;
   padding: 6px 0;
 }
 .ds-relation .hint span {
-  margin-left: 5px;
+  display: block;
+  font-size: .96rem;
 }
 .ds-relation .hint strong {
-  color: var(--ink);
+  color: var(--ds-brown);
 }
 .ds-relation .block {
   padding-block: clamp(70px, 7vw, 105px);
@@ -514,9 +479,9 @@
 .ds-relation .story p + p {
   margin-top: 16px;
 }
-.ds-relation .story .ds-amber,
-.ds-relation .price .ds-amber,
-.ds-relation #contact .ds-amber {
+.ds-relation .story .ds-action,
+.ds-relation .price .ds-action,
+.ds-relation #contact .ds-action {
   margin-top: 28px;
 }
 .ds-relation small {
@@ -652,22 +617,9 @@
   .ds-relation .wrap {
     width: 90%;
   }
-  .ds-relation .hero .ds-amber {
-    padding-inline: 19px;
-  }
-  .ds-relation .top .ds-amber {
-    padding-inline: 16px;
-  }
 }
 
 @media (max-width: 900px) {
-  .ds-relation .top {
-    height: 74px;
-    gap: 14px;
-  }
-  .ds-relation .top .ds-amber {
-    margin-left: auto;
-  }
   .ds-relation .hero {
     grid-template-columns: 54% 46%;
   }
@@ -679,15 +631,7 @@
     letter-spacing: 0.1em;
     gap: 9px;
   }
-  .ds-relation .hero .ds-amber {
-    padding: 13px 14px;
-    gap: 0.54em;
-    font-size: 0.94rem;
-    min-height: 48px;
-  }
-  .ds-relation .actions {
-    gap: 9px;
-  }
+
   .ds-relation .case {
     gap: 5%;
   }
@@ -701,7 +645,7 @@
     font-size: 1.07rem;
   }
   .ds-relation .wrap {
-    width: min(90%, 560px);
+    width: min(calc(100% - 40px), 560px);
   }
   .ds-relation .hero,
   .ds-relation .flow,
@@ -711,66 +655,38 @@
     gap: 34px;
   }
   .ds-relation .hero {
-    padding: 42px 0 38px;
-    text-align: center;
+    padding: 12px 0 32px;
+    text-align: left;
     gap: 24px;
   }
   .ds-relation .hero h1 {
-    font-size: clamp(2rem, 9.7vw, 3.2rem);
-    margin: 17px 0;
-    line-height: 1.06;
+    font-size: clamp(1.875rem,8vw,2.375rem);
+    margin: 10px 0 14px;
   }
   .ds-relation .hero .lead {
     padding: 0;
-    margin: auto;
-    font-size: 1.065rem;
-    line-height: 1.5;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.45;
   }
-  .ds-relation .hero .label,
+
   .ds-relation .actions {
-    justify-content: center;
-  }
-  .ds-relation .actions {
-    margin: 24px 0 9px;
+    margin: 12px 0 0;
   }
   .ds-relation .hint {
-    font-size: 0.9rem;
+    font-size: 1rem;
   }
   .ds-relation .label {
     letter-spacing: 0.075em;
     font-size: 0.73rem;
   }
   .ds-relation .label:before,
-  .ds-relation .center .label:after,
-  .ds-relation .hero .label:after {
+  .ds-relation .center .label:after {
     content: "";
     height: 1px;
     width: 22px;
     background: #be653e;
     flex: none;
-  }
-  .ds-relation .brand {
-    flex: none;
-    font-size: clamp(0.875rem, 8vw - 0.75rem, 1.17rem);
-    gap: 6px;
-    white-space: nowrap;
-  }
-  .ds-relation .brand span {
-    padding-left: 10px;
-  }
-  .ds-relation .brand img {
-    width: 42px;
-    margin-left: -5px;
-  }
-  .ds-relation .top {
-    height: 68px;
-    gap: 6px;
-  }
-  .ds-relation .top .ds-amber {
-    font-size: 0.85rem;
-    padding: 11px 13px;
-    gap: 0.54em;
-    min-height: 44px;
   }
   .ds-relation .block {
     padding-block: 58px;
@@ -816,15 +732,6 @@
 }
 
 @media (max-width: 414px) {
-  .ds-relation .hero .ds-amber {
-    font-size: 0.875rem;
-    gap: 7px;
-    padding: 12px 11px;
-  }
-  .ds-relation .top .ds-amber {
-    font-size: 0.8rem;
-    padding: 9px 10px;
-  }
   .ds-relation .switch button {
     padding-inline: 11px;
   }
@@ -834,12 +741,6 @@
 }
 
 @media (max-width: 355px) {
-  .ds-relation .hero .ds-amber {
-    width: 100%;
-  }
-  .ds-relation .top .ds-amber {
-    max-width: 110px;
-  }
   .ds-relation .hint span {
     display: block;
   }
@@ -854,79 +755,16 @@
     animation: none !important;
   }
 }
-.ds-relation .small span + span {
-  display: none;
-}
 
 @media (max-width: 375px) {
-  .ds-relation .small span:first-child {
-    display: none;
-  }
-  .ds-relation .small span + span {
-    display: inline;
-  }
-  .ds-relation .top .ds-amber {
-    min-width: 84px;
-    font-size: 0.92rem;
-  }
-  .ds-relation .hero .label:before,
-  .ds-relation .hero .label:after {
-    display: none;
-  }
-  .ds-relation .price .ds-amber {
-    padding-inline: 13px;
-    font-size: 0.925rem;
-  }
+
   .ds-relation .price h3 {
     font-size: 1.55rem;
   }
 }
 
-@media (min-width: 761px) and (max-width: 855px) {
-  .ds-relation .hero .ds-amber {
-    font-size: 0.895rem;
-    padding-inline: 12px;
-  }
-}
-
-@media (max-width: 385px) {
-  .ds-relation .hero .ds-amber {
-    padding-inline: 10px;
-    letter-spacing: 0;
-  }
-}
-
-@media (max-width: 375px) {
-  .ds-relation .hero .ds-amber {
-    width: 100%;
-  }
-}
-
-@media (max-width: 485px) {
-  .ds-relation .small span:first-child {
-    display: none;
-  }
-  .ds-relation .small span + span {
-    display: inline;
-  }
-  .ds-relation .top .ds-amber {
-    padding-inline: 17px;
-    font-size: 0.9rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ds-relation .ds-amber::after {
-    transition: none;
-  }
-  .ds-relation .ds-amber:hover,
-  .ds-relation .ds-amber:hover::after {
-    transform: none;
-  }
-}
-
 .ds-relation {
-  background: white;
+  background: var(--paper);
   text-align: left;
 }
 .ds-relation h1,
@@ -946,12 +784,6 @@
 
 .ds-relation [data-studio] {
   padding-top: 0;
-}
-.ds-relation .top {
-  min-height: 88px;
-}
-.ds-relation .brand {
-  min-height: 44px;
 }
 .ds-relation .email a {
   display: inline-flex;
@@ -977,48 +809,11 @@
 .ds-relation .offer > * {
   min-width: 0;
 }
-.ds-relation .pf-menu-toggle {
-  display: none;
-  width: 44px;
-  height: 44px;
-  align-items: center;
-  justify-content: center;
+@media (max-width: 540px), (min-width: 761px) and (max-width: 820px) {
+  .ds-relation .actions { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; }
 }
-.ds-relation .switch button {
-  min-width: 44px;
-}
-@media (max-width: 1000px) {
-  .ds-relation .top {
-    min-height: 74px;
-    gap: 12px;
-  }
-  .ds-relation .top > .ds-amber {
-    margin-left: auto;
-  }
-  .ds-relation .pf-desktop-nav {
-    display: none;
-  }
-  .ds-relation .pf-menu-toggle {
-    display: flex;
-  }
-}
-@media (max-width: 760px) {
-  .ds-relation .top {
-    min-height: 68px;
-    gap: 6px;
-  }
-  .ds-relation .pf-menu-toggle {
-    flex: none;
-    margin-right: -6px;
-  }
-}
-@media (max-width: 375px) {
-  .ds-relation .top .ds-amber {
-    padding-inline: 10px;
-  }
-}
-@media (max-width: 355px) {
-  .ds-relation .story .ds-amber {
-    padding-inline: 15px;
-  }
+.ds-relation .hero .label { font-size: .8125rem; letter-spacing: .14em; }
+.ds-relation .hero .label::before { display: none; }
+@media (max-width: 599px) {
+  .ds-relation .hero .label { font-size: .75rem; }
 }

@@ -25,7 +25,7 @@ function alignDirectAnchor(root, signal) {
   for (const type of ["pointerdown", "wheel", "keydown", "touchstart"]) {
     window.addEventListener(type, cancel, { once: true, passive: true, signal });
   }
-  if (carousel && !carousel.hasAttribute("data-enhanced")) {
+  if (matchMedia("(max-width: 900px)").matches && carousel && !carousel.hasAttribute("data-enhanced")) {
     observer.observe(carousel, { attributeFilter: ["data-enhanced"] });
   } else align();
 }

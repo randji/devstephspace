@@ -57,23 +57,20 @@ export default function Page() {
                     <h1>
                       Vous avez le service. <br />
                       <em>
-                        J’ai la solution <br />
-                        technique.
+                        J’ai la solution technique.
                       </em>
                     </h1>
                     <p className="lead">
                       Je crée votre application personnalisée pour que vos clients puissent réserver un
                       service et échanger directement avec les prestataires de votre réseau.
                     </p>
-                    <div className="actions">
-                      <a className="ds-amber" href="#metiers">
-                        Découvrir la solution
-                      </a>
-                      <DemoButton />
-                    </div>
                     <a className="hint" href="#tarifs">
                       <StartingPrice />
                     </a>
+                    <div className="actions">
+                      <DemoButton />
+                      <a className="ds-action ds-action--secondary" href="#metiers">Voir les métiers</a>
+                    </div>
                   </div>
                   <RelationImage hero />
                 </div>
@@ -106,7 +103,7 @@ export default function Page() {
                       accepte la course, les autres voient qu’elle est prise. Le passager et son chauffeur
                       peuvent alors convenir du lieu de rendez-vous.
                     </p>
-                    <DemoButton>Découvrir le prototype</DemoButton>
+                    <DemoButton />
                     <small>Simulation interactive, sans réservation réelle.</small>
                   </div>
                 </div>
@@ -130,7 +127,7 @@ export default function Page() {
                       <p className="fee">
                         + <b>{setup} €</b> de mise en service, une seule fois.
                       </p>
-                      <ContactLink className="ds-amber" need="relation">
+                      <ContactLink className="ds-action" need="relation">
                         Discutons de votre projet
                       </ContactLink>
                     </div>
@@ -191,7 +188,7 @@ export default function Page() {
                     Décrivez-moi votre activité, le nombre de prestataires et la façon dont vous gérez vos
                     demandes aujourd’hui.
                   </p>
-                  <ContactLink className="ds-amber" need="relation">
+                  <ContactLink className="ds-action" need="relation">
                     Écrire à Stéphane
                   </ContactLink>
                   <ContactAddress />

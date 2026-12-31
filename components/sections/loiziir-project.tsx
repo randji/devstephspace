@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 import { X } from "lucide-react";
-import { StudioHeadingMark } from "./studio-heading-mark";
 import "./loiziir-project.css";
 
 const screens = [
@@ -43,15 +42,15 @@ export function LoiziirProject({ project }: { project: Project }) {
             </button>
           ))}
         </div>
-        <figcaption>Prototype mobile de Loiziir · Exemples de sorties</figcaption>
       </figure>
       <div className="project-copy">
-        <h3 data-ds-line>{project.title}<StudioHeadingMark /></h3>
+        <span className="project-type">Prototype mobile</span>
+        <h3>{project.title}</h3>
         <p>{project.question}</p>
         <p>{project.description}</p>
         <div className="project-actions">
-          <button type="button" className="project-button" aria-haspopup="dialog" onClick={() => openPreview(0)}>
-            Voir les écrans de Loiziir
+          <button type="button" className="ds-action" aria-haspopup="dialog" onClick={() => openPreview(0)}>
+            Voir les {screens.length} écrans
           </button>
         </div>
       </div>
