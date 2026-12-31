@@ -19,7 +19,7 @@ COPY --from=build --chown=node:node /app/.next/standalone ./
 COPY --from=build --chown=node:node /app/.next/static ./.next/static
 COPY --from=build --chown=node:node /app/public ./public
 COPY --from=build /app/lib/parcours.mjs ./lib/
-COPY --from=build /app/lib/contact/server.mjs ./lib/contact/
+COPY --from=build /app/lib/contact/ ./lib/contact/
 COPY --from=build /app/scripts/standalone.mjs ./scripts/
 COPY --from=build /app/studio-build.json ./
 USER node

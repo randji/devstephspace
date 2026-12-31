@@ -28,10 +28,27 @@ Le fichier généré `studio-build.json` contient uniquement ces six valeurs. Le
 ## Contact et passage en production
 
 - Vérifier les informations de l’éditeur, les mentions relatives à l’hébergement, les données personnelles et les crédits encore signalés dans la page des mentions légales. Renseigner les informations réelles avant ouverture commerciale.
-- Le passage à `production` peut se faire en gardant `CONTACT_MODE=disabled`. Pour activer Resend ultérieurement, vérifier le domaine d’envoi, puis reconstruire avec `CONTACT_MODE=live`. Ajouter `CONTACT_FROM`, `CONTACT_TO` et `CONTACT_PROVIDER_KEY` **uniquement à l’exécution**. Le serveur refuse le mode live si les identifiants manquent. Ne jamais les passer dans les arguments Docker.
+- Le passage à `production` peut se faire en gardant `CONTACT_MODE=disabled`. Suivre les étapes ci-dessous pour activer Brevo.
 - L’origine autorisée du formulaire doit correspondre au domaine HTTPS exact. Rediriger les alias vers cette adresse. Vérifier que le proxy maîtrise la valeur de `X-Forwarded-For` utilisée par la limitation de fréquence. La protection contre les doublons et les compteurs restent en mémoire par instance et repartent à zéro au redémarrage.
 - Vérifier le HTTPS, le plan du site, l’absence du blocage d’indexation et le retour depuis la démonstration du portfolio. Tester les deux applications ensemble avant de décider d’une augmentation de capacité.
 - Avant la bascule, relever les valeurs et durées de cache des entrées DNS web. Ne modifier que les enregistrements web nécessaires. Conserver les entrées de messagerie. En cas d’incident, redéployer l’image précédente ou rétablir les anciennes entrées web vers Vercel.
+
+## Envoi avec Brevo
+
+Conserver le mode désactivé en préproduction. Pour le lancement, vérifier le domaine authentifié dans Brevo, la boîte Infomaniak et les mentions légales. L’adresse prévue pour l’envoi et la réception est `contact@dsstudioweb.fr`.
+
+1. Reconstruire avec `DS_DEPLOYMENT=production`, `DS_HOSTING_LABEL` renseigné, `NEXT_PUBLIC_STUDIO_ORIGIN=https://dsstudioweb.fr`, `NEXT_PUBLIC_CONTACT_EMAIL=contact@dsstudioweb.fr` et `CONTACT_MODE=live`.
+2. Dans Coolify, ajouter les trois variables ci-dessous **uniquement à l’exécution**, avant le démarrage. Garder la clé secrète hors de Git, des arguments Docker et de toute variable `NEXT_PUBLIC_*`. Le serveur refuse le démarrage en mode live si les identifiants manquent.
+
+| Variable du serveur | Valeur |
+| --- | --- |
+| `CONTACT_FROM` | `contact@dsstudioweb.fr` |
+| `CONTACT_TO` | `contact@dsstudioweb.fr` |
+| `BREVO_API_KEY` | Clé API Brevo réservée au site, à saisir directement dans Coolify |
+
+Les formulaires de l’accueil et du portfolio appellent le serveur du studio. Il envoie la demande au studio, avec l’adresse du visiteur pour lui répondre. Une fois la demande acceptée par Brevo, il envoie au visiteur un accusé signé Stéphane avec le besoin ou la formule choisie. La réponse du visiteur revient au studio. Prévoir jusqu’à deux courriels par demande. Le serveur tente au plus un accusé par adresse toutes les 15 minutes par instance, sauf pour les adresses du studio qui en sont exclues. Une erreur sur ce second envoi ne déclenche aucun renvoi de la demande.
+
+Pour la recette réelle, soumettre une demande par formulaire avec deux boîtes de test contrôlées et distinctes. Vérifier la notification dans Infomaniak, la confirmation côté visiteur, les indésirables et les deux adresses proposées par « Répondre ». Le succès du formulaire indique que Brevo a accepté la notification. La réception dans la boîte principale doit être contrôlée séparément.
 
 ## Recette reproductible
 
@@ -68,6 +85,6 @@ Le serveur autonome a répondu à 400 requêtes HTTP locales après préchauffag
 
 Ces temps excluent le chargement des médias, le navigateur, le réseau externe, le proxy et Loiziir. Ils ne prédisent pas le nombre de visiteurs du VPS.
 
-TypeScript, ESLint et 15 tests unitaires ont réussi. Les versions autonomes de préproduction et de production ont été compilées et démarrées localement. Les contrôles ont vérifié le référencement, les cinq vidéos par requêtes partielles, le refus d’une origine tierce et la validation du formulaire avec des valeurs fictives. Les quatre pages ont été ouvertes sous Chromium à 390 et 1 440 px. La préparation des messages sur les deux formulaires a fonctionné sans envoi réseau.
+TypeScript, ESLint et 19 tests unitaires ont réussi. Les versions autonomes de préproduction et de production ont été compilées et démarrées localement. Les contrôles ont vérifié le référencement, les cinq vidéos par requêtes partielles, le refus d’une origine tierce et la validation du formulaire avec des valeurs fictives. Les quatre pages ont été ouvertes sous Chromium à 390 et 1 440 px. La préproduction permet de préparer les messages localement. Une simulation de Brevo a vérifié les deux formulaires sur mobile et ordinateur, soit quatre notifications et quatre accusés. Aucun e-mail réel n’a été envoyé.
 
-Docker n’était pas disponible sur la machine de recette. Les fichiers d’exécution ont été assemblés selon le Dockerfile, avec une vérification séparée des règles d’exclusion. Restent à valider la construction effective de l’image, Coolify, le domaine HTTPS, les performances avec Loiziir et, si retenu, l’envoi réel de courriels.
+Docker n’était pas disponible sur la machine de recette. Les fichiers d’exécution ont été assemblés selon le Dockerfile, avec une vérification séparée des règles d’exclusion. Restent à valider la construction effective de l’image, Coolify, le domaine HTTPS, les performances avec Loiziir et l’envoi réel de courriels.

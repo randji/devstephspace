@@ -15,8 +15,9 @@ import {
   publicContactConfiguration,
   validateContact,
   createContactService,
-  resendTransport,
 } from "../lib/contact/server.mjs";
+
+import { brevoTransport } from "../lib/contact/brevo.mjs";
 
 const origin = "https://studio.example";
 const config = contactConfiguration({ CONTACT_MODE: "test", NEXT_PUBLIC_STUDIO_ORIGIN: origin });
@@ -142,23 +143,96 @@ test("Limite et expiration locale", async () => {
   time = 900001;
   assert.equal((await request()).status, 200);
 });
-test("Adaptateur avec fetch injecté sans réseau, tarif du serveur, réponse et idempotence", async () => {
-  const server = { from: "source@studio.example", to: "cible@studio.example", key: "test" };
+const server = { ...config, mode: "live", from: "source@studio.example", to: "cible@studio.example", key: "test" };
+const success = () => Response.json({ messageId: "<test@studio.example>" }, { status: 201 });
+function simulatedBrevo(respond = success, now = Date.now) {
+  const calls = [];
   const fake = async (url, params) => {
-    const body = JSON.parse(params.body);
-    assert.deepEqual(body.to, [server.to]);
-    assert.equal(body.from, server.from);
-    assert.equal(body.reply_to, raw.email);
-    assert.match(body.subject, /^DS Studio Web — /);
-    assert.match(body.text, /^DS Studio Web — Demande de projet/);
-    assert.match(body.text, /300 €/);
-    assert.equal(params.headers["Idempotency-Key"], "ds-studio/" + raw.requestId);
-    return Response.json({ id: "simulé" });
+    calls.push({ url, params, message: JSON.parse(params.body) });
+    return respond(calls.length);
   };
-  const data = { ...raw, price: 123, to: raw.email };
-  assert.equal((await resendTransport(server, fake)(data, raw.requestId)).accepted, true);
-  for (const result of [new Response(""), Response.json({}), new Response("", { status: 500 })])
-    await assert.rejects(resendTransport(server, async () => result)(data, raw.requestId), { uncertain: true });
+  const handle = run({ config: server, transport: brevoTransport(server, fake, now), now });
+  return { calls, submit: (data = raw) => handle({ raw: data, origin }) };
+}
+
+test("Brevo envoie au studio puis au visiteur avec les bonnes adresses de réponse", async () => {
+  const { calls, submit } = simulatedBrevo();
+  const data = { ...raw, name: "Élodie Martin", phone: "0102030405", price: 123, to: raw.email };
+  const result = await submit(data);
+  assert.equal(result.status, 200);
+  assert.deepEqual(await submit(data), result);
+  assert.equal(calls.length, 2);
+  for (const { url, params, message } of calls) {
+    assert.equal(url, "https://api.brevo.com/v3/smtp/email");
+    assert.equal(params.method, "POST");
+    assert.equal(params.headers["api-key"], server.key);
+    assert.deepEqual(message.sender, { name: "DS Studio Web", email: server.from });
+    assert.match(message.textContent, /300 €/);
+    assert.doesNotMatch(message.textContent, /123 €/);
+  }
+  const [studio, visitor] = calls.map((call) => call.message);
+  assert.deepEqual(studio.to, [{ email: server.to }]);
+  assert.deepEqual(studio.replyTo, { email: raw.email });
+  assert.match(studio.subject, /^DS Studio Web — /);
+  assert.match(studio.textContent, /0102030405/);
+  assert.match(studio.textContent, /Essai/);
+  assert.equal(studio.headers.idempotencyKey, raw.requestId);
+  assert.notEqual(visitor.headers.idempotencyKey, raw.requestId);
+  assert.match(visitor.headers.idempotencyKey, /^[a-f0-9-]{36}$/);
+  assert.deepEqual(visitor.to, [{ email: raw.email }]);
+  assert.equal(visitor.replyTo.email, server.from);
+  for (const content of [visitor.htmlContent, visitor.textContent]) {
+    assert.match(content, /Bonjour Élodie,/);
+    assert.match(content, /Portfolio artiste/);
+    assert.doesNotMatch(content, /Essai|0102030405|Martin/);
+  }
+});
+
+test("L’accusé de réception de l’accueil ne relaie aucun lien fourni", async () => {
+  const { calls, submit } = simulatedBrevo();
+  const result = await submit({ ...raw, context: "home", choice: "site", name: "<img src=x>", body: "https://spam.example" });
+  assert.equal(result.status, 200);
+  const visitor = calls[1].message;
+  assert.match(visitor.textContent, /Bonjour,/);
+  assert.match(visitor.htmlContent, /Site internet/);
+  assert.doesNotMatch(JSON.stringify(visitor), /spam.example|<img|Portfolio artiste/);
+});
+
+test("Un refus ou statut incertain du premier envoi bloque la confirmation", async () => {
+  for (const [status, respond] of [
+    [502, () => Response.json({ code: "unauthorized" }, { status: 401 })],
+    [504, () => Response.json({ code: "duplicate_parameter" }, { status: 400 })],
+    [504, () => Response.json({})],
+    [504, () => new Response("", { status: 500 })],
+    [504, () => { throw new Error("timeout"); }],
+  ]) {
+    const { calls, submit } = simulatedBrevo(respond);
+    assert.equal((await submit()).status, status);
+    if (status === 504) assert.equal((await submit()).body.code, "uncertain");
+    assert.equal(calls.length, 1);
+  }
+});
+
+test("Une confirmation refusée ou interrompue ne provoque aucun renvoi au studio", async () => {
+  for (const failure of [() => new Response("", { status: 429 }), () => { throw new Error("timeout"); }]) {
+    const { calls, submit } = simulatedBrevo((index) => index === 1 ? success() : failure());
+    const result = await submit();
+    assert.equal(result.status, 200);
+    assert.deepEqual(await submit(), result);
+    assert.equal(calls.length, 2);
+  }
+});
+
+test("Au plus une confirmation par adresse en 15 minutes, aucune au studio", async () => {
+  let time = 0;
+  const { calls, submit } = simulatedBrevo(success, () => time);
+  for (const email of [raw.email, raw.email.toUpperCase(), server.from, server.to]) {
+    assert.equal((await submit({ ...raw, requestId: randomUUID(), email })).status, 200);
+  }
+  assert.equal(calls.length, 5);
+  time += 900001;
+  assert.equal((await submit({ ...raw, requestId: randomUUID() })).status, 200);
+  assert.equal(calls.length, 7);
 });
 
 test("Brouillon réservé à une boîte explicitement configurée, sans appel externe", () => {
@@ -178,8 +252,8 @@ test("Le rendu Docker se compile sans secret, le serveur live les exige", () => 
     CONTACT_MODE: "live",
   };
   assert.deepEqual(publicContactConfiguration(env), { mode: "live", email: "" });
-  assert.throws(() => contactConfiguration(env), /CONTACT_PROVIDER_KEY/);
-  const credentials = { CONTACT_FROM: "from@example.org", CONTACT_TO: "to@example.org", CONTACT_PROVIDER_KEY: "test" };
+  assert.throws(() => contactConfiguration(env), /BREVO_API_KEY/);
+  const credentials = { CONTACT_FROM: "from@example.org", CONTACT_TO: "to@example.org", BREVO_API_KEY: "test" };
   assert.equal(contactConfiguration({ ...env, ...credentials }).origin, origin);
   assert.throws(() => publicContactConfiguration({ ...env, DS_DEPLOYMENT: "preview" }));
   assert.throws(() => contactConfiguration({ ...env, ...credentials, DS_DEPLOYMENT: "preview" }));

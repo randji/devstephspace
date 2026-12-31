@@ -34,8 +34,7 @@ export default function LegalPage() {
         </p>
       ) : (
         <p>
-          Adresse de contact de référence : {studio.contact.referenceEmail}. Son fonctionnement reste à confirmer ;
-          cette adresse n’est pas utilisée pour un envoi automatique dans la configuration actuelle.
+          Pour contacter le studio, écrivez à {studio.contact.referenceEmail}.
         </p>
       )}
       <h2>Hébergement</h2>
@@ -50,9 +49,10 @@ export default function LegalPage() {
       {config.mode === "live" ? (
         <>
           <p>
-            Le formulaire transmet votre nom, e-mail, téléphone facultatif, choix et message au service Resend, pour
-            permettre à Stéphane de traiter votre demande. Aucun message commercial ou copie automatique n’est
-            envoyé au visiteur.
+            Brevo transmet à Stéphane votre nom, votre adresse e-mail, votre numéro de téléphone facultatif,
+            votre choix et votre message. Un accusé de réception automatique rappelle votre choix sans reprendre
+            votre message ni votre numéro de téléphone. Vous pouvez y répondre directement. Cette demande ne
+            vous inscrit à aucune liste de diffusion.
           </p>
           <p>
             Le destinataire est l’éditeur. Les demandes acceptées sont reçues dans sa messagerie. La durée de

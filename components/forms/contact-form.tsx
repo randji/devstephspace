@@ -173,7 +173,7 @@ export function ContactForm({
         {config.mode === "test"
           ? "Mode de test local : aucun e-mail réel ne sera envoyé."
           : online
-            ? "Votre demande est transmise par un service d’envoi sécurisé."
+            ? "Votre demande sera transmise à Stéphane via Brevo. Vous pourrez répondre directement à l’accusé de réception."
             : contactEmail
               ? "Ce formulaire ouvre votre messagerie. Vous devrez terminer vous-même l’envoi."
               : "L’envoi en ligne n’est pas encore activé. Préparez et copiez votre demande. Aucun message ne sera transmis ici."}
